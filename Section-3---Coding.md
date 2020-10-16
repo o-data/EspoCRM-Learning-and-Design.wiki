@@ -56,6 +56,7 @@ Creating new extensions? Use the Template:
 
 1.  Default Multi-enum field - [https://forum.espocrm.com/forum/gene...ata-multi-enum](https://forum.espocrm.com/forum/general/62817-field-default-data-multi-enum)
 2.  Adding Scheduler Timeline table to Meeting Create sidebar - [https://forum.espocrm.com/forum/gene...3300#post63300](https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300)
+3.  Calling through WhatApps VOIP - https://forum.espocrm.com/forum/developer-help/63566-icon-whatsapp-in-phone-link
 
 **3.6 Require Coding - Related to Administration Panel**
 
