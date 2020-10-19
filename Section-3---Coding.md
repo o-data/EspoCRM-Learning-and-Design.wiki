@@ -24,17 +24,18 @@ This section require you to do coding and file editing, can't be done using the 
 16.  Multi-enum Conditional Option and dynamic handler - [https://forum.espocrm.com/forum/gene...tional-options](https://forum.espocrm.com/forum/general/59293-two-multi-enum-field-with-conditional-options)
 17.  Creating a Dashlet Widget for Entity - [https://forum.espocrm.com/forum/deve...ting-a-dashlet](https://forum.espocrm.com/forum/developer-help/53084-server-error-when-creating-a-dashlet)
 18.  Creating Popup Pop-up Notification Email - [https://forum.espocrm.com/forum/deve...tion#post61879](https://forum.espocrm.com/forum/developer-help/60982-creating-a-pop-up-message-notification-instead-of-a-push-notification#post61879)
-19.  Notification Popup - API Flow File Reference - [https://forum.espocrm.com/forum/deve...ions#post63408](https://forum.espocrm.com/forum/developer-help/62911-simple-popup-for-notifications#post63408)
-20.  Participant functionality in a custom entity (Attendance, Invitation, Invite) - [https://forum.espocrm.com/forum/deve...tity#post56690](https://forum.espocrm.com/forum/developer-help/56456-participant-functionality-in-a-custom-entity#post56690)
-21.  Creating Button (Print-to-PDF) in top right corner - [https://forum.espocrm.com/forum/deve...tton#post62079](https://forum.espocrm.com/forum/developer-help/61938-move-print-to-pdf-button#post62079)
-22.  Kanban View Change Status Field to show - [https://forum.espocrm.com/forum/gene...23-kanban-view](https://forum.espocrm.com/forum/general/61823-kanban-view)
-23.  Drop down Accordion Detail Panel - [https://forum.espocrm.com/forum/feat...rop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
-24.  Enable or Allow to Create Report (Advance Extensions) of User Action History Audit - [https://forum.espocrm.com/forum/gene...action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
-25.  Fetching and linking picture field from another entity - [https://forum.espocrm.com/forum/gene...inked-entity-2](https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2)
-26.  LEFT JOIN in the backend - [https://forum.espocrm.com/forum/deve...in-the-backend](https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend)
-27.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/deve...programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
-28.  Alias / Custom Link Name in URL Website -
-29.  Get Roles assigned to a User  - https://forum.espocrm.com/forum/developer-help/54599-get-roles-assigned-to-a-user
+19.   Email notification to all users in group - https://forum.espocrm.com/forum/developer-help/63463-email-notification-to-all-users-in-group#post63603
+20.  Notification Popup - API Flow File Reference - [https://forum.espocrm.com/forum/deve...ions#post63408](https://forum.espocrm.com/forum/developer-help/62911-simple-popup-for-notifications#post63408)
+21.  Participant functionality in a custom entity (Attendance, Invitation, Invite) - [https://forum.espocrm.com/forum/deve...tity#post56690](https://forum.espocrm.com/forum/developer-help/56456-participant-functionality-in-a-custom-entity#post56690)
+22.  Creating Button (Print-to-PDF) in top right corner - [https://forum.espocrm.com/forum/deve...tton#post62079](https://forum.espocrm.com/forum/developer-help/61938-move-print-to-pdf-button#post62079)
+23.  Kanban View Change Status Field to show - [https://forum.espocrm.com/forum/gene...23-kanban-view](https://forum.espocrm.com/forum/general/61823-kanban-view)
+24.  Drop down Accordion Detail Panel - [https://forum.espocrm.com/forum/feat...rop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
+25.  Enable or Allow to Create Report (Advance Extensions) of User Action History Audit - [https://forum.espocrm.com/forum/gene...action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
+26.  Fetching and linking picture field from another entity - [https://forum.espocrm.com/forum/gene...inked-entity-2](https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2)
+27.  LEFT JOIN in the backend - [https://forum.espocrm.com/forum/deve...in-the-backend](https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend)
+28.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/deve...programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
+29.  Alias / Custom Link Name in URL Website -
+30.  Get Roles assigned to a User  - https://forum.espocrm.com/forum/developer-help/54599-get-roles-assigned-to-a-user
 
 #### **3.2 Require Coding - Related to PDF**
 
