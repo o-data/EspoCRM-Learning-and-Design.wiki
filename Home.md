@@ -1,6 +1,8 @@
 Welcome to the EspoCRM-Learning-and-Design wiki!
 
-PART 2 of Learning EspoCRM
+Discussion thread: https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design
+
+---
 
 **2.1 General**
 
@@ -160,7 +162,7 @@ This section require you to do coding and file editing, can't be done using the 
 
 **3.3 Require Coding - Related to Extensions**
 
-Creating new extensions? Use the Template: 
+Creating new extensions? Use the Template:
 
 [https://github.com/espocrm/ext-template](https://github.com/espocrm/ext-template)
 
