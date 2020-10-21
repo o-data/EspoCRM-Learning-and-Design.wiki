@@ -76,14 +76,7 @@ Discussion thread: https://forum.espocrm.com/forum/general/54706-learning-espocr
 
 The section below is information that may be helpful if you want to code/develop.
 
-**HTML/CSS:** Bootstrap - [https://getbootstrap.com/](https://getbootstrap.com/)  
-**Print-to-PDF\_ Template:** TCPDF - [https://tcpdf.org/](https://tcpdf.org/)  
-**Language/Code:** Object Oriented PHP / JS (Javascript)  
-**API:** RestAPI v1 / JSON - [https://docs.openshift.com/container...api/index.html](https://docs.openshift.com/container-platform/3.9/rest_api/index.html)  
-**Field WYSIWYG** - Summernote - [https://summernote.org/](https://summernote.org/)  
-**PHP version:**  
-**Library:**  
-**Calendar: Full Calendar -** [https://fullcalendar.io/](https://fullcalendar.io/)
+<table><tbody><tr><td><strong>HTML/CSS:</strong></td><td>Bootstrap&nbsp;</td><td>https://getbootstrap.com/</td></tr><tr><td><strong>Print-to-PDF_ Template:</strong></td><td>TCPDF&nbsp;</td><td>https://tcpdf.org/</td></tr><tr><td><strong>Language/Code:</strong></td><td>Object Oriented PHP / JS (Javascript)</td><td>&nbsp;</td></tr><tr><td><strong>API:</strong></td><td>RestAPI v1 / JSON&nbsp;</td><td>https://docs.openshift.com/container-platform/3.9/rest_api/index.html</td></tr><tr><td><strong>Field WYSIWYG</strong></td><td>Summernote&nbsp;</td><td>https://summernote.org/</td></tr><tr><td><strong>PHP version:</strong></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><strong>Library:</strong></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><strong>Calendar:</strong></td><td><strong>Full Calendar</strong></td><td>https://fullcalendar.io/</td></tr></tbody></table>
 
 \----
 
@@ -147,44 +140,42 @@ This section require you to do coding and file editing, can't be done using the 
 20.  Participant functionality in a custom entity (Attendance, Invitation, Invite) - [https://forum.espocrm.com/forum/deve...tity#post56690](https://forum.espocrm.com/forum/developer-help/56456-participant-functionality-in-a-custom-entity#post56690)
 21.  Creating Button (Print-to-PDF) in top right corner - [https://forum.espocrm.com/forum/deve...tton#post62079](https://forum.espocrm.com/forum/developer-help/61938-move-print-to-pdf-button#post62079)
 22.  Kanban View Change Status Field to show - [https://forum.espocrm.com/forum/gene...23-kanban-view](https://forum.espocrm.com/forum/general/61823-kanban-view)
-23.  Drop down Accordion Detail Panel - [https://forum.espocrm.com/forum/feat...rop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
-24.  Enable or Allow to Create Report (Advance Extensions) of User Action History Audit - [https://forum.espocrm.com/forum/gene...action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
-25.  Fetching and linking picture field from another entity - [https://forum.espocrm.com/forum/gene...inked-entity-2](https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2)
-26.  LEFT JOIN in the backend - [https://forum.espocrm.com/forum/deve...in-the-backend](https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend)
-27.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/deve...programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
+23.  Drop down Accordion Detail Panel - [https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
+24.  Enable or Allow to Create Report (Advance Extensions) of User Action History Audit - [https://forum.espocrm.com/forum/general/62108-user-action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
+25.  Fetching and linking picture field from another entity - [https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2](https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2)
+26.  LEFT JOIN in the backend - [https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend](https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend)
+27.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
 28.  Alias / Custom Link Name in URL Website -
 
 **3.2 Require Coding - Related to PDF**
 
-1.  Custom Template PDF File Names [https://forum.espocrm.com/forum/deve...pdf-file-names](https://forum.espocrm.com/forum/developer-help/54904-custom-template-pdf-file-names)
-2.  Print selected record as a single PDF\_ Page - [https://forum.espocrm.com/forum/deve...f-entity/page2](https://forum.espocrm.com/forum/developer-help/48782-template-for-printing-multiple-records-of-entity/page2)
-3.  Creating a button and bypass PDF Template CSS (ugliness) restriction: [https://forum.espocrm.com/forum/gene...ss-limitations](https://forum.espocrm.com/forum/general/42599-workaround-to-tcpdf-css-limitations)
+1.  Custom Template PDF File Names - [https://forum.espocrm.com/forum/developer-help/54904-custom-template-pdf-file-names](https://forum.espocrm.com/forum/developer-help/54904-custom-template-pdf-file-names)
+2.  Print selected record as a single PDF\_ Page - [https://forum.espocrm.com/forum/developer-help/48782-template-for-printing-multiple-records-of-entity/page2](https://forum.espocrm.com/forum/developer-help/48782-template-for-printing-multiple-records-of-entity/page2)
+3.  Creating a button and bypass PDF Template CSS (ugliness) restriction: [https://forum.espocrm.com/forum/general/42599-workaround-to-tcpdf-css-limitations](https://forum.espocrm.com/forum/general/42599-workaround-to-tcpdf-css-limitations)
 
 **3.3 Require Coding - Related to Extensions**
 
-Creating new extensions? Use the Template:
-
-[https://github.com/espocrm/ext-template](https://github.com/espocrm/ext-template)
+Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-template](https://github.com/espocrm/ext-template)
 
 **3.4 Require Coding - Related to Webhook**
 
-1.  Creating portal user via WebHook - [https://forum.espocrm.com/forum/deve...-create-a-user](https://forum.espocrm.com/forum/developer-help/51714-php-code-to-create-a-user)
-2.  Encrypting data before saving it to the database (security) - [https://forum.espocrm.com/forum/deve...o-encrypt-data](https://forum.espocrm.com/forum/developer-help/53433-how-to-encrypt-data)
+1.  Creating portal user via WebHook - [https://forum.espocrm.com/forum/developer-help/51714-php-code-to-create-a-user](https://forum.espocrm.com/forum/developer-help/51714-php-code-to-create-a-user)
+2.  Encrypting data before saving it to the database (security) - [https://forum.espocrm.com/forum/developer-help/53433-how-to-encrypt-data](https://forum.espocrm.com/forum/developer-help/53433-how-to-encrypt-data)
 
 **3.5 Require Coding - Related to Entity & Field**
 
-1.  Default Multi-enum field - [https://forum.espocrm.com/forum/gene...ata-multi-enum](https://forum.espocrm.com/forum/general/62817-field-default-data-multi-enum)
-2.  Adding Scheduler Timeline table to Meeting Create sidebar - [https://forum.espocrm.com/forum/gene...3300#post63300](https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300)
+1.  Default Multi-enum field - [https://forum.espocrm.com/forum/general/62817-field-default-data-multi-enum](https://forum.espocrm.com/forum/general/62817-field-default-data-multi-enum)
+2.  Adding Scheduler Timeline table to Meeting Create sidebar - [https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300](https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300)
 
 **3.6 Require Coding - Related to Administration Panel**
 
-1.  Remove EspoCRM marketing extension iFrame in Admin side panel - [https://forum.espocrm.com/forum/gene...ews-from-admin](https://forum.espocrm.com/forum/general/62810-remove-official-extensions-news-from-admin)
+1.  Remove EspoCRM marketing extension iFrame in Admin side panel - [https://forum.espocrm.com/forum/gene...ews-from-admin](https://forum.espocrm.com/forum/gene...ews-from-admin)
 
 **3.7 Require Coding - Dynamic Handler**
 
-1.  Custom Javascript JS Validation of a Field (e.g. Case Status Close Validation) - [https://forum.espocrm.com/forum/deve...-js-validation](https://forum.espocrm.com/forum/developer-help/63141-custom-js-validation)
-2.  Limit appending of new record with custom conditions (+AJAX) - [https://forum.espocrm.com/forum/deve...ndler-and-ajax](https://forum.espocrm.com/forum/developer-help/63499-limit-appending-new-records-with-custom-conditions-using-dynamic-handler-and-ajax)
+1.  Custom Javascript JS Validation of a Field (e.g. Case Status Close Validation) - [https://forum.espocrm.com/forum/developer-help/63141-custom-js-validation](https://forum.espocrm.com/forum/developer-help/63141-custom-js-validation)
+2.  Limit appending of new record with custom conditions (+AJAX) - [https://forum.espocrm.com/forum/developer-help/63499-limit-appending-new-records-with-custom-conditions-using-dynamic-handler-and-ajax](https://forum.espocrm.com/forum/developer-help/63499-limit-appending-new-records-with-custom-conditions-using-dynamic-handler-and-ajax)
 
 **3.8 Require Coding - SMS/Phone/Call/VOIP**
 
-1.  Array and API (SMS Module Mobile) - [https://forum.espocrm.com/forum/deve...as-a-parameter](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
+1.  Array and API (SMS Module Mobile) - [https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
