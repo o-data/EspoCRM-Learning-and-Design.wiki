@@ -149,6 +149,7 @@ This section require you to do coding and file editing, can't be done using the 
 26.  LEFT JOIN in the backend - [https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend](https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend)
 27.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
 28.  Alias / Custom Link Name in URL Website -
+29.  Update Email by Backend - https://forum.espocrm.com/forum/general/63741-update-contact-email-using-formula?p=63743#post63743
 
 **3.2 Require Coding - Related to PDF**
 
