@@ -87,6 +87,8 @@ The section below is information that may be helpful if you want to code/develop
 2.  [yurikuzn](https://forum.espocrm.com/member/4-yurikuzn) **\-** Developer
 3.  [AlexAv](https://forum.espocrm.com/member/13-alexav) - EspoCRM Team
 
+FAQ / Common Question - https://www.espocrm.com/help/common-questions
+
 **2.13 EXTERNAL PARTY**  
 **2.13a Tools**  
 **Mobile Phone App**  
