@@ -77,7 +77,7 @@ Discussion thread: https://forum.espocrm.com/forum/general/54706-learning-espocr
 
 **2.10a(?) Official Extensions**
 
-1.   Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
+1.  Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
 
 **2.11 Administration Details / Server Developer**
 
@@ -156,6 +156,7 @@ This section require you to do coding and file editing, can't be done using the 
 27.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
 28.  Alias / Custom Link Name in URL Website -
 29.  Update Email by Backend - https://forum.espocrm.com/forum/general/63741-update-contact-email-using-formula?p=63743#post63743
+30.  Adding WhatsApp (icon + integration?) - https://forum.espocrm.com/forum/developer-help/63566-icon-whatsapp-in-phone-link
 
 **3.2 Require Coding - Related to PDF**
 
