@@ -75,6 +75,10 @@ Discussion thread: https://forum.espocrm.com/forum/general/54706-learning-espocr
 4.  (Code) Make List View Column resize through drag rather than static Column Width % - [https://forum.espocrm.com/forum/feat...-expand-column](https://forum.espocrm.com/forum/feature-requests/49975-expand-column)
 5.  (Code + Extension) Create Bootscrap Dashboot Widget (Homepage) - [https://forum.espocrm.com/forum/deve...side-a-dashlet](https://forum.espocrm.com/forum/developer-help/62891-tutorial-how-to-create-a-bootstrap-dashboard-progress-cards-widget-inside-a-dashlet)
 
+**2.10a(?) Official Extensions**
+
+1.   Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
+
 **2.11 Administration Details / Server Developer**
 
 The section below is information that may be helpful if you want to code/develop.
@@ -172,6 +176,7 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 
 1.  Default Multi-enum field - [https://forum.espocrm.com/forum/general/62817-field-default-data-multi-enum](https://forum.espocrm.com/forum/general/62817-field-default-data-multi-enum)
 2.  Adding Scheduler Timeline table to Meeting Create sidebar - [https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300](https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300)
+3.  Contact Name Field to Custom Entity - https://forum.espocrm.com/forum/general/63878-contact-name-field-to-custom-entity
 
 **3.6 Require Coding - Related to Administration Panel**
 
