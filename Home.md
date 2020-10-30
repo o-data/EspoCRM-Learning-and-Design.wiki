@@ -178,6 +178,7 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 1.  Default Multi-enum field - [https://forum.espocrm.com/forum/general/62817-field-default-data-multi-enum](https://forum.espocrm.com/forum/general/62817-field-default-data-multi-enum)
 2.  Adding Scheduler Timeline table to Meeting Create sidebar - [https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300](https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300)
 3.  Contact Name Field to Custom Entity - https://forum.espocrm.com/forum/general/63878-contact-name-field-to-custom-entity
+4.   Update Parent Entity view (Quote/Sales Order) - https://forum.espocrm.com/forum/developer-help/64048-update-parent-entity-view-quote-sales-order
 
 **3.6 Require Coding - Related to Administration Panel**
 
