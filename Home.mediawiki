@@ -17,7 +17,7 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 
 1.  Installation Guide (basic guides) - https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980
 
-#### **2.1 General**
+**2.1 General**
 
 1.  Three way relationship and foreign link - [https://forum.espocrm.com/forum/gene...reign-entities](https://forum.espocrm.com/forum/general/61754-problem-with-relationship-between-three-foreign-entities)
 
