@@ -7,9 +7,11 @@ Discussion thread: https://forum.espocrm.com/forum/general/54706-learning-espocr
 Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 
 ---
+
 [Table of Contents](#table-of-contents)
-  * [Headers](#headers)
-      - [? Installation](#--installation)
+
+*   [Headers](#headers)
+    *   [? Installation](#--installation)
 
 ---
 
@@ -17,11 +19,11 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 
 1.  Installation Guide (basic guides) - https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980
 
-**2.1 General**
+#### **2.1 General**
 
 1.  Three way relationship and foreign link - [https://forum.espocrm.com/forum/gene...reign-entities](https://forum.espocrm.com/forum/general/61754-problem-with-relationship-between-three-foreign-entities)
 
-**2.2 Server CRM\_ Installation Maintenance and Administration**
+#### **2.2 Server CRM\_ Installation Maintenance and Administration**
 
 1.  Cleanup Jobs (Job\_) CRON Schedule - [https://forum.espocrm.com/forum/feat...hedule-job-log](https://forum.espocrm.com/forum/feature-requests/62020-option-to-log-specific-status-for-schedule-job-log)
 2.  Memory Time Out and Uploading Large File (including Import) - [https://forum.espocrm.com/forum/gene...ng-large-files](https://forum.espocrm.com/forum/general/61868-uploading-large-files)
