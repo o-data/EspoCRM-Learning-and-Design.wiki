@@ -50,15 +50,16 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 ### **2.6 Formula**
 
 1.  Date change by event in Opportunities - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/61606-date-change-by-event-in-opportunities)
-2.  Auto fill Postcode from Street Name (City) -https://forum.espocrm.com/forum/developer-help/61770-autofill-postcode-and-district-after-choosing-street
-3.  Copy field to another Entity - [https://forum.espocrm.com/forum/gene...edit-in-second](https://forum.espocrm.com/forum/general/61909-copying-content-of-textbox-from-one-entity-to-second-and-edit-in-second)
-4.  Month and Date convert to Period Quarter (e.g. Quarter1 Q1\_\_ Quarter 4) - [https://forum.espocrm.com/forum/gene...rtal#post62675](https://forum.espocrm.com/forum/general/62675-how-to-configure-formula-for-date-format-quartal#post62675)
-5.  Formula to have record Name as ParentName - [https://forum.espocrm.com/forum/gene...-entity-fields](https://forum.espocrm.com/forum/general/59284-default-value-for-call-name-using-entity-fields)
-6.  Using Formula, adding Formula. Dragging or retrieving data from other entity or data - [https://forum.espocrm.com/forum/deve...o-case-account](https://forum.espocrm.com/forum/developer-help/54901-help-request-document-relationship-to-case-account)
-7.  If false/true then set condition (blank null) - [https://forum.espocrm.com/forum/gene...0168#post60168](https://forum.espocrm.com/forum/general/60149-help-formula-if-checkbox-is-true-date-should-be-none-blank?p=60168#post60168)
-8.  Default field name from Entity - https://forum.espocrm.com/forum/developer-help/59284-default-value-for-call-name-using-entity-fields#post62828
-9.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
-10.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
+2.  Get only Year from DateField - https://forum.espocrm.com/forum/general/64094-get-only-year-from-datefield
+3.  Auto fill Postcode from Street Name (City) -https://forum.espocrm.com/forum/developer-help/61770-autofill-postcode-and-district-after-choosing-street
+4.  Copy field to another Entity - [https://forum.espocrm.com/forum/gene...edit-in-second](https://forum.espocrm.com/forum/general/61909-copying-content-of-textbox-from-one-entity-to-second-and-edit-in-second)
+5.  Month and Date convert to Period Quarter (e.g. Quarter1 Q1\_\_ Quarter 4) - [https://forum.espocrm.com/forum/gene...rtal#post62675](https://forum.espocrm.com/forum/general/62675-how-to-configure-formula-for-date-format-quartal#post62675)
+6.  Formula to have record Name as ParentName - [https://forum.espocrm.com/forum/gene...-entity-fields](https://forum.espocrm.com/forum/general/59284-default-value-for-call-name-using-entity-fields)
+7.  Using Formula, adding Formula. Dragging or retrieving data from other entity or data - [https://forum.espocrm.com/forum/deve...o-case-account](https://forum.espocrm.com/forum/developer-help/54901-help-request-document-relationship-to-case-account)
+8.  If false/true then set condition (blank null) - [https://forum.espocrm.com/forum/gene...0168#post60168](https://forum.espocrm.com/forum/general/60149-help-formula-if-checkbox-is-true-date-should-be-none-blank?p=60168#post60168)
+9.  Default field name from Entity - https://forum.espocrm.com/forum/developer-help/59284-default-value-for-call-name-using-entity-fields#post62828
+10.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
+11.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
 
 ### **2.7 FAQ\_ Questions and Answer**
 
