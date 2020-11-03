@@ -17,6 +17,7 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 ### **2.1 General**
 
 1.  Three way relationship and foreign link - [https://forum.espocrm.com/forum/gene...reign-entities](https://forum.espocrm.com/forum/general/61754-problem-with-relationship-between-three-foreign-entities)
+2.  Make Public (Portal) Knowledge Base without login - https://forum.espocrm.com/forum/general/47866-public-knowledge-base
 
 ### **2.2 Server CRM\_ Installation Maintenance and Administration**
 
