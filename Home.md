@@ -83,9 +83,10 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 4.  (Code) Make List View Column resize through drag rather than static Column Width % - [https://forum.espocrm.com/forum/feat...-expand-column](https://forum.espocrm.com/forum/feature-requests/49975-expand-column)
 5.  (Code + Extension) Create Bootscrap Dashboot Widget (Homepage) - [https://forum.espocrm.com/forum/deve...side-a-dashlet](https://forum.espocrm.com/forum/developer-help/62891-tutorial-how-to-create-a-bootstrap-dashboard-progress-cards-widget-inside-a-dashlet)
 
-### **2.10a(?) Official Extensions**
+### **2.10a(?) Official EspoCRM Extensions**
 
 1.  Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
+2.  Compatibility older AdvancePack with EspoCRM 6.x - https://forum.espocrm.com/forum/extensions/64076-compatibility-older-advancepack-with-espocrm-6-x
 
 ### **2.11 Administration Details / Server Developer**
 
@@ -103,7 +104,8 @@ The section below is information that may be helpful if you want to code/develop
 
 FAQ / Common Question - https://www.espocrm.com/help/common-questions
 
-### **2.13 EXTERNAL PARTY**  
+### **2.13 EXTERNAL PARTY**
+
 **2.13a Tools**  
 **Mobile Phone App**  
 **iOS/iPhone/Apple**
