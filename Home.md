@@ -61,6 +61,7 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 9.  Default field name from Entity - https://forum.espocrm.com/forum/developer-help/59284-default-value-for-call-name-using-entity-fields#post62828
 10.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
 11.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
+12.  Default Image field - https://forum.espocrm.com/forum/general/64141-default-image-in-image-field
 
 ### **2.7 FAQ\_ Questions and Answer**
 
