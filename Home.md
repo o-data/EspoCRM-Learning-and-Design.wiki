@@ -200,6 +200,7 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 2.  Adding Scheduler Timeline table to Meeting Create sidebar - [https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300](https://forum.espocrm.com/forum/general/63253-how-to-show-scheduler-in-meeting-creation?p=63300#post63300)
 3.  Contact Name Field to Custom Entity - https://forum.espocrm.com/forum/general/63878-contact-name-field-to-custom-entity
 4.  Update Parent Entity view (Quote/Sales Order) - https://forum.espocrm.com/forum/developer-help/64048-update-parent-entity-view-quote-sales-order
+5.  Enable Multi-Link for Contact in Accounts - https://forum.espocrm.com/forum/extensions/64200-question-for-the-bpm
 
 **3.6 Require Coding - Related to Administration Panel**
 
