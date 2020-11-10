@@ -214,3 +214,7 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 **3.8 Require Coding - SMS/Phone/Call/VOIP**
 
 1.  Array and API (SMS Module Mobile) - [https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
+
+**3.8 Require Coding - Button**
+
+1.  Create Button to Re-calculate/run Formula - [https://forum.espocrm.com/forum/general/64206-possibility-to-recalculate-the-formulas-by-formula](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
