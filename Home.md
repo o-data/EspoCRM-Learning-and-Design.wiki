@@ -84,8 +84,9 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 1.  Interface Mortification GUI\_ File Location - [https://forum.espocrm.com/forum/deve...ange-something](https://forum.espocrm.com/forum/developer-help/61108-reference-espo-gui-script-map-guide-where-can-i-change-something)
 2.  Percentage fill field float - [https://forum.espocrm.com/forum/gene...ing-percentage](https://forum.espocrm.com/forum/general/62262-filling-percentage)
 3.  Change Favicon: [https://forum.espocrm.com/forum/deve...ge-the-favicon](https://forum.espocrm.com/forum/developer-help/56815-how-to-change-the-favicon)
-4.  (Code) Make List View Column resize through drag rather than static Column Width % - [https://forum.espocrm.com/forum/feat...-expand-column](https://forum.espocrm.com/forum/feature-requests/49975-expand-column)
-5.  (Code + Extension) Create Bootscrap Dashboot Widget (Homepage) - [https://forum.espocrm.com/forum/deve...side-a-dashlet](https://forum.espocrm.com/forum/developer-help/62891-tutorial-how-to-create-a-bootstrap-dashboard-progress-cards-widget-inside-a-dashlet)
+4.  Custom Icon - https://forum.espocrm.com/forum/developer-help/64396-location-of-icons
+5.  (Code) Make List View Column resize through drag rather than static Column Width % - [https://forum.espocrm.com/forum/feat...-expand-column](https://forum.espocrm.com/forum/feature-requests/49975-expand-column)
+6.  (Code + Extension) Create Bootscrap Dashboot Widget (Homepage) - [https://forum.espocrm.com/forum/deve...side-a-dashlet](https://forum.espocrm.com/forum/developer-help/62891-tutorial-how-to-create-a-bootstrap-dashboard-progress-cards-widget-inside-a-dashlet)
 
 ### **2.10a(?) Official EspoCRM Extensions**
 
@@ -218,3 +219,4 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 **3.8 Require Coding - Button**
 
 1.  Create Button to Re-calculate/run Formula - [https://forum.espocrm.com/forum/general/64206-possibility-to-recalculate-the-formulas-by-formula](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
+2.  Button appear by Status change & Rental Application - https://forum.espocrm.com/forum/developer-help/64074-custom-buttons?p=64475#post64475
