@@ -1,4 +1,5 @@
 The unofficial roadmap & wishlist.
 
-*   [x] [Create Event from ICS Calendar](https://forum.espocrm.com/forum/feature-requests/63721-invitation-from-outside?p=63766#post63766)
 *   [ ] Support SVG Image
+*   [x] [Create Event from ICS Calendar](https://forum.espocrm.com/forum/feature-requests/63721-invitation-from-outside?p=63766#post63766)
+*   [ ] [Group Navigation Bar (Menu)](https://forum.espocrm.com/forum/developer-help/33178-submenus-for-grouping-related-entities?p=64804#post64804)
