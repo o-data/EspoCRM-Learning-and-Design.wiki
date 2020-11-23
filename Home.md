@@ -94,6 +94,10 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 1.  Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
 2.  Compatibility older AdvancePack with EspoCRM 6.x - https://forum.espocrm.com/forum/extensions/64076-compatibility-older-advancepack-with-espocrm-6-x
 
+**2.10b(?) AdvancedPack**
+
+1.  Sending Telegram message with attribute (field template) -https://forum.espocrm.com/forum/general/64665-attribute-to-telegram 
+
 ### **2.11 Administration Details / Server Developer**
 
 The section below is information that may be helpful if you want to code/develop.
