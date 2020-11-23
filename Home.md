@@ -218,12 +218,15 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 
 1.  Array and API (SMS Module Mobile) - [https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
 
-**3.8 Require Coding - Button**
+**3.9 Require Coding - Button**
 
 1.  Create Button to Re-calculate/run Formula - [https://forum.espocrm.com/forum/general/64206-possibility-to-recalculate-the-formulas-by-formula](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
 2.  Button appear by Status change & Rental Application - https://forum.espocrm.com/forum/developer-help/64074-custom-buttons?p=64475#post64475
-3.  DHL Shipping CSV Import and Export - https://forum.espocrm.com/forum/extensions/53544-script-to-generate-csv-for-dhl-online-frankierung-csv-import
 
-**3.9 Require Coding - Script**
+**3.10 Require Coding - Script**
 
 1.  DHL Shipping CSV Import and Export - https://forum.espocrm.com/forum/extensions/53544-script-to-generate-csv-for-dhl-online-frankierung-csv-import
+
+**3.11 Require Coding - Stream**
+
+1.  Hide (Disable) attachment in feature Stream - https://forum.espocrm.com/forum/general/64710-disable-attachment-in-stream
