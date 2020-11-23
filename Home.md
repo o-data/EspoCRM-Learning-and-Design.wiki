@@ -58,10 +58,11 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 6.  Formula to have record Name as ParentName - [https://forum.espocrm.com/forum/gene...-entity-fields](https://forum.espocrm.com/forum/general/59284-default-value-for-call-name-using-entity-fields)
 7.  Using Formula, adding Formula. Dragging or retrieving data from other entity or data - [https://forum.espocrm.com/forum/deve...o-case-account](https://forum.espocrm.com/forum/developer-help/54901-help-request-document-relationship-to-case-account)
 8.  If false/true then set condition (blank null) - [https://forum.espocrm.com/forum/gene...0168#post60168](https://forum.espocrm.com/forum/general/60149-help-formula-if-checkbox-is-true-date-should-be-none-blank?p=60168#post60168)
-9.  Default field name from Entity - https://forum.espocrm.com/forum/developer-help/59284-default-value-for-call-name-using-entity-fields#post62828
-10.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
-11.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
-12.  Default Image field - https://forum.espocrm.com/forum/general/64141-default-image-in-image-field
+9.  ifThen update another entity field - https://forum.espocrm.com/forum/general/64690-change-the-value-of-one-entity-field-when-changing-a-value-in-another-entity
+10.  Default field name from Entity - https://forum.espocrm.com/forum/developer-help/59284-default-value-for-call-name-using-entity-fields#post62828
+11.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
+12.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
+13.  Default Image field - https://forum.espocrm.com/forum/general/64141-default-image-in-image-field
 
 ### **2.7 FAQ\_ Questions and Answer**
 
