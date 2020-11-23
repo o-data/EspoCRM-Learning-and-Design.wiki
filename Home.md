@@ -96,7 +96,7 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 
 **2.10b(?) AdvancedPack**
 
-1.  Sending Telegram message with attribute (field template) -https://forum.espocrm.com/forum/general/64665-attribute-to-telegram 
+1.  Sending Telegram message with attribute (field template) -https://forum.espocrm.com/forum/general/64665-attribute-to-telegram
 
 ### **2.11 Administration Details / Server Developer**
 
@@ -187,7 +187,7 @@ This section require you to do coding and file editing, can't be done using the 
 
 **3.2 Require Coding - Related to PDF**
 
-1.  Custom Template PDF File Names - [https://forum.espocrm.com/forum/developer-help/54904-custom-template-pdf-file-names](https://forum.espocrm.com/forum/developer-help/54904-custom-template-pdf-file-names)
+1.  Custom Template PDF File Names (and PDF Library discussion) - [https://forum.espocrm.com/forum/developer-help/54904-custom-template-pdf-file-names](https://forum.espocrm.com/forum/developer-help/54904-custom-template-pdf-file-names)
 2.  Print selected record as a single PDF\_ Page - [https://forum.espocrm.com/forum/developer-help/48782-template-for-printing-multiple-records-of-entity/page2](https://forum.espocrm.com/forum/developer-help/48782-template-for-printing-multiple-records-of-entity/page2)
 3.  Creating a button and bypass PDF Template CSS (ugliness) restriction: [https://forum.espocrm.com/forum/general/42599-workaround-to-tcpdf-css-limitations](https://forum.espocrm.com/forum/general/42599-workaround-to-tcpdf-css-limitations)
 4.  Custom Template Helper (new PDF Function) - https://forum.espocrm.com/forum/general/64865-logical-operators-in-pdf-template
