@@ -184,6 +184,7 @@ This section require you to do coding and file editing, can't be done using the 
 28.  Alias / Custom Link Name in URL Website -
 29.  Update Email by Backend - https://forum.espocrm.com/forum/general/63741-update-contact-email-using-formula?p=63743#post63743
 30.  Adding WhatsApp (icon + integration?) - https://forum.espocrm.com/forum/developer-help/63566-icon-whatsapp-in-phone-link
+31.  Complex Expression for Replace (and/or stringReplace Formula)- https://forum.espocrm.com/forum/general/64932-formula-replace-v6
 
 **3.2 Require Coding - Related to PDF**
 
