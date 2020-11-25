@@ -235,3 +235,7 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 **3.11 Require Coding - Stream**
 
 1.  Hide (Disable) attachment in feature Stream - https://forum.espocrm.com/forum/general/64710-disable-attachment-in-stream
+
+**3.12 Require Coding - Security of EspoCRM**
+
+1.  Encrypting (Encryption) of Data - https://forum.espocrm.com/forum/developer-help/53433-how-to-encrypt-data
