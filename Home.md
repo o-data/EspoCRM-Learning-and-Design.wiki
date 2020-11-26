@@ -90,6 +90,7 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 4.  Custom Icon - https://forum.espocrm.com/forum/developer-help/64396-location-of-icons
 5.  (Code) Make List View Column resize through drag rather than static Column Width % - [https://forum.espocrm.com/forum/feat...-expand-column](https://forum.espocrm.com/forum/feature-requests/49975-expand-column)
 6.  (Code + Extension) Create Bootscrap Dashboot Widget (Homepage) - [https://forum.espocrm.com/forum/deve...side-a-dashlet](https://forum.espocrm.com/forum/developer-help/62891-tutorial-how-to-create-a-bootstrap-dashboard-progress-cards-widget-inside-a-dashlet)
+7.  (Code + Limited Setting) Change color (colours) in Calender - https://forum.espocrm.com/forum/feature-requests/23444-color
 
 ### **2.10a(?) Official EspoCRM Extensions**
 
