@@ -35,6 +35,7 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 3.  Tutorial - Calling External API To Populate Entities - [https://forum.espocrm.com/forum/deve...ulate-entities](https://forum.espocrm.com/forum/developer-help/62743-tutorial-calling-external-api-to-populate-entities)
 4.  (Code) Update Currency exchange rate through API - https://forum.espocrm.com/forum/developer-help/63731-updating-the-currency-rate-by-api
 5.  API HTTP Response - https://forum.espocrm.com/forum/developer-help/64691-external-api-response-after-http-request
+6.  POST Request with C# Application - https://forum.espocrm.com/forum/developer-help/65012-bad-request-on-post-to-account
 
 ### **2.4 Webhook**
 
