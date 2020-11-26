@@ -103,7 +103,7 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 
 The section below is information that may be helpful if you want to code/develop.
 
-<table><tbody><tr><td><strong>HTML/CSS:</strong></td><td>Bootstrap&nbsp;</td><td>https://getbootstrap.com/</td></tr><tr><td><strong>Print-to-PDF_ Template:</strong></td><td>TCPDF&nbsp;</td><td>https://tcpdf.org/</td></tr><tr><td><strong>Language/Code:</strong></td><td>Object Oriented PHP / JS (Javascript)</td><td>&nbsp;</td></tr><tr><td><strong>API:</strong></td><td>RestAPI v1 / JSON&nbsp;</td><td>https://docs.openshift.com/container-platform/3.9/rest_api/index.html</td></tr><tr><td><strong>Field WYSIWYG</strong></td><td>Summernote&nbsp;</td><td>https://summernote.org/</td></tr><tr><td><strong>PHP version:</strong></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><strong>Library:</strong></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><strong>Calendar:</strong></td><td><strong>Full Calendar</strong></td><td><a href="https://fullcalendar.io/">https://fullcalendar.io/</a></td></tr></tbody></table>
+<table><tbody><tr><td><strong>HTML/CSS:</strong></td><td>Bootstrap&nbsp;</td><td>https://getbootstrap.com/</td></tr><tr><td><strong>Print-to-PDF_ Template:</strong></td><td>TCPDF&nbsp;</td><td>https://tcpdf.org/</td></tr><tr><td><strong>Language/Code:</strong></td><td>Object Oriented PHP / JS (Javascript)</td><td>&nbsp;</td></tr><tr><td><strong>API:</strong></td><td>RestAPI v1 / JSON&nbsp;</td><td>https://docs.openshift.com/container-platform/3.9/rest_api/index.html</td></tr><tr><td><strong>Field WYSIWYG</strong></td><td>Summernote&nbsp;</td><td>https://summernote.org/</td></tr><tr><td><strong>PHP version:</strong></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><strong>Library:</strong></td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td><strong>Calendar:</strong></td><td><strong>Full Calendar</strong></td><td><a href="https://fullcalendar.io/">https://fullcalendar.io/</a></td></tr><tr><td><strong>Translation:</strong></td><td>PO Format</td><td>https://poeditor.com/join/project/gLDKZtUF4i</td></tr></tbody></table>
 
 \----
 
@@ -114,6 +114,13 @@ The section below is information that may be helpful if you want to code/develop
 3.  [AlexAv](https://forum.espocrm.com/member/13-alexav) - EspoCRM Team
 
 FAQ / Common Question - https://www.espocrm.com/help/common-questions
+
+Official Links:
+
+1.  Code - https://github.com/espocrm/espocrm/
+2.  Website - https://www.espocrm.com/
+3.  Forum - https://forum.espocrm.com/
+4.  Documents (official) - https://docs.espocrm.com/
 
 ### **2.13 EXTERNAL PARTY**
 
