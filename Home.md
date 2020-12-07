@@ -251,3 +251,7 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 **3.12 Require Coding - Security of EspoCRM**
 
 1.  Encrypting (Encryption) of Data - https://forum.espocrm.com/forum/developer-help/53433-how-to-encrypt-data
+
+**3.13 Require Coding - Tutorials and Guide**
+
+1.  Custom Code in v6 (refactoring) by telecastg - https://forum.espocrm.com/forum/developer-help/65066-tips-for-adapting-previous-custom-code-to-work-with-espo-6-0
