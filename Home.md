@@ -79,6 +79,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 1.  Count Opportunities of a certain Sale Type per Contact - [https://forum.espocrm.com/forum/gene...pe-per-contact](https://forum.espocrm.com/forum/general/62300-how-to-count-opportunities-of-a-certain-sale-type-per-contact)
 2.  Create Portal User through Workflow - [https://forum.espocrm.com/forum/gene...list#post59002](https://forum.espocrm.com/forum/general/58998-add-portal-user-entity-in-workflow-entity-list#post59002)
 3.  Set/Create User Password Expiration time - https://forum.espocrm.com/forum/general/60632-how-to-set-user-password-expiration
+4.  Send Message to MS Teams Channel with AdvancedPack - https://forum.espocrm.com/forum/developer-help/65194-send-message-to-ms-teams-channel-with-advancedpack
 
 ### **2.9 Theme**
 
