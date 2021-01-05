@@ -96,7 +96,8 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 6.  (Code + Extension) Create Bootscrap Dashboot Widget (Homepage) - [https://forum.espocrm.com/forum/deve...side-a-dashlet](https://forum.espocrm.com/forum/developer-help/62891-tutorial-how-to-create-a-bootstrap-dashboard-progress-cards-widget-inside-a-dashlet)
 7.  (Code + Limited Setting) Change color (colours) in Calendar - https://forum.espocrm.com/forum/feature-requests/23444-color
 8.  (Code) Change Logo of Calendar and Navigationbar - https://forum.espocrm.com/forum/developer-help/64998-i-can-t-change-the-calendar-color#post65045
-9.  (Lifehack) Hide or "Minimized" Accordion style details layout - https://forum.espocrm.com/forum/general/62097-hiding-panels-on-detail-layout
+9.  (Lifehack) Hide or "Minimized" Accordion style details layout - [https://forum.espocrm.com/forum/general/62097-hiding-panels-on-detail-layout](https://forum.espocrm.com/forum/general/62097-hiding-panels-on-detail-layout)
+10.  EspoCRM linking to Website Description Field blurb except (ApplicationName) - https://forum.espocrm.com/forum/feature-requests/62410-adding-description-field-similar-to-applicationname
 
 ### **2.10a(?) Official EspoCRM Extensions**
 
