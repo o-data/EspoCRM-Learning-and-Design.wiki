@@ -68,7 +68,8 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 
 ### **2.6a Template PDF (Print-to-PDF\_)**
 
-1.  Email Printing Attachment's image to PDF - https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66160#post66160
+1.  Email Printing Attachment's image to PDF - [https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66160#post66160](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66160#post66160)
+2.  Listing all Contact in a meeting and/or All Meeting of a Contact (Should work for other entity too, e.g. Account) - https://forum.espocrm.com/forum/general/66141-template-show-list-of-attended-meetings-of-a-contact
 
 ### **2.7 FAQ\_ Questions and Answer**
 
