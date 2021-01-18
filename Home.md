@@ -26,7 +26,8 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 3.  Forcing TLS\_ 1.2 Encryption with Database - [https://forum.espocrm.com/forum/inst...ls-1-2-support](https://forum.espocrm.com/forum/installation-and-upgrade-help/61639-install-with-tls-1-2-support)
 4.  User Action History Clean Up (Audit Logs) time - [https://forum.espocrm.com/forum/gene...action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
 5.  Custom Folder / Modification to EspoCRM file location - [https://forum.espocrm.com/forum/gene...2138#post62138](https://forum.espocrm.com/forum/general/62067-espocrm-went-back-to-install-even-after-i-had-things-running?p=62138#post62138)
-6.  Disable/Bypass (forced) CLI and Update through GUI without needing CLI - https://forum.espocrm.com/forum/installation-and-upgrade-help/64101-upgrade-from-5-9-4-6-0-3-without-cli
+6.  Disable/Bypass (forced) CLI and Update through GUI without needing CLI - [https://forum.espocrm.com/forum/installation-and-upgrade-help/64101-upgrade-from-5-9-4-6-0-3-without-cli](https://forum.espocrm.com/forum/installation-and-upgrade-help/64101-upgrade-from-5-9-4-6-0-3-without-cli)
+7.  Cloning Entity (Clone, Copy, Duplicate) - https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm
 
 ### **2.3 API & Integration**
 
