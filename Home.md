@@ -53,19 +53,20 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 
 ### **2.6 Formula**
 
-1.  Date change by event in Opportunities - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/61606-date-change-by-event-in-opportunities)
-2.  Get only Year from DateField - https://forum.espocrm.com/forum/general/64094-get-only-year-from-datefield
-3.  Auto fill Postcode from Street Name (City) -https://forum.espocrm.com/forum/developer-help/61770-autofill-postcode-and-district-after-choosing-street
-4.  Copy field to another Entity - [https://forum.espocrm.com/forum/gene...edit-in-second](https://forum.espocrm.com/forum/general/61909-copying-content-of-textbox-from-one-entity-to-second-and-edit-in-second)
-5.  Month and Date convert to Period Quarter (e.g. Quarter1 Q1\_\_ Quarter 4) - [https://forum.espocrm.com/forum/gene...rtal#post62675](https://forum.espocrm.com/forum/general/62675-how-to-configure-formula-for-date-format-quartal#post62675)
-6.  Formula to have record Name as ParentName - [https://forum.espocrm.com/forum/gene...-entity-fields](https://forum.espocrm.com/forum/general/59284-default-value-for-call-name-using-entity-fields)
-7.  Using Formula, adding Formula. Dragging or retrieving data from other entity or data - [https://forum.espocrm.com/forum/deve...o-case-account](https://forum.espocrm.com/forum/developer-help/54901-help-request-document-relationship-to-case-account)
-8.  If false/true then set condition (blank null) - [https://forum.espocrm.com/forum/gene...0168#post60168](https://forum.espocrm.com/forum/general/60149-help-formula-if-checkbox-is-true-date-should-be-none-blank?p=60168#post60168)
-9.  ifThen update another entity field - https://forum.espocrm.com/forum/general/64690-change-the-value-of-one-entity-field-when-changing-a-value-in-another-entity
-10.  Default field name from Entity - https://forum.espocrm.com/forum/developer-help/59284-default-value-for-call-name-using-entity-fields#post62828
-11.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
-12.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
-13.  Default Image field - [https://forum.espocrm.com/forum/general/64141-default-image-in-image-field](https://forum.espocrm.com/forum/general/64141-default-image-in-image-field)
+1.  Adding custom formula function (PHP) "Proper Case" ucwords() - https://forum.espocrm.com/forum/general/66341-formula-proper-for-string
+2.  Date change by event in Opportunities - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/61606-date-change-by-event-in-opportunities)
+3.  Get only Year from DateField - https://forum.espocrm.com/forum/general/64094-get-only-year-from-datefield
+4.  Auto fill Postcode from Street Name (City) -https://forum.espocrm.com/forum/developer-help/61770-autofill-postcode-and-district-after-choosing-street
+5.  Copy field to another Entity - [https://forum.espocrm.com/forum/gene...edit-in-second](https://forum.espocrm.com/forum/general/61909-copying-content-of-textbox-from-one-entity-to-second-and-edit-in-second)
+6.  Month and Date convert to Period Quarter (e.g. Quarter1 Q1\_\_ Quarter 4) - [https://forum.espocrm.com/forum/gene...rtal#post62675](https://forum.espocrm.com/forum/general/62675-how-to-configure-formula-for-date-format-quartal#post62675)
+7.  Formula to have record Name as ParentName - [https://forum.espocrm.com/forum/gene...-entity-fields](https://forum.espocrm.com/forum/general/59284-default-value-for-call-name-using-entity-fields)
+8.  Using Formula, adding Formula. Dragging or retrieving data from other entity or data - [https://forum.espocrm.com/forum/deve...o-case-account](https://forum.espocrm.com/forum/developer-help/54901-help-request-document-relationship-to-case-account)
+9.  If false/true then set condition (blank null) - [https://forum.espocrm.com/forum/gene...0168#post60168](https://forum.espocrm.com/forum/general/60149-help-formula-if-checkbox-is-true-date-should-be-none-blank?p=60168#post60168)
+10.  ifThen update another entity field - https://forum.espocrm.com/forum/general/64690-change-the-value-of-one-entity-field-when-changing-a-value-in-another-entity
+11.  Default field name from Entity - https://forum.espocrm.com/forum/developer-help/59284-default-value-for-call-name-using-entity-fields#post62828
+12.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
+13.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
+14.  Default Image field - [https://forum.espocrm.com/forum/general/64141-default-image-in-image-field](https://forum.espocrm.com/forum/general/64141-default-image-in-image-field)
 
 ### **2.6a Template PDF (Print-to-PDF\_)**
 
