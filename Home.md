@@ -152,7 +152,11 @@ Official Links:
 
 1.  Progressive Web App (Self-Create your App) - https://forum.espocrm.com/forum/feature-requests/37063-mobile-app-for-ios?p=64040#post64040
 2.  BreakFree - Return from inactivity in September 2020! Update is planned to make it compatible again. [https://breakfreeapp.com/](https://breakfreeapp.com/) -- (Forum member
-3.  Obi CRM App - (Pay 2 Use) 15 Days Trial -  https://play.google.com/store/apps/details?id=com.obicrmmobileapp&hl -- (Forum member: [**obicrmapp**](https://forum.espocrm.com/member/8019-obicrmapp)**) -** Discussion thread - **https://forum.espocrm.com/forum/extensions/63758-mobile-app-for-espocrm**
+3.  Obi CRM App - (Pay 2 Use) 15 Days Trial -  https://play.google.com/store/apps/details?id=com.obicrmmobileapp&hl -- (Forum member: [**obicrmapp**](https://forum.espocrm.com/member/8019-obicrmapp)**) -** Discussion thread - [**https://forum.espocrm.com/forum/extensions/63758-mobile-app-for-espocrm**](https://forum.espocrm.com/forum/extensions/63758-mobile-app-for-espocrm)
+
+**Web-browser** (Firefox, Chrome, Internet Explorer)
+
+1.  Download multiple attachment (or documents?) quickly with addon - [https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66440#post66440](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66440#post66440) DownThemAll
 
 ### **2.13b Sync / Integration / API Call, Read, Post, Get**
 
