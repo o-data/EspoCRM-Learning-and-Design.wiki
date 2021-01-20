@@ -245,7 +245,8 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 3.  Contact Name Field to Custom Entity - https://forum.espocrm.com/forum/general/63878-contact-name-field-to-custom-entity
 4.  Update Parent Entity view (Quote/Sales Order) - https://forum.espocrm.com/forum/developer-help/64048-update-parent-entity-view-quote-sales-order
 5.  Enable Multi-Link for Contact in Accounts - https://forum.espocrm.com/forum/extensions/64200-question-for-the-bpm
-6.  Changing Max Length of Field (non-var field) (Enum, link) - https://forum.espocrm.com/forum/general/64995-change-max-length-enum-link-fields
+6.  Changing Max Length of Field (non-var field) (Enum, link) - [https://forum.espocrm.com/forum/general/64995-change-max-length-enum-link-fields](https://forum.espocrm.com/forum/general/64995-change-max-length-enum-link-fields)
+7.  Adding Middlename/Nickname/**Suffix** name field (Full Name) - https://forum.espocrm.com/forum/feature-requests/21033-addition-of-middle-name?p=66454#post66454
 
 **3.6 Require Coding - Related to Administration Panel**
 
