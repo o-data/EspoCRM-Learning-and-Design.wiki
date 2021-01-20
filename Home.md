@@ -68,7 +68,8 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 12.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
 13.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
 14.  Default Image field - [https://forum.espocrm.com/forum/general/64141-default-image-in-image-field](https://forum.espocrm.com/forum/general/64141-default-image-in-image-field)
-15.  Adding a QRCode (Barcode) to open your EspoCRM website/link - https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry
+15.  Adding a QRCode (Barcode) to open your EspoCRM website/link - [https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry](https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry)
+16.  Copying one field from another entity through Formula - https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another
 
 ### **2.6a Template PDF (Print-to-PDF\_)**
 
