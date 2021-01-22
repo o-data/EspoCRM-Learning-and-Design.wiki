@@ -69,7 +69,8 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 13.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
 14.  Default Image field - [https://forum.espocrm.com/forum/general/64141-default-image-in-image-field](https://forum.espocrm.com/forum/general/64141-default-image-in-image-field)
 15.  Adding a QRCode (Barcode) to open your EspoCRM website/link - [https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry](https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry)
-16.  Copying one field from another entity through Formula - https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another
+16.  Copying one field from another entity through Formula - [https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another](https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another)
+17.  Lead name as call name - https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling
 
 ### **2.6a Template PDF (Print-to-PDF\_)**
 
