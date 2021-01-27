@@ -21,14 +21,15 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 
 ### **2.2 Server EspoCRM\_ Installation, Maintenance, Update and Administration**
 
-1.  Cleanup Jobs (Job\_) CRON Schedule - [https://forum.espocrm.com/forum/feat...hedule-job-log](https://forum.espocrm.com/forum/feature-requests/62020-option-to-log-specific-status-for-schedule-job-log)
-2.  Memory Time Out and Uploading Large File (including Import) - [https://forum.espocrm.com/forum/gene...ng-large-files](https://forum.espocrm.com/forum/general/61868-uploading-large-files)
-3.  Forcing TLS\_ 1.2 Encryption with Database - [https://forum.espocrm.com/forum/inst...ls-1-2-support](https://forum.espocrm.com/forum/installation-and-upgrade-help/61639-install-with-tls-1-2-support)
-4.  User Action History Clean Up (Audit Logs) time - [https://forum.espocrm.com/forum/gene...action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
-5.  Custom Folder / Modification to EspoCRM file location - [https://forum.espocrm.com/forum/gene...2138#post62138](https://forum.espocrm.com/forum/general/62067-espocrm-went-back-to-install-even-after-i-had-things-running?p=62138#post62138)
-6.  Disable/Bypass (forced) CLI and Update through GUI without needing CLI - [https://forum.espocrm.com/forum/installation-and-upgrade-help/64101-upgrade-from-5-9-4-6-0-3-without-cli](https://forum.espocrm.com/forum/installation-and-upgrade-help/64101-upgrade-from-5-9-4-6-0-3-without-cli)
-7.  Cloning Entity (Clone, Copy, Duplicate) - [https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm](https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm)
-8.  Email setting - Microsoft Outlook Hotmail 365 SMTP Issue - https://forum.espocrm.com/forum/general/65617-how-to-sync-espocrm-with-office365-especially-with-smtp#post66469
+1.  Cleanup Jobs (Job\_) CRON Schedule - [https://forum.espocrm.com/forum/feat...hedule-job-log](https://forum.espocrm.com/forum/feat...hedule-job-log)
+2.  CRON Adding/activate in PLESK - https://forum.espocrm.com/forum/installation-and-upgrade-help/66679-unable-to-setup-cron-using-plesk
+3.  Memory Time Out and Uploading Large File (including Import) - [https://forum.espocrm.com/forum/gene...ng-large-files](https://forum.espocrm.com/forum/general/61868-uploading-large-files)
+4.  Forcing TLS\_ 1.2 Encryption with Database - [https://forum.espocrm.com/forum/inst...ls-1-2-support](https://forum.espocrm.com/forum/installation-and-upgrade-help/61639-install-with-tls-1-2-support)
+5.  User Action History Clean Up (Audit Logs) time - [https://forum.espocrm.com/forum/gene...action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
+6.  Custom Folder / Modification to EspoCRM file location - [https://forum.espocrm.com/forum/gene...2138#post62138](https://forum.espocrm.com/forum/general/62067-espocrm-went-back-to-install-even-after-i-had-things-running?p=62138#post62138)
+7.  Disable/Bypass (forced) CLI and Update through GUI without needing CLI - [https://forum.espocrm.com/forum/installation-and-upgrade-help/64101-upgrade-from-5-9-4-6-0-3-without-cli](https://forum.espocrm.com/forum/installation-and-upgrade-help/64101-upgrade-from-5-9-4-6-0-3-without-cli)
+8.  Cloning Entity (Clone, Copy, Duplicate) - [https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm](https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm)
+9.  Email setting - Microsoft Outlook Hotmail 365 SMTP Issue - https://forum.espocrm.com/forum/general/65617-how-to-sync-espocrm-with-office365-especially-with-smtp#post66469
 
 ### **2.3 API & Integration**
 
