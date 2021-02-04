@@ -192,7 +192,13 @@ Official Links:
 
 ---
 
-**3.1 Require Coding**  
+**3.1 Require Coding**
+
+**3.0 Coding Introduction**
+
+1.  Creating Extensions (Official Template) - need find link
+2.  Comments about Module vs Custom namespace - https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188
+
 This section require you to do coding and file editing, can't be done using the GUI.
 
 1.  Set which field get duplicate when using "Duplicate" - [https://forum.espocrm.com/forum/deve...icating-record](https://forum.espocrm.com/forum/developer-help/50802-set-values-on-duplicating-record)
