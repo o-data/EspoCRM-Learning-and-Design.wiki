@@ -64,14 +64,15 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 7.  Formula to have record Name as ParentName - [https://forum.espocrm.com/forum/gene...-entity-fields](https://forum.espocrm.com/forum/general/59284-default-value-for-call-name-using-entity-fields)
 8.  Using Formula, adding Formula. Dragging or retrieving data from other entity or data - [https://forum.espocrm.com/forum/deve...o-case-account](https://forum.espocrm.com/forum/developer-help/54901-help-request-document-relationship-to-case-account)
 9.  If false/true then set condition (blank null) - [https://forum.espocrm.com/forum/gene...0168#post60168](https://forum.espocrm.com/forum/general/60149-help-formula-if-checkbox-is-true-date-should-be-none-blank?p=60168#post60168)
-10.  ifThen update another entity field - https://forum.espocrm.com/forum/general/64690-change-the-value-of-one-entity-field-when-changing-a-value-in-another-entity
-11.  Default field name from Entity - https://forum.espocrm.com/forum/developer-help/59284-default-value-for-call-name-using-entity-fields#post62828
-12.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
-13.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
-14.  Default Image field - [https://forum.espocrm.com/forum/general/64141-default-image-in-image-field](https://forum.espocrm.com/forum/general/64141-default-image-in-image-field)
-15.  Adding a QRCode (Barcode) to open your EspoCRM website/link - [https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry](https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry)
-16.  Copying one field from another entity through Formula - [https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another](https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another)
-17.  Lead name as call name - https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling
+10.  ifThen update another entity field - [https://forum.espocrm.com/forum/general/64690-change-the-value-of-one-entity-field-when-changing-a-value-in-another-entity](https://forum.espocrm.com/forum/general/64690-change-the-value-of-one-entity-field-when-changing-a-value-in-another-entity)
+11.  ifThen blank and input - https://forum.espocrm.com/forum/general/67109-condition-formula-error
+12.  Default field name from Entity - https://forum.espocrm.com/forum/developer-help/59284-default-value-for-call-name-using-entity-fields#post62828
+13.  Calculate Sum of Opportunities / Opportunity - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/62829-calculate-sum-value-in-opportunities)
+14.  Email linking to Parent (case) - [https://forum.espocrm.com/forum/gene...-etc#post63478](https://forum.espocrm.com/forum/general/63478-filter-emails-into-cases-tasks-etc#post63478)
+15.  Default Image field - [https://forum.espocrm.com/forum/general/64141-default-image-in-image-field](https://forum.espocrm.com/forum/general/64141-default-image-in-image-field)
+16.  Adding a QRCode (Barcode) to open your EspoCRM website/link - [https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry](https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry)
+17.  Copying one field from another entity through Formula - [https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another](https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another)
+18.  Lead name as call name - https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling
 
 ### **2.6a Template PDF (Print-to-PDF\_)**
 
