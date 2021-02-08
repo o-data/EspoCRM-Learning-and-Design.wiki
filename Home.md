@@ -46,12 +46,13 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 2.  One-to-One Relationship Auto populate field - [https://forum.espocrm.com/forum/deve...to-tech-entity](https://forum.espocrm.com/forum/developer-help/61117-one-to-one-auto-populate-name-field-from-users-to-tech-entity)
 3.  (Code) Workflow access by User Role - [https://forum.espocrm.com/forum/gene...ghts#post63504](https://forum.espocrm.com/forum/general/63504-access-to-workflow-features-via-roles-access-rights#post63504)
 
-### **2.5 Troubleshoot**
+### **2.5 Troubleshoot & Maintenance**
 
 1.  Debugging PHP Code - Error Logs and Console - [https://forum.espocrm.com/forum/deve...gging-php-code](https://forum.espocrm.com/forum/developer-help/55036-debugging-php-code)
 2.  Reset and Restore server - Nuclear option by telecastg - [https://forum.espocrm.com/forum/inst...1187#post61187](https://forum.espocrm.com/forum/installation-and-upgrade-help/59330-upgrade-destroyed-something?p=61187#post61187)
-3.  Simple Backup Solution - [https://forum.espocrm.com/forum/inst...1204#post61204](https://forum.espocrm.com/forum/installation-and-upgrade-help/59330-upgrade-destroyed-something?p=61204#post61204)
-4.  Shared hosting? Error 406? Error 403? mod\_security? Extension installation error? See - [https://forum.espocrm.com/forum/exte...tate-extension](https://forum.espocrm.com/forum/extensions/25406-permission-denied-when-installing-real-estate-extension)
+3.  Simple Backup Solution - [https://forum.espocrm.com/forum/inst...1204#post61204](https://forum.espocrm.com/forum/inst...1204#post61204)
+4.  Backup through SFTP through PHP library code - https://forum.espocrm.com/forum/feature-requests/67094-filesystem-abstraction-for-php?p=67275#post67275
+5.  Shared hosting? Error 406? Error 403? mod\_security? Extension installation error? See - [https://forum.espocrm.com/forum/exte...tate-extension](https://forum.espocrm.com/forum/extensions/25406-permission-denied-when-installing-real-estate-extension)
 
 ### **2.6 Formula**
 
