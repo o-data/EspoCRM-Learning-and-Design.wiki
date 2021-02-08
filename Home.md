@@ -73,7 +73,8 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 15.  Default Image field - [https://forum.espocrm.com/forum/general/64141-default-image-in-image-field](https://forum.espocrm.com/forum/general/64141-default-image-in-image-field)
 16.  Adding a QRCode (Barcode) to open your EspoCRM website/link - [https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry](https://forum.espocrm.com/forum/general/55971-how-to-create-qrcode-with-reference-to-new-entry)
 17.  Copying one field from another entity through Formula - [https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another](https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another)
-18.  Lead name as call name - https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling
+18.  Lead name as call name - [https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling](https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling)
+19.  (German) Add Title (Doctor) Sehr geehrter - https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails
 
 ### **2.6a Template PDF (Print-to-PDF\_)**
 
