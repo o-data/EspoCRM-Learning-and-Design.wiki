@@ -198,7 +198,8 @@ Official Links:
 **3.0 Coding Introduction**
 
 1.  Creating Extensions (Official Template) - need find link
-2.  Comments about Module vs Custom namespace - https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188
+2.  Comments about Module vs Custom namespace - [https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188](https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188)
+3.  GUI file and code, stylesheet, theme, detail views - https://forum.espocrm.com/forum/developer-help/67253-reference-for-coders-gui-which-scripts-control-an-entity-s-detail-view
 
 This section require you to do coding and file editing, can't be done using the GUI.
 
