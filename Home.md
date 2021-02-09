@@ -261,7 +261,8 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 4.  Update Parent Entity view (Quote/Sales Order) - https://forum.espocrm.com/forum/developer-help/64048-update-parent-entity-view-quote-sales-order
 5.  Enable Multi-Link for Contact in Accounts - https://forum.espocrm.com/forum/extensions/64200-question-for-the-bpm
 6.  Changing Max Length of Field (non-var field) (Enum, link) - [https://forum.espocrm.com/forum/general/64995-change-max-length-enum-link-fields](https://forum.espocrm.com/forum/general/64995-change-max-length-enum-link-fields)
-7.  Adding Middlename/Nickname/**Suffix** name field (Full Name) - https://forum.espocrm.com/forum/feature-requests/21033-addition-of-middle-name?p=66454#post66454
+7.  Adding Middlename/Nickname/**Suffix** name field (Full Name) - [https://forum.espocrm.com/forum/feature-requests/21033-addition-of-middle-name?p=66454#post66454](https://forum.espocrm.com/forum/feature-requests/21033-addition-of-middle-name?p=66454#post66454)
+8.  Adding Phone field to a custom entity - https://forum.espocrm.com/forum/developer-help/67363-can-t-add-one-more-phone-entity
 
 **3.6 Require Coding - Related to Administration Panel**
 
