@@ -226,16 +226,17 @@ This section require you to do coding and file editing, can't be done using the 
 19.  Notification Popup - API Flow File Reference - [https://forum.espocrm.com/forum/deve...ions#post63408](https://forum.espocrm.com/forum/developer-help/62911-simple-popup-for-notifications#post63408)
 20.  Participant functionality in a custom entity (Attendance, Invitation, Invite) - [https://forum.espocrm.com/forum/deve...tity#post56690](https://forum.espocrm.com/forum/developer-help/56456-participant-functionality-in-a-custom-entity#post56690)
 21.  Creating Button (Print-to-PDF) in top right corner - [https://forum.espocrm.com/forum/deve...tton#post62079](https://forum.espocrm.com/forum/developer-help/61938-move-print-to-pdf-button#post62079)
-22.  Kanban View Change Status Field to show - [https://forum.espocrm.com/forum/gene...23-kanban-view](https://forum.espocrm.com/forum/general/61823-kanban-view)
-23.  Drop down Accordion Detail Panel - [https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
-24.  Enable or Allow to Create Report (Advance Extensions) of User Action History Audit - [https://forum.espocrm.com/forum/general/62108-user-action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
-25.  Fetching and linking picture field from another entity - [https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2](https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2)
-26.  LEFT JOIN in the backend - [https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend](https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend)
-27.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
-28.  Alias / Custom Link Name in URL Website -
-29.  Update Email by Backend - https://forum.espocrm.com/forum/general/63741-update-contact-email-using-formula?p=63743#post63743
-30.  Adding WhatsApp (icon + integration?) - https://forum.espocrm.com/forum/developer-help/63566-icon-whatsapp-in-phone-link
-31.  Complex Expression for Replace (and/or stringReplace Formula)- https://forum.espocrm.com/forum/general/64932-formula-replace-v6
+22.  Kanban View Change Status Field to show - [https://forum.espocrm.com/forum/gene...23-kanban-view](https://forum.espocrm.com/forum/gene...23-kanban-view)
+23.  Modifying Kanban view (large fonts) - https://forum.espocrm.com/forum/developer-help/67457-adding-a-new-option-to-kanban-view
+24.  Drop down Accordion Detail Panel - [https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
+25.  Enable or Allow to Create Report (Advance Extensions) of User Action History Audit - [https://forum.espocrm.com/forum/general/62108-user-action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
+26.  Fetching and linking picture field from another entity - [https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2](https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2)
+27.  LEFT JOIN in the backend - [https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend](https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend)
+28.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
+29.  Alias / Custom Link Name in URL Website -
+30.  Update Email by Backend - https://forum.espocrm.com/forum/general/63741-update-contact-email-using-formula?p=63743#post63743
+31.  Adding WhatsApp (icon + integration?) - https://forum.espocrm.com/forum/developer-help/63566-icon-whatsapp-in-phone-link
+32.  Complex Expression for Replace (and/or stringReplace Formula)- https://forum.espocrm.com/forum/general/64932-formula-replace-v6
 
 **3.2 Require Coding - Related to PDF**
 
