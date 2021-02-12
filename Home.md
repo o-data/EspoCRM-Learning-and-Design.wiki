@@ -28,8 +28,9 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 5.  User Action History Clean Up (Audit Logs) time - [https://forum.espocrm.com/forum/gene...action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
 6.  Custom Folder / Modification to EspoCRM file location - [https://forum.espocrm.com/forum/gene...2138#post62138](https://forum.espocrm.com/forum/general/62067-espocrm-went-back-to-install-even-after-i-had-things-running?p=62138#post62138)
 7.  Disable/Bypass (forced) CLI and Update through GUI without needing CLI - [https://forum.espocrm.com/forum/installation-and-upgrade-help/64101-upgrade-from-5-9-4-6-0-3-without-cli](https://forum.espocrm.com/forum/installation-and-upgrade-help/64101-upgrade-from-5-9-4-6-0-3-without-cli)
-8.  Cloning Entity (Clone, Copy, Duplicate) - [https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm](https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm)
-9.  Email setting - Microsoft Outlook Hotmail 365 SMTP Issue - https://forum.espocrm.com/forum/general/65617-how-to-sync-espocrm-with-office365-especially-with-smtp#post66469
+8.  Mass Recalculate Formula PHP CLI Terminal Script - https://forum.espocrm.com/forum/general/67517-mass-recalculate-formula
+9.  Cloning Entity (Clone, Copy, Duplicate) - [https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm](https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm)
+10.  Email setting - Microsoft Outlook Hotmail 365 SMTP Issue - https://forum.espocrm.com/forum/general/65617-how-to-sync-espocrm-with-office365-especially-with-smtp#post66469
 
 ### **2.3 API & Integration**
 
