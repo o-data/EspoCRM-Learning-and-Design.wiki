@@ -303,4 +303,5 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 **3.13 Require Coding - Tutorials and Guide**
 
 1.  Custom Code in v6 (refactoring) by telecastg - [https://forum.espocrm.com/forum/developer-help/65066-tips-for-adapting-previous-custom-code-to-work-with-espo-6-0](https://forum.espocrm.com/forum/developer-help/65066-tips-for-adapting-previous-custom-code-to-work-with-espo-6-0)
-2.  Coding Tutorial: How to display related entities in a side panel by telecastg - https://forum.espocrm.com/forum/developer-help/67600-coding-tutorial-how-to-display-related-entities-in-a-side-panel
+2.  Coding Tutorial: How to display related entities in a side panel by telecastg - [https://forum.espocrm.com/forum/developer-help/67600-coding-tutorial-how-to-display-related-entities-in-a-side-panel](https://forum.espocrm.com/forum/developer-help/67600-coding-tutorial-how-to-display-related-entities-in-a-side-panel)
+3.  Coding Tutorial: How to add custom menu (navigation) - https://forum.espocrm.com/forum/developer-help/67695-coding-tutorial-how-to-create-a-custom-navbar-menu-item
