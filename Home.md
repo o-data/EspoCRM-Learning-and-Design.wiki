@@ -35,11 +35,12 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 ### **2.3 API & Integration**
 
 1.  API Example - [https://forum.espocrm.com/forum/deve...bhooks-and-api](https://forum.espocrm.com/forum/developer-help/60948-webhooks-and-api) | [https://forum.espocrm.com/forum/deve...46-api-example](https://forum.espocrm.com/forum/developer-help/57446-api-example)
-2.  Wordpress intergration, forms, Website Form to EspoCRM: [https://forum.espocrm.com/forum/feat...egration/page2](https://forum.espocrm.com/forum/feature-requests/28578-wordpress-form-integration/page2)
-3.  Tutorial - Calling External API To Populate Entities - [https://forum.espocrm.com/forum/deve...ulate-entities](https://forum.espocrm.com/forum/developer-help/62743-tutorial-calling-external-api-to-populate-entities)
-4.  (Code) Update Currency exchange rate through API - https://forum.espocrm.com/forum/developer-help/63731-updating-the-currency-rate-by-api
-5.  API HTTP Response - https://forum.espocrm.com/forum/developer-help/64691-external-api-response-after-http-request
-6.  POST Request with C# Application - https://forum.espocrm.com/forum/developer-help/65012-bad-request-on-post-to-account
+2.  Wordpress integration, forms, Website Form to EspoCRM: [https://forum.espocrm.com/forum/feat...egration/page2](https://forum.espocrm.com/forum/feat...egration/page2)
+3.  Web-to-Lead integration for Phone Number (Home) (Mobile) - https://forum.espocrm.com/forum/general/68357-web-to-lead-capturing-home-and-mobile-number-store-data-to-field-with-list-optins
+4.  Tutorial - Calling External API To Populate Entities - [https://forum.espocrm.com/forum/deve...ulate-entities](https://forum.espocrm.com/forum/developer-help/62743-tutorial-calling-external-api-to-populate-entities)
+5.  (Code) Update Currency exchange rate through API - https://forum.espocrm.com/forum/developer-help/63731-updating-the-currency-rate-by-api
+6.  API HTTP Response - https://forum.espocrm.com/forum/developer-help/64691-external-api-response-after-http-request
+7.  POST Request with C# Application - https://forum.espocrm.com/forum/developer-help/65012-bad-request-on-post-to-account
 
 ### **2.4 Webhook**
 
