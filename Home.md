@@ -117,7 +117,8 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 8.  (Code) Change Logo of Calendar and Navigationbar - https://forum.espocrm.com/forum/developer-help/64998-i-can-t-change-the-calendar-color#post65045
 9.  (Lifehack) Hide or "Minimized" Accordion style details layout - [https://forum.espocrm.com/forum/general/62097-hiding-panels-on-detail-layout](https://forum.espocrm.com/forum/general/62097-hiding-panels-on-detail-layout)
 10.  EspoCRM linking to Website Description Field blurb except (ApplicationName) - [https://forum.espocrm.com/forum/feature-requests/62410-adding-description-field-similar-to-applicationname](https://forum.espocrm.com/forum/feature-requests/62410-adding-description-field-similar-to-applicationname)
-11.  (Code) Kanban as default view instead of list - https://forum.espocrm.com/forum/general/67607-kanban-view-as-default
+11.  (Code) Kanban as default view instead of list - [https://forum.espocrm.com/forum/general/67607-kanban-view-as-default](https://forum.espocrm.com/forum/general/67607-kanban-view-as-default)
+12.  Customize layout for Portal user using Layout set - [https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users](https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users) 
 
 ### **2.10a(?) Official EspoCRM Extensions**
 
