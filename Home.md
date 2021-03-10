@@ -54,7 +54,8 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 2.  Reset and Restore server - Nuclear option by telecastg - [https://forum.espocrm.com/forum/inst...1187#post61187](https://forum.espocrm.com/forum/installation-and-upgrade-help/59330-upgrade-destroyed-something?p=61187#post61187)
 3.  Simple Backup Solution - [https://forum.espocrm.com/forum/inst...1204#post61204](https://forum.espocrm.com/forum/inst...1204#post61204)
 4.  Backup through SFTP through PHP library code - https://forum.espocrm.com/forum/feature-requests/67094-filesystem-abstraction-for-php?p=67275#post67275
-5.  Shared hosting? Error 406? Error 403? mod\_security? Extension installation error? See - [https://forum.espocrm.com/forum/exte...tate-extension](https://forum.espocrm.com/forum/extensions/25406-permission-denied-when-installing-real-estate-extension)
+5.  Shared hosting? Error 406? Error 403? mod\_security? Extension installation error? See - [https://forum.espocrm.com/forum/exte...tate-extension](https://forum.espocrm.com/forum/exte...tate-extension)
+6.  Websocket, PHP 7, ZMQ and Windows (php\_zmq dll rebuild for PHP8) - https://forum.espocrm.com/forum/installation-and-upgrade-help/67816-websocket-zmq-and-php-7-4#post68501
 
 ### **2.6 Formula**
 
