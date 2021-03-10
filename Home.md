@@ -273,7 +273,8 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 6.  Changing Max Length of Field (non-var field) (Enum, link) - [https://forum.espocrm.com/forum/general/64995-change-max-length-enum-link-fields](https://forum.espocrm.com/forum/general/64995-change-max-length-enum-link-fields)
 7.  Adding Middlename/Nickname/**Suffix** name field (Full Name) - [https://forum.espocrm.com/forum/feature-requests/21033-addition-of-middle-name?p=66454#post66454](https://forum.espocrm.com/forum/feature-requests/21033-addition-of-middle-name?p=66454#post66454)
 8.  Adding Phone field to a custom entity - [https://forum.espocrm.com/forum/developer-help/67363-can-t-add-one-more-phone-entity](https://forum.espocrm.com/forum/developer-help/67363-can-t-add-one-more-phone-entity)
-9.  Meetings: Assigned user not attending - https://forum.espocrm.com/forum/general/55751-meetings-assigned-user-not-attending
+9.  Meetings: Assigned user not attending - [https://forum.espocrm.com/forum/general/55751-meetings-assigned-user-not-attending](https://forum.espocrm.com/forum/general/55751-meetings-assigned-user-not-attending)
+10.  Custom Entity "Person Contact #2" as Attendee in Meeting/Call - https://forum.espocrm.com/forum/developer-help/57901-custom-entity-type-person-as-attendee
 
 **3.6 Require Coding - Related to Administration Panel**
 
