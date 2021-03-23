@@ -247,7 +247,8 @@ This section require you to do coding and file editing, can't be done using the 
 34.  Complex Expression for Replace (and/or stringReplace Formula)- [https://forum.espocrm.com/forum/general/64932-formula-replace-v6](https://forum.espocrm.com/forum/general/64932-formula-replace-v6)
 35.  List view editable through pencil icon - [https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists#post45922](https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists#post45922)
 36.  Sorting Panel or Entity or Bottom Panel - [https://forum.espocrm.com/forum/developer-help/68541-default-sorting-in-panes](https://forum.espocrm.com/forum/developer-help/68541-default-sorting-in-panes)
-37.  Show error message in GUI (on-screen) for Formula error - https://forum.espocrm.com/forum/general/68745-show-custom-error-message-on-screen?p=68824#post68824
+37.  Show error message in GUI (on-screen) for Formula error - [https://forum.espocrm.com/forum/general/68745-show-custom-error-message-on-screen?p=68824#post68824](https://forum.espocrm.com/forum/general/68745-show-custom-error-message-on-screen?p=68824#post68824)
+38.  Using ORM to build queries (detailed comments explained) - https://forum.espocrm.com/forum/developer-help/68747-orm-select-related-entity-field#post68896
 
 **3.2 Require Coding - Related to PDF**
 
