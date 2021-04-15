@@ -280,7 +280,8 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 8.  Adding Phone field to a custom entity - [https://forum.espocrm.com/forum/developer-help/67363-can-t-add-one-more-phone-entity](https://forum.espocrm.com/forum/developer-help/67363-can-t-add-one-more-phone-entity)
 9.  Meetings: Assigned user not attending - [https://forum.espocrm.com/forum/general/55751-meetings-assigned-user-not-attending](https://forum.espocrm.com/forum/general/55751-meetings-assigned-user-not-attending)
 10.  Custom Entity "Person Contact #2" as Attendee in Meeting/Call - [https://forum.espocrm.com/forum/developer-help/57901-custom-entity-type-person-as-attendee](https://forum.espocrm.com/forum/developer-help/57901-custom-entity-type-person-as-attendee)
-11.  Create View condition for any field (Entity Definition Making Field Visible.) - https://forum.espocrm.com/forum/feature-requests/68408-entity-definition-making-field-visible#post68902
+11.  Create View condition for any field (Entity Definition Making Field Visible.) - [https://forum.espocrm.com/forum/feature-requests/68408-entity-definition-making-field-visible#post68902](https://forum.espocrm.com/forum/feature-requests/68408-entity-definition-making-field-visible#post68902)
+12.  Adding Task side panels to Product (or any entity) - https://forum.espocrm.com/forum/general/69611-add-tasks-to-product-entity#post69611
 
 **3.6 Require Coding - Related to Administration Panel**
 
