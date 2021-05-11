@@ -252,7 +252,8 @@ This section require you to do coding and file editing, can't be done using the 
 37.  Sorting Panel or Entity or Bottom Panel - [https://forum.espocrm.com/forum/developer-help/68541-default-sorting-in-panes](https://forum.espocrm.com/forum/developer-help/68541-default-sorting-in-panes)
 38.  Show error message in GUI (on-screen) for Formula error - [https://forum.espocrm.com/forum/general/68745-show-custom-error-message-on-screen?p=68824#post68824](https://forum.espocrm.com/forum/general/68745-show-custom-error-message-on-screen?p=68824#post68824)
 39.  Using ORM to build queries (detailed comments explained) - [https://forum.espocrm.com/forum/developer-help/68747-orm-select-related-entity-field#post68896](https://forum.espocrm.com/forum/developer-help/68747-orm-select-related-entity-field#post68896)
-40.  Change update Calendar timeline block for busy period to week - https://forum.espocrm.com/forum/feature-requests/70452-calendar-options-to-admin-section#post70657
+40.  Change update Calendar timeline block for busy period to week - [https://forum.espocrm.com/forum/feature-requests/70452-calendar-options-to-admin-section#post70657](https://forum.espocrm.com/forum/feature-requests/70452-calendar-options-to-admin-section#post70657)
+41.  Add more Reminder time option for Task/Meeting - https://forum.espocrm.com/forum/developer-help/70419-change-reminder-box#post70612
 
 **3.2 Require Coding - Related to PDF**
 
