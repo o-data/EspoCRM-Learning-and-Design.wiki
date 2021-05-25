@@ -257,7 +257,8 @@ This section require you to do coding and file editing, can't be done using the 
 40.  Change update Calendar timeline block for busy period to week - [https://forum.espocrm.com/forum/feature-requests/70452-calendar-options-to-admin-section#post70657](https://forum.espocrm.com/forum/feature-requests/70452-calendar-options-to-admin-section#post70657)
 41.  Add more Reminder time option for Task/Meeting - [https://forum.espocrm.com/forum/developer-help/70419-change-reminder-box#post70612](https://forum.espocrm.com/forum/developer-help/70419-change-reminder-box#post70612)
 42.  File to customize or modify "search.js" - [https://forum.espocrm.com/forum/developer-help/70737-how-to-customize-the-search-js#post70782](https://forum.espocrm.com/forum/developer-help/70737-how-to-customize-the-search-js#post70782)
-43.  Custom bottom panel's relationship view and list - https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912
+43.  Custom bottom panel's relationship view and list - [https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912](https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912)
+44.  Change entity type from Base to Base Plus - https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092
 
 **3.2 Require Coding - Related to PDF**
 
