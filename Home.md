@@ -329,4 +329,8 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 2.  Coding Tutorial: How to display related entities in a side panel by telecastg - [https://forum.espocrm.com/forum/developer-help/67600-coding-tutorial-how-to-display-related-entities-in-a-side-panel](https://forum.espocrm.com/forum/developer-help/67600-coding-tutorial-how-to-display-related-entities-in-a-side-panel)
 3.  Coding Tutorial: How to add custom menu (navigation) by telecastg - [https://forum.espocrm.com/forum/developer-help/67695-coding-tutorial-how-to-create-a-custom-navbar-menu-item](https://forum.espocrm.com/forum/developer-help/67695-coding-tutorial-how-to-create-a-custom-navbar-menu-item)
 4.  Coding Tutorial: How to create custom field by telecastg - [https://forum.espocrm.com/forum/developer-help/67976-coding-tutorial-how-to-create-a-custom-field](https://forum.espocrm.com/forum/developer-help/67976-coding-tutorial-how-to-create-a-custom-field)
-5.  Coding Tutorial: How to create an install-able extension from custom code by telecastg - https://forum.espocrm.com/forum/developer-help/67952-coding-tutorial-how-to-package-a-custom-implementation-as-an-installable-extension
+5.  Coding Tutorial: How to create an install-able extension from custom code by telecastg - [https://forum.espocrm.com/forum/developer-help/67952-coding-tutorial-how-to-package-a-custom-implementation-as-an-installable-extension](https://forum.espocrm.com/forum/developer-help/67952-coding-tutorial-how-to-package-a-custom-implementation-as-an-installable-extension)
+
+**3.14 Require CLI/Terminal/SQL to use**
+
+1.  Getting related Account entity's phone number - https://forum.espocrm.com/forum/developer-help/71314-fetching-a-module-s-related-account-field-s-phone-number-as-the-value-for-a-field#post71314
