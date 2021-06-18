@@ -79,7 +79,8 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 17.  Copying one field from another entity through Formula - [https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another](https://forum.espocrm.com/forum/general/66445-copy-value-of-field-in-one-entity-in-another)
 18.  Lead name as call name - [https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling](https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling)
 19.  URL Cleaning (string\\replace) for Jitsi Meeting - https://forum.espocrm.com/forum/developer-help/68058-url-cleaning-function
-20.  (German) Add Title (Doctor) Sehr geehrter - https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails
+20.  (German) Add Title (Doctor) Sehr geehrter - [https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails](https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails)
+21.  Incorrect timezone? Date? Make sure to have timezone in Formula - https://forum.espocrm.com/forum/general/71680-problem-with-the-function-string-concatenate-string_1-string_2
 
 ### **2.6a Template PDF (Print-to-PDF\_)**
 
