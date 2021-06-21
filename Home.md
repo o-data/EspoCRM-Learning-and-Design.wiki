@@ -338,4 +338,5 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 
 **3.14 Require CLI/Terminal/SQL to use**
 
-1.  Getting related Account entity's phone number - https://forum.espocrm.com/forum/developer-help/71314-fetching-a-module-s-related-account-field-s-phone-number-as-the-value-for-a-field#post71314
+1.  Getting related Account entity's phone number - [https://forum.espocrm.com/forum/developer-help/71314-fetching-a-module-s-related-account-field-s-phone-number-as-the-value-for-a-field#post71314](https://forum.espocrm.com/forum/developer-help/71314-fetching-a-module-s-related-account-field-s-phone-number-as-the-value-for-a-field#post71314)
+2.  Using ORM to build queries - https://forum.espocrm.com/forum/feature-requests/71797-deprecate-getpdo
