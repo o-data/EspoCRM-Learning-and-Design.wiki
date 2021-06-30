@@ -82,11 +82,12 @@ Official Documentation by the EspoCRM Developer: https://docs.espocrm.com/
 20.  (German) Add Title (Doctor) Sehr geehrter - [https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails](https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails)
 21.  Incorrect timezone? Date? Make sure to have timezone in Formula - https://forum.espocrm.com/forum/general/71680-problem-with-the-function-string-concatenate-string_1-string_2
 
-### **2.6a Template PDF (Print-to-PDF\_)**
+### **2.6a Template PDF (Print-to-PDF\_) & Email Template**
 
 1.  Email Printing Attachment's image to PDF - [https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66160#post66160](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66160#post66160)
 2.  Listing all Contact in a meeting and/or All Meeting of a Contact (Should work for other entity too, e.g. Account) - [https://forum.espocrm.com/forum/general/66141-template-show-list-of-attended-meetings-of-a-contact](https://forum.espocrm.com/forum/general/66141-template-show-list-of-attended-meetings-of-a-contact)
-3.  Table, Column and Row - https://forum.espocrm.com/forum/developer-help/66483-pdf-template-tables-doesn-t-print-cells-all-data-on-top-of-each-other
+3.  Table, Column and Row - [https://forum.espocrm.com/forum/developer-help/66483-pdf-template-tables-doesn-t-print-cells-all-data-on-top-of-each-other](https://forum.espocrm.com/forum/developer-help/66483-pdf-template-tables-doesn-t-print-cells-all-data-on-top-of-each-other)
+4.  Handlebar reference, for use of non-EspoCRM field (for example: dateformat)- https://docs.celigo.com/hc/en-us/articles/360039326071-Handlebars-helper-reference
 
 ### **2.7 FAQ\_ Questions and Answer**
 
