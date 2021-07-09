@@ -1,6 +1,6 @@
 EspoCRM Learning, Development and Design Thread
 
-Welcome to the EspoCRM-Learning-and-Design wiki!
+Welcome to the EspoCRM-Learning-and-Design "wiki"! Created by an user for the community.
 
 Discussion thread: https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design
 
