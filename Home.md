@@ -147,10 +147,12 @@ The section below is information that may be helpful if you want to code/develop
 
 ### **2.12 EspoCRM PARTY**
 
-1.  [Maximus](https://forum.espocrm.com/member/3841-maximus) - Support
-2.  [yurikuzn](https://forum.espocrm.com/member/4-yurikuzn) **\-** Developer
-3.  [AlexAv](https://forum.espocrm.com/member/13-alexav) - EspoCRM Team
-4.  [tarasm](https://forum.espocrm.com/member/5-tarasm) - Moderator
+1.  [yurikuzn](https://forum.espocrm.com/member/4-yurikuzn) **\-** Developer
+2.  [AlexAv](https://forum.espocrm.com/member/13-alexav) - EspoCRM Team
+3.  [tarasm](https://forum.espocrm.com/member/5-tarasm) - Moderator
+
+**Contributing Community Member:**  
+[Maximus](https://forum.espocrm.com/member/3841-maximus)
 
 FAQ / Common Question - https://www.espocrm.com/help/common-questions
 
