@@ -59,7 +59,8 @@ Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): 
 3.  Simple Backup Solution - [https://forum.espocrm.com/forum/inst...1204#post61204](https://forum.espocrm.com/forum/inst...1204#post61204)
 4.  Backup through SFTP through PHP library code - https://forum.espocrm.com/forum/feature-requests/67094-filesystem-abstraction-for-php?p=67275#post67275
 5.  Shared hosting? Error 406? Error 403? mod\_security? Extension installation error? See - [https://forum.espocrm.com/forum/exte...tate-extension](https://forum.espocrm.com/forum/exte...tate-extension)
-6.  Websocket, PHP 7, ZMQ and Windows (php\_zmq dll rebuild for PHP8) - https://forum.espocrm.com/forum/installation-and-upgrade-help/67816-websocket-zmq-and-php-7-4#post68501
+6.  Websocket, PHP 7, ZMQ and Windows (php\_zmq dll rebuild for PHP8) - [https://forum.espocrm.com/forum/installation-and-upgrade-help/67816-websocket-zmq-and-php-7-4#post68501](https://forum.espocrm.com/forum/installation-and-upgrade-help/67816-websocket-zmq-and-php-7-4#post68501)
+7.  Import and Export brief guide - https://forum.espocrm.com/forum/installation-and-upgrade-help/57881-trouble-importing-data?p=58119#post58119
 
 ### **2.6 Formula**
 
