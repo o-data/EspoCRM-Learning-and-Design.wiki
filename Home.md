@@ -227,51 +227,52 @@ Official Links:
 
 This section require you to do coding and file editing, can't be done using the GUI.
 
-1.  Custom Portal Setup (multiple-portal) - https://forum.espocrm.com/forum/general/68254-custom-portal-setup-help-apache
-2.  Set which field get duplicate when using "Duplicate" - [https://forum.espocrm.com/forum/deve...icating-record](https://forum.espocrm.com/forum/deve...icating-record)
-3.  Add Duplicate Check to RealEstateProperty extension - https://forum.espocrm.com/forum/general/62928-duplicate-checking#post68196
-4.  Remove User ability make Preference modification (hide URL/link in navigation bar - [https://forum.espocrm.com/forum/gene...able-for-users](https://forum.espocrm.com/forum/general/60493-user-settings-still-availlable-for-users)
-5.  Filter/Hide inactive contacts - [https://forum.espocrm.com/forum/deve...-in-side-panel](https://forum.espocrm.com/forum/deve...-in-side-panel)
-6.  Custom Filter (in list) - https://devcrm.it/custom-filters
-7.  report of User Active auth sessions **\-** [https://forum.espocrm.com/forum/gene...-auth-sessions](https://forum.espocrm.com/forum/general/60633-daily-report-of-user-active-auth-sessions)
-8.  Wordpress Form to EspoCRM lead capture - [https://forum.espocrm.com/forum/gene...0758#post60758](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=60758#post60758)
-9.  Target record creation on Meetings for users - [https://forum.espocrm.com/forum/deve...management-tab](https://forum.espocrm.com/forum/developer-help/26354-simple-meeting-management-tab) / [https://forum.espocrm.com/forum/deve...ings-for-users](https://forum.espocrm.com/forum/developer-help/60889-target-record-creation-on-meetings-for-users)
-10.  API example and brief Guide - [https://forum.espocrm.com/forum/deve...46-api-example](https://forum.espocrm.com/forum/developer-help/57446-api-example)
-11.  Expand Audit/Stream log result (remove the need to click "v" "vee\_" - [https://forum.espocrm.com/forum/gene...-audit-display](https://forum.espocrm.com/forum/general/50499-adjust-layout-of-stream-audit-display)
-12.  Expand drop down panel sidebar - [https://forum.espocrm.com/forum/feat...rop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
-13.  Maiden name, Multiple Person view - [https://forum.espocrm.com/forum/deve...ultiple-fields](https://forum.espocrm.com/forum/developer-help/58463-custom-template-for-multiple-fields)
-14.  Auto populate an enum field by condition - [https://forum.espocrm.com/forum/gene...d-by-condition](https://forum.espocrm.com/forum/general/61330-auto-populate-an-enum-field-by-condition)
-15.  Auto-import from File - [https://forum.espocrm.com/forum/deve...rt-from-a-file](https://forum.espocrm.com/forum/developer-help/60238-automatic-import-from-a-file)
-16.  Adding Duration Field (workhours timer) - [https://forum.espocrm.com/forum/gene...-to-new-entity](https://forum.espocrm.com/forum/general/51430-how-to-add-duration-field-to-new-entity)
-17.  Sidepanel edit custom view: [https://forum.espocrm.com/forum/deve...he-side-panels /](https://forum.espocrm.com/forum/developer-help/56829-how-to-edit-the-side-panels) https://forum.espocrm.com/forum/general/56097-add-some-information-in-the-sidebar-for-the-events-%E2%80%9Ccalls%E2%80%9D-and-%E2%80%9Cmeetings%E2%80%9D#post56097
-18.  Default Quantity of a Stock - [https://forum.espocrm.com/forum/exte...uantity-pieces](https://forum.espocrm.com/forum/extensions/61653-it-is-not-possible-to-change-the-default-quantity-pieces)
-19.  Multi-enum Conditional Option and dynamic handler - [https://forum.espocrm.com/forum/gene...tional-options](https://forum.espocrm.com/forum/general/59293-two-multi-enum-field-with-conditional-options)
-20.  Creating a Dashlet Widget for Entity - [https://forum.espocrm.com/forum/deve...ting-a-dashlet](https://forum.espocrm.com/forum/developer-help/53084-server-error-when-creating-a-dashlet)
-21.  Creating Popup Pop-up Notification Email - [https://forum.espocrm.com/forum/deve...tion#post61879](https://forum.espocrm.com/forum/developer-help/60982-creating-a-pop-up-message-notification-instead-of-a-push-notification#post61879)
-22.  Notification Popup - API Flow File Reference - [https://forum.espocrm.com/forum/deve...ions#post63408](https://forum.espocrm.com/forum/developer-help/62911-simple-popup-for-notifications#post63408)
-23.  Participant functionality in a custom entity (Attendance, Invitation, Invite) - [https://forum.espocrm.com/forum/deve...tity#post56690](https://forum.espocrm.com/forum/developer-help/56456-participant-functionality-in-a-custom-entity#post56690)
-24.  Creating Button (Print-to-PDF) in top right corner - [https://forum.espocrm.com/forum/deve...tton#post62079](https://forum.espocrm.com/forum/developer-help/61938-move-print-to-pdf-button#post62079)
-25.  Kanban View Change Status Field to show - https://forum.espocrm.com/forum/general/61823-kanban-view
-26.  Modifying Kanban view (large fonts) - https://forum.espocrm.com/forum/developer-help/67457-adding-a-new-option-to-kanban-view
-27.  Drop down Accordion Detail Panel - [https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
-28.  Enable or Allow to Create Report (Advance Extensions) of User Action History Audit - [https://forum.espocrm.com/forum/general/62108-user-action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
-29.  Fetching and linking picture field from another entity - [https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2](https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2)
-30.  LEFT JOIN in the backend - [https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend](https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend)
-31.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
-32.  Alias / Custom Link Name in URL Website -
-33.  Update Email by Backend - https://forum.espocrm.com/forum/general/63741-update-contact-email-using-formula?p=63743#post63743
-34.  Adding WhatsApp (icon + integration?) - https://forum.espocrm.com/forum/developer-help/63566-icon-whatsapp-in-phone-link
-35.  Complex Expression for Replace (and/or stringReplace Formula)- [https://forum.espocrm.com/forum/general/64932-formula-replace-v6](https://forum.espocrm.com/forum/general/64932-formula-replace-v6)
-36.  List view editable through pencil icon - [https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists#post45922](https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists#post45922)
-37.  Sorting Panel or Entity or Bottom Panel - [https://forum.espocrm.com/forum/developer-help/68541-default-sorting-in-panes](https://forum.espocrm.com/forum/developer-help/68541-default-sorting-in-panes)
-38.  Show error message in GUI (on-screen) for Formula error - [https://forum.espocrm.com/forum/general/68745-show-custom-error-message-on-screen?p=68824#post68824](https://forum.espocrm.com/forum/general/68745-show-custom-error-message-on-screen?p=68824#post68824)
-39.  Using ORM to build queries (detailed comments explained) - [https://forum.espocrm.com/forum/developer-help/68747-orm-select-related-entity-field#post68896](https://forum.espocrm.com/forum/developer-help/68747-orm-select-related-entity-field#post68896)
-40.  Change update Calendar timeline block for busy period to week - [https://forum.espocrm.com/forum/feature-requests/70452-calendar-options-to-admin-section#post70657](https://forum.espocrm.com/forum/feature-requests/70452-calendar-options-to-admin-section#post70657)
-41.  Add more Reminder time option for Task/Meeting - [https://forum.espocrm.com/forum/developer-help/70419-change-reminder-box#post70612](https://forum.espocrm.com/forum/developer-help/70419-change-reminder-box#post70612)
-42.  File to customize or modify "search.js" - [https://forum.espocrm.com/forum/developer-help/70737-how-to-customize-the-search-js#post70782](https://forum.espocrm.com/forum/developer-help/70737-how-to-customize-the-search-js#post70782)
-43.  Custom bottom panel's relationship view and list - [https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912](https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912)
-44.  Change entity type from Base to Base Plus - [https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092](https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092)
-45.  Editing | Editable/Updatable Fields in Small or Lists - https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists
+1.  Custom Portal Setup (multiple-portal) - [https://forum.espocrm.com/forum/general/68254-custom-portal-setup-help-apache](https://forum.espocrm.com/forum/general/68254-custom-portal-setup-help-apache)
+2.  Adding 2FA (2 Factor Authentication) to Portal user - https://forum.espocrm.com/forum/feature-requests/58228-enable-2fa-for-portal-user#post72895
+3.  Set which field get duplicate when using "Duplicate" - [https://forum.espocrm.com/forum/deve...icating-record](https://forum.espocrm.com/forum/deve...icating-record)
+4.  Add Duplicate Check to RealEstateProperty extension - https://forum.espocrm.com/forum/general/62928-duplicate-checking#post68196
+5.  Remove User ability make Preference modification (hide URL/link in navigation bar - [https://forum.espocrm.com/forum/gene...able-for-users](https://forum.espocrm.com/forum/general/60493-user-settings-still-availlable-for-users)
+6.  Filter/Hide inactive contacts - [https://forum.espocrm.com/forum/deve...-in-side-panel](https://forum.espocrm.com/forum/deve...-in-side-panel)
+7.  Custom Filter (in list) - https://devcrm.it/custom-filters
+8.  report of User Active auth sessions **\-** [https://forum.espocrm.com/forum/gene...-auth-sessions](https://forum.espocrm.com/forum/general/60633-daily-report-of-user-active-auth-sessions)
+9.  Wordpress Form to EspoCRM lead capture - [https://forum.espocrm.com/forum/gene...0758#post60758](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=60758#post60758)
+10.  Target record creation on Meetings for users - [https://forum.espocrm.com/forum/deve...management-tab](https://forum.espocrm.com/forum/developer-help/26354-simple-meeting-management-tab) / [https://forum.espocrm.com/forum/deve...ings-for-users](https://forum.espocrm.com/forum/developer-help/60889-target-record-creation-on-meetings-for-users)
+11.  API example and brief Guide - [https://forum.espocrm.com/forum/deve...46-api-example](https://forum.espocrm.com/forum/developer-help/57446-api-example)
+12.  Expand Audit/Stream log result (remove the need to click "v" "vee\_" - [https://forum.espocrm.com/forum/gene...-audit-display](https://forum.espocrm.com/forum/general/50499-adjust-layout-of-stream-audit-display)
+13.  Expand drop down panel sidebar - [https://forum.espocrm.com/forum/feat...rop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
+14.  Maiden name, Multiple Person view - [https://forum.espocrm.com/forum/deve...ultiple-fields](https://forum.espocrm.com/forum/developer-help/58463-custom-template-for-multiple-fields)
+15.  Auto populate an enum field by condition - [https://forum.espocrm.com/forum/gene...d-by-condition](https://forum.espocrm.com/forum/general/61330-auto-populate-an-enum-field-by-condition)
+16.  Auto-import from File - [https://forum.espocrm.com/forum/deve...rt-from-a-file](https://forum.espocrm.com/forum/developer-help/60238-automatic-import-from-a-file)
+17.  Adding Duration Field (workhours timer) - [https://forum.espocrm.com/forum/gene...-to-new-entity](https://forum.espocrm.com/forum/general/51430-how-to-add-duration-field-to-new-entity)
+18.  Sidepanel edit custom view: [https://forum.espocrm.com/forum/deve...he-side-panels /](https://forum.espocrm.com/forum/developer-help/56829-how-to-edit-the-side-panels) https://forum.espocrm.com/forum/general/56097-add-some-information-in-the-sidebar-for-the-events-%E2%80%9Ccalls%E2%80%9D-and-%E2%80%9Cmeetings%E2%80%9D#post56097
+19.  Default Quantity of a Stock - [https://forum.espocrm.com/forum/exte...uantity-pieces](https://forum.espocrm.com/forum/extensions/61653-it-is-not-possible-to-change-the-default-quantity-pieces)
+20.  Multi-enum Conditional Option and dynamic handler - [https://forum.espocrm.com/forum/gene...tional-options](https://forum.espocrm.com/forum/general/59293-two-multi-enum-field-with-conditional-options)
+21.  Creating a Dashlet Widget for Entity - [https://forum.espocrm.com/forum/deve...ting-a-dashlet](https://forum.espocrm.com/forum/developer-help/53084-server-error-when-creating-a-dashlet)
+22.  Creating Popup Pop-up Notification Email - [https://forum.espocrm.com/forum/deve...tion#post61879](https://forum.espocrm.com/forum/developer-help/60982-creating-a-pop-up-message-notification-instead-of-a-push-notification#post61879)
+23.  Notification Popup - API Flow File Reference - [https://forum.espocrm.com/forum/deve...ions#post63408](https://forum.espocrm.com/forum/developer-help/62911-simple-popup-for-notifications#post63408)
+24.  Participant functionality in a custom entity (Attendance, Invitation, Invite) - [https://forum.espocrm.com/forum/deve...tity#post56690](https://forum.espocrm.com/forum/developer-help/56456-participant-functionality-in-a-custom-entity#post56690)
+25.  Creating Button (Print-to-PDF) in top right corner - [https://forum.espocrm.com/forum/deve...tton#post62079](https://forum.espocrm.com/forum/developer-help/61938-move-print-to-pdf-button#post62079)
+26.  Kanban View Change Status Field to show - https://forum.espocrm.com/forum/general/61823-kanban-view
+27.  Modifying Kanban view (large fonts) - https://forum.espocrm.com/forum/developer-help/67457-adding-a-new-option-to-kanban-view
+28.  Drop down Accordion Detail Panel - [https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel](https://forum.espocrm.com/forum/feature-requests/48963-drop-down-panel)
+29.  Enable or Allow to Create Report (Advance Extensions) of User Action History Audit - [https://forum.espocrm.com/forum/general/62108-user-action-history](https://forum.espocrm.com/forum/general/62108-user-action-history)
+30.  Fetching and linking picture field from another entity - [https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2](https://forum.espocrm.com/forum/general/62277-how-to-fetch-picture-field-from-entity-1-to-linked-entity-2)
+31.  LEFT JOIN in the backend - [https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend](https://forum.espocrm.com/forum/developer-help/62908-brain-fart-thursday-how-can-i-implement-a-left-join-in-the-backend)
+32.  Custom Layout Bottom Panels - [https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly](https://forum.espocrm.com/forum/developer-help/63255-add-and-remove-custom-fields-programaticaly)
+33.  Alias / Custom Link Name in URL Website -
+34.  Update Email by Backend - https://forum.espocrm.com/forum/general/63741-update-contact-email-using-formula?p=63743#post63743
+35.  Adding WhatsApp (icon + integration?) - https://forum.espocrm.com/forum/developer-help/63566-icon-whatsapp-in-phone-link
+36.  Complex Expression for Replace (and/or stringReplace Formula)- [https://forum.espocrm.com/forum/general/64932-formula-replace-v6](https://forum.espocrm.com/forum/general/64932-formula-replace-v6)
+37.  List view editable through pencil icon - [https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists#post45922](https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists#post45922)
+38.  Sorting Panel or Entity or Bottom Panel - [https://forum.espocrm.com/forum/developer-help/68541-default-sorting-in-panes](https://forum.espocrm.com/forum/developer-help/68541-default-sorting-in-panes)
+39.  Show error message in GUI (on-screen) for Formula error - [https://forum.espocrm.com/forum/general/68745-show-custom-error-message-on-screen?p=68824#post68824](https://forum.espocrm.com/forum/general/68745-show-custom-error-message-on-screen?p=68824#post68824)
+40.  Using ORM to build queries (detailed comments explained) - [https://forum.espocrm.com/forum/developer-help/68747-orm-select-related-entity-field#post68896](https://forum.espocrm.com/forum/developer-help/68747-orm-select-related-entity-field#post68896)
+41.  Change update Calendar timeline block for busy period to week - [https://forum.espocrm.com/forum/feature-requests/70452-calendar-options-to-admin-section#post70657](https://forum.espocrm.com/forum/feature-requests/70452-calendar-options-to-admin-section#post70657)
+42.  Add more Reminder time option for Task/Meeting - [https://forum.espocrm.com/forum/developer-help/70419-change-reminder-box#post70612](https://forum.espocrm.com/forum/developer-help/70419-change-reminder-box#post70612)
+43.  File to customize or modify "search.js" - [https://forum.espocrm.com/forum/developer-help/70737-how-to-customize-the-search-js#post70782](https://forum.espocrm.com/forum/developer-help/70737-how-to-customize-the-search-js#post70782)
+44.  Custom bottom panel's relationship view and list - [https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912](https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912)
+45.  Change entity type from Base to Base Plus - [https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092](https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092)
+46.  Editing | Editable/Updatable Fields in Small or Lists - https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists
 
 **3.2 Require Coding - Related to PDF**
 
