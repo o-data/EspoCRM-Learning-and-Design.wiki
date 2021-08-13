@@ -84,7 +84,8 @@ Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): 
 18.  Lead name as call name - [https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling](https://forum.espocrm.com/forum/developer-help/66471-lead-name-as-the-default-call-name-when-scheduling)
 19.  URL Cleaning (string\\replace) for Jitsi Meeting - https://forum.espocrm.com/forum/developer-help/68058-url-cleaning-function
 20.  (German) Add Title (Doctor) Sehr geehrter - [https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails](https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails)
-21.  Incorrect timezone? Date? Make sure to have timezone in Formula - https://forum.espocrm.com/forum/general/71680-problem-with-the-function-string-concatenate-string_1-string_2
+21.  Incorrect timezone? Date? Make sure to have timezone in Formula - [https://forum.espocrm.com/forum/general/71680-problem-with-the-function-string-concatenate-string_1-string_2](https://forum.espocrm.com/forum/general/71680-problem-with-the-function-string-concatenate-string_1-string_2)
+22.  Array push Multi-enum field (adding) without removing previous data (Require workflow?) - https://forum.espocrm.com/forum/general/73158-include-don-t-replace-options-in-a-multi-enum-field#post73158
 
 ### **2.6a Template PDF (Print-to-PDF\_) & Email Template**
 
