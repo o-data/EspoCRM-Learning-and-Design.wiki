@@ -209,7 +209,7 @@ Official Links:
 **2.13e Paid Extensions**
 
 1.  Eblasoft's Map Extensions (discussion thread) - [https://forum.espocrm.com/forum/extensions/64063-map-extension](https://forum.espocrm.com/forum/extensions/64063-map-extension)
-2.  Activity Logs, Chat System and Internal Message extension - https://forum.espocrm.com/forum/job-offers-requests/find-developer/73040-integrate-vehicle-database?p=73059#post73059
+2.  Activity Logs, Chat System and Internal Message extension - https://forum.espocrm.com/forum/extensions/73105-new-commercial-extension-chat-boards-for-espocrm#post73105
 
 **2.13d Extensions Resource, Guide and Information**
 
