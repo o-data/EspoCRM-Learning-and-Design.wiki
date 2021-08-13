@@ -129,7 +129,8 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 11.  (Code) Kanban as default view instead of list - [https://forum.espocrm.com/forum/general/67607-kanban-view-as-default](https://forum.espocrm.com/forum/general/67607-kanban-view-as-default)
 12.  Customize layout for Portal user using Layout set - [https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users](https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users)
 13.  Portal/User Knowledgebase Article permission and hiding (hide) and showing category - [https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745](https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745)
-14.  Hide "None" (non-input, blank, missing value) by using Label Manager trick - https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718
+14.  Hide "None" (non-input, blank, missing value) by using Label Manager trick - [https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718](https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718)
+15.  Change the default icon pack - https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134
 
 ### **2.10a(?) Official EspoCRM Extensions**
 
