@@ -278,7 +278,8 @@ This section require you to do coding and file editing, can't be done using the 
 43.  File to customize or modify "search.js" - [https://forum.espocrm.com/forum/developer-help/70737-how-to-customize-the-search-js#post70782](https://forum.espocrm.com/forum/developer-help/70737-how-to-customize-the-search-js#post70782)
 44.  Custom bottom panel's relationship view and list - [https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912](https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912)
 45.  Change entity type from Base to Base Plus - [https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092](https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092)
-46.  Editing | Editable/Updatable Fields in Small or Lists - https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists
+46.  Editing | Editable/Updatable Fields in Small or Lists - [https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists](https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists)
+47.  Check if the relationship panel is populated from Javascript - https://forum.espocrm.com/forum/developer-help/73567-check-if-the-relationship-panel-is-populated-from-javascript#post73567
 
 **3.2 Require Coding - Related to PDF**
 
