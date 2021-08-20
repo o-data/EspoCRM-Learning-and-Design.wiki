@@ -99,7 +99,8 @@ Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): 
 
 1.  Exporting Accent Unicode and Multiple Accounts - [https://forum.espocrm.com/forum/bug-...ount#post61862](https://forum.espocrm.com/forum/bug-reports/61859-problem-by-exporting-%C3%BC-%C3%B6-%C3%A4-and-multiple-account#post61862)
 2.  Updating Update Upgrade through no-GUI\_ using Command Line CLI\_ SSH\_ Shell PuTTY - [https://forum.espocrm.com/forum/inst...8510#post58510](https://forum.espocrm.com/forum/installation-and-upgrade-help/58440-upgrade-not-working?p=58510#post58510) [https://forum.espocrm.com/forum/anno...8424#post58424](https://forum.espocrm.com/forum/announcements/58363-espocrm-5-9-0-released?p=58424#post58424)
-3.  Updating EspoCRM and CLI\_ (SSH\_/Webserver) Version: [https://forum.espocrm.com/forum/inst...2905#post62905](https://forum.espocrm.com/forum/installation-and-upgrade-help/61519-i-can-t-upgrade-from-client?p=62905#post62905)
+3.  Updating EspoCRM and CLI\_ (SSH\_/Webserver) Version: [https://forum.espocrm.com/forum/inst...2905#post62905](https://forum.espocrm.com/forum/inst...2905#post62905)
+4.  Assigning a contact in Portal Users does seem to work - https://forum.espocrm.com/forum/developer-help/73441-assigning-a-contact-in-portal-users-does-seem-to-work#post73441
 
 **2.8 Workflow**
 
