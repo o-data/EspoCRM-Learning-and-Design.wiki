@@ -123,18 +123,19 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 1.  Interface Mortification GUI\_ File Location - [https://forum.espocrm.com/forum/deve...ange-something](https://forum.espocrm.com/forum/developer-help/61108-reference-espo-gui-script-map-guide-where-can-i-change-something)
 2.  Percentage fill field float - [https://forum.espocrm.com/forum/gene...ing-percentage](https://forum.espocrm.com/forum/general/62262-filling-percentage)
 3.  Change Favicon: [https://forum.espocrm.com/forum/deve...ge-the-favicon](https://forum.espocrm.com/forum/developer-help/56815-how-to-change-the-favicon)
-4.  Custom Icon - https://forum.espocrm.com/forum/developer-help/64396-location-of-icons
-5.  (Code) Make List View Column resize through drag rather than static Column Width % - [https://forum.espocrm.com/forum/feat...-expand-column](https://forum.espocrm.com/forum/feature-requests/49975-expand-column)
-6.  (Code + Extension) Create Bootscrap Dashboot Widget (Homepage) - [https://forum.espocrm.com/forum/deve...side-a-dashlet](https://forum.espocrm.com/forum/developer-help/62891-tutorial-how-to-create-a-bootstrap-dashboard-progress-cards-widget-inside-a-dashlet)
-7.  (Code + Limited Setting) Change color (colours) in Calendar - https://forum.espocrm.com/forum/feature-requests/23444-color
-8.  (Code) Change Logo of Calendar and Navigationbar - https://forum.espocrm.com/forum/developer-help/64998-i-can-t-change-the-calendar-color#post65045
-9.  (Lifehack) Hide or "Minimized" Accordion style details layout - [https://forum.espocrm.com/forum/general/62097-hiding-panels-on-detail-layout](https://forum.espocrm.com/forum/general/62097-hiding-panels-on-detail-layout)
-10.  EspoCRM linking to Website Description Field blurb except (ApplicationName) - [https://forum.espocrm.com/forum/feature-requests/62410-adding-description-field-similar-to-applicationname](https://forum.espocrm.com/forum/feature-requests/62410-adding-description-field-similar-to-applicationname)
-11.  (Code) Kanban as default view instead of list - [https://forum.espocrm.com/forum/general/67607-kanban-view-as-default](https://forum.espocrm.com/forum/general/67607-kanban-view-as-default)
-12.  Customize layout for Portal user using Layout set - [https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users](https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users)
-13.  Portal/User Knowledgebase Article permission and hiding (hide) and showing category - [https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745](https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745)
-14.  Hide "None" (non-input, blank, missing value) by using Label Manager trick - [https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718](https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718)
-15.  Change the default icon pack - https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134
+4.  Custom Icon - [https://forum.espocrm.com/forum/developer-help/64396-location-of-icons](https://forum.espocrm.com/forum/developer-help/64396-location-of-icons)
+5.  Custom SVG icon for entity - https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack?p=73454#post73454
+6.  (Code) Make List View Column resize through drag rather than static Column Width % - [https://forum.espocrm.com/forum/feat...-expand-column](https://forum.espocrm.com/forum/feature-requests/49975-expand-column)
+7.  (Code + Extension) Create Bootscrap Dashboot Widget (Homepage) - [https://forum.espocrm.com/forum/deve...side-a-dashlet](https://forum.espocrm.com/forum/developer-help/62891-tutorial-how-to-create-a-bootstrap-dashboard-progress-cards-widget-inside-a-dashlet)
+8.  (Code + Limited Setting) Change color (colours) in Calendar - https://forum.espocrm.com/forum/feature-requests/23444-color
+9.  (Code) Change Logo of Calendar and Navigationbar - https://forum.espocrm.com/forum/developer-help/64998-i-can-t-change-the-calendar-color#post65045
+10.  (Lifehack) Hide or "Minimized" Accordion style details layout - [https://forum.espocrm.com/forum/general/62097-hiding-panels-on-detail-layout](https://forum.espocrm.com/forum/general/62097-hiding-panels-on-detail-layout)
+11.  EspoCRM linking to Website Description Field blurb except (ApplicationName) - [https://forum.espocrm.com/forum/feature-requests/62410-adding-description-field-similar-to-applicationname](https://forum.espocrm.com/forum/feature-requests/62410-adding-description-field-similar-to-applicationname)
+12.  (Code) Kanban as default view instead of list - [https://forum.espocrm.com/forum/general/67607-kanban-view-as-default](https://forum.espocrm.com/forum/general/67607-kanban-view-as-default)
+13.  Customize layout for Portal user using Layout set - [https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users](https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users)
+14.  Portal/User Knowledgebase Article permission and hiding (hide) and showing category - [https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745](https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745)
+15.  Hide "None" (non-input, blank, missing value) by using Label Manager trick - [https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718](https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718)
+16.  Change the default icon pack - https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134
 
 ### **2.10a(?) Official EspoCRM Extensions**
 
