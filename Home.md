@@ -210,7 +210,8 @@ Official Links:
 4.  Public attachment extension for EspoCRM by devcrm.it - https://forum.espocrm.com/forum/extensions/65328-public-attachment-extension-for-espocrm-by-devcrm-it
 5.  Address Country List (Autocomplete/Enum) by devcrm.it - [https://forum.espocrm.com/forum/extensions/65607-address-field-extension-prepared-by-devcrm-it](https://forum.espocrm.com/forum/extensions/65607-address-field-extension-prepared-by-devcrm-it)
 6.  (New Field) Generate UUID (unique ID) by devcrm.it - [https://forum.espocrm.com/forum/extensions/65719-free-uuid-field-extension-for-espocrm-by-devcrm-it](https://forum.espocrm.com/forum/extensions/65719-free-uuid-field-extension-for-espocrm-by-devcrm-it)
-7.  (Need to 'build') Various Extensions by hdijkema - https://github.com/hdijkema?tab=repositories&q=espocrm&type=&language=&sort=
+7.  (Need to 'build') Various Extensions by hdijkema - [https://github.com/hdijkema?tab=repositories&q=espocrm&type=&language=&sort=](https://github.com/hdijkema?tab=repositories&q=espocrm&type=&language=&sort=)
+8.  Short URL & Alias, Redirection - https://docs.dubas.pro/extensions/short-url/
 
 **2.13e Paid Extensions**
 
