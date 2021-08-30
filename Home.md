@@ -199,8 +199,8 @@ Official Links:
 
 **2.13c Developer & EspoCRM's 3rd Party Service Provider**
 
-1.  Ebla Soft - [https://www.eblasoft.com.tr --](https://www.eblasoft.com.tr) (Forum member [eymen-elkum](https://forum.espocrm.com/member/215-eymen-elkum))
-2.  Dev CRM - [https://devcrm.it/ --](https://devcrm.it/) (Forum member [emillod](https://forum.espocrm.com/member/1675-emillod))
+1.  Ebla Soft - [https://www.eblasoft.com.tr --](https://www.eblasoft.com.tr) (Forum member [eymen-elkum](https://forum.espocrm.com/member/215-eymen-elkum)) - https://forum.espocrm.com/forum/job-offers-requests/find-customer/43527-ebla-soft-turkey
+2.  Dubas Dev CRM - [https://devcrm.it/ --](https://devcrm.it/) (Forum member [emillod](https://forum.espocrm.com/member/1675-emillod)) - https://forum.espocrm.com/forum/job-offers-requests/find-customer/54178-dubas-poland
 3.  Kunst Service - [www.kunstservice.net](www.kunstservice.net) -- (Forum member [shalmaxb)](https://forum.espocrm.com/member/413-shalmaxb) _"Comprehensive catalog raisonné for artists and collectors to support the entire administrative and organizational process in managing, documenting and placing artistic work on the market. The application is available free of charge in German for the German market. Individual adjustments are possible."_
 
 **2.13d Free Extensions:**
