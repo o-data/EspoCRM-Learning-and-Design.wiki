@@ -34,7 +34,8 @@ Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): 
 9.  Cloning Entity (Clone, Copy, Duplicate) - [https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm](https://www.eblasoft.com.tr/post/cloning-entity-in-espocrm)
 10.  Email setting - Microsoft Outlook Hotmail 365 SMTP Issue - [https://forum.espocrm.com/forum/general/65617-how-to-sync-espocrm-with-office365-especially-with-smtp#post66469](https://forum.espocrm.com/forum/general/65617-how-to-sync-espocrm-with-office365-especially-with-smtp#post66469)
 11.  Backup with Proxmox - [https://forum.espocrm.com/forum/general/68972-proxmox-and-espocrm#post68972](https://forum.espocrm.com/forum/general/68972-proxmox-and-espocrm#post68972)
-12.  Manual update/build update package for Beta testing commit (Github) using Grunt - https://forum.espocrm.com/forum/installation-and-upgrade-help/73886-try-alpha?p=73904#post73904
+12.  Manual update/build update package for Beta testing commit (Github) using Grunt - [https://forum.espocrm.com/forum/installation-and-upgrade-help/73886-try-alpha?p=73904#post73904](https://forum.espocrm.com/forum/installation-and-upgrade-help/73886-try-alpha?p=73904#post73904)
+13.  SECURITY: All Required Network Ports Used by Typical EspoCRM Deployment - https://forum.espocrm.com/forum/general/74162-security-all-required-network-ports-used-by-typical-espocrm-deployment#post74162
 
 ### **2.3 API & Integration**
 
