@@ -285,7 +285,8 @@ This section require you to do coding and file editing, can't be done using the 
 45.  Custom bottom panel's relationship view and list - [https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912](https://forum.espocrm.com/forum/developer-help/70912-how-to-create-custom-list-related#post70912)
 46.  Change entity type from Base to Base Plus - [https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092](https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092)
 47.  Editing | Editable/Updatable Fields in Small or Lists - [https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists](https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists)
-48.  Check if the relationship panel is populated from Javascript - https://forum.espocrm.com/forum/developer-help/73567-check-if-the-relationship-panel-is-populated-from-javascript#post73567
+48.  Check if the relationship panel is populated from Javascript - [https://forum.espocrm.com/forum/developer-help/73567-check-if-the-relationship-panel-is-populated-from-javascript#post73567](https://forum.espocrm.com/forum/developer-help/73567-check-if-the-relationship-panel-is-populated-from-javascript#post73567)
+49.  HowTo Download Big File - https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312
 
 **3.2 Require Coding - Related to PDF**
 
