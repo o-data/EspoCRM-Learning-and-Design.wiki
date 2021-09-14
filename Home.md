@@ -89,7 +89,8 @@ Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): 
 19.  URL Cleaning (string\\replace) for Jitsi Meeting - https://forum.espocrm.com/forum/developer-help/68058-url-cleaning-function
 20.  (German) Add Title (Doctor) Sehr geehrter - [https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails](https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails)
 21.  Incorrect timezone? Date? Make sure to have timezone in Formula - [https://forum.espocrm.com/forum/general/71680-problem-with-the-function-string-concatenate-string_1-string_2](https://forum.espocrm.com/forum/general/71680-problem-with-the-function-string-concatenate-string_1-string_2)
-22.  Array push Multi-enum field (adding) without removing previous data (Require workflow?) - https://forum.espocrm.com/forum/general/73158-include-don-t-replace-options-in-a-multi-enum-field#post73158
+22.  Array push Multi-enum field (adding) without removing previous data (Require workflow?) - [https://forum.espocrm.com/forum/general/73158-include-don-t-replace-options-in-a-multi-enum-field#post73158](https://forum.espocrm.com/forum/general/73158-include-don-t-replace-options-in-a-multi-enum-field#post73158)
+23.  QRcode to scan a single contact person - https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=74484#post74484
 
 ### **2.6a Template PDF (Print-to-PDF\_) & Email Template**
 
@@ -286,7 +287,8 @@ This section require you to do coding and file editing, can't be done using the 
 46.  Change entity type from Base to Base Plus - [https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092](https://forum.espocrm.com/forum/general/42812-change-type-of-entity-to-get-activities-history-and-tasks/page2#post71092)
 47.  Editing | Editable/Updatable Fields in Small or Lists - [https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists](https://forum.espocrm.com/forum/feature-requests/27884-editable-updatable-fields-in-lists)
 48.  Check if the relationship panel is populated from Javascript - [https://forum.espocrm.com/forum/developer-help/73567-check-if-the-relationship-panel-is-populated-from-javascript#post73567](https://forum.espocrm.com/forum/developer-help/73567-check-if-the-relationship-panel-is-populated-from-javascript#post73567)
-49.  HowTo Download Big File - https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312
+49.  HowTo Download Big File - [https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312](https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312)
+50.  How to increase Barcode QRcode image size - https://forum.espocrm.com/forum/general/74401-want-to-increase-barcode-qr-code-specifically-quality-and-size#post74406
 
 **3.2 Require Coding - Related to PDF**
 
