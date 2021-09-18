@@ -47,7 +47,8 @@ Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): 
 6.  (Code) Update Currency exchange rate through API - https://forum.espocrm.com/forum/developer-help/63731-updating-the-currency-rate-by-api
 7.  API HTTP Response - https://forum.espocrm.com/forum/developer-help/64691-external-api-response-after-http-request
 8.  POST Request with C# Application - [https://forum.espocrm.com/forum/developer-help/65012-bad-request-on-post-to-account](https://forum.espocrm.com/forum/developer-help/65012-bad-request-on-post-to-account)
-9.  Send API request as HTTP instead of JSON through URL encoding - https://forum.espocrm.com/forum/developer-help/72873-help-i-need-to-send-http-request-to-api-for-sending-sms#post73227
+9.  Send API request as HTTP instead of JSON through URL encoding - [https://forum.espocrm.com/forum/developer-help/72873-help-i-need-to-send-http-request-to-api-for-sending-sms#post73227](https://forum.espocrm.com/forum/developer-help/72873-help-i-need-to-send-http-request-to-api-for-sending-sms#post73227)
+10.  Adding (Multiple) Image (photo) to Record using API - https://forum.espocrm.com/forum/developer-help/74499-adding-multiple-jpg-files-via-api
 
 ### **2.4 Webhook**
 
