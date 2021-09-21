@@ -302,10 +302,11 @@ This section require you to do coding and file editing, can't be done using the 
 
 Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-template](https://github.com/espocrm/ext-template)
 
-**3.4 Require Coding - Related to Webhook**
+**3.4 Require Coding - Related to Webhook or Hook (aftersave?)**
 
 1.  Creating portal user via WebHook - [https://forum.espocrm.com/forum/developer-help/51714-php-code-to-create-a-user](https://forum.espocrm.com/forum/developer-help/51714-php-code-to-create-a-user)
 2.  Encrypting data before saving it to the database (security) - [https://forum.espocrm.com/forum/developer-help/53433-how-to-encrypt-data](https://forum.espocrm.com/forum/developer-help/53433-how-to-encrypt-data)
+3.  Summing all related Opportunities - https://forum.espocrm.com/forum/general/74605-calculate-the-total-amount-in-the-field#post74648
 
 **3.5 Require Coding - Related to Entity & Field**
 
