@@ -237,7 +237,8 @@ Official Links:
 1.  Creating Extensions (Official Template) - need find link
 2.  Comments about Module vs Custom namespace - [https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188](https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188)
 3.  GUI file and code, stylesheet, theme, detail views - [https://forum.espocrm.com/forum/developer-help/67253-reference-for-coders-gui-which-scripts-control-an-entity-s-detail-view](https://forum.espocrm.com/forum/developer-help/67253-reference-for-coders-gui-which-scripts-control-an-entity-s-detail-view)
-4.  Neat trick for Hook and Front End Button to bypass custom view - https://forum.espocrm.com/forum/general/73099-action-on-loading-entity-page?p=73136#post73136
+4.  Neat trick for Hook and Front End Button to bypass custom view - [https://forum.espocrm.com/forum/general/73099-action-on-loading-entity-page?p=73136#post73136](https://forum.espocrm.com/forum/general/73099-action-on-loading-entity-page?p=73136#post73136)
+5.  Enable non-customizable Entity layout - https://forum.espocrm.com/forum/feature-requests/74835-folder-or-ordering-system-for-bpm-on-advanced-pack-extension
 
 This section require you to do coding and file editing, can't be done using the GUI.
 
