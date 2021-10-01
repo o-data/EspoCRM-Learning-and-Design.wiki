@@ -292,7 +292,8 @@ This section require you to do coding and file editing, can't be done using the 
 48.  Check if the relationship panel is populated from Javascript - [https://forum.espocrm.com/forum/developer-help/73567-check-if-the-relationship-panel-is-populated-from-javascript#post73567](https://forum.espocrm.com/forum/developer-help/73567-check-if-the-relationship-panel-is-populated-from-javascript#post73567)
 49.  HowTo Download Big File - [https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312](https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312)
 50.  How to increase Barcode QRcode image size - [https://forum.espocrm.com/forum/general/74401-want-to-increase-barcode-qr-code-specifically-quality-and-size#post74406](https://forum.espocrm.com/forum/general/74401-want-to-increase-barcode-qr-code-specifically-quality-and-size#post74406)
-51.  Restrict selection (account) based on attribute (field); for example only allow Customer to be selected in Customer relationship - https://forum.espocrm.com/forum/developer-help/74624-restriction-of-account-selection-based-on-attribute#post74666
+51.  Restrict selection (account) based on attribute (field); for example only allow Customer to be selected in Customer relationship - [https://forum.espocrm.com/forum/developer-help/74624-restriction-of-account-selection-based-on-attribute#post74666](https://forum.espocrm.com/forum/developer-help/74624-restriction-of-account-selection-based-on-attribute#post74666)
+52.  (Paid Extension Report) - Subtract, Add, Plus, Minus between two report - https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract
 
 **3.2 Require Coding - Related to PDF**
 
