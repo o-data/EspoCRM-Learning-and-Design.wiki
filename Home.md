@@ -343,7 +343,8 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 **3.8 Require Coding - SMS/Phone/Call/VOIP**
 
 1.  Array and API (SMS Module Mobile) - [https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
-2.  Routes Post ParseBody (retrieve SMS message report from API) - https://forum.espocrm.com/forum/developer-help/71419-routes-post-parsebody#post71488
+2.  Routes Post ParseBody (retrieve SMS message report from API) - [https://forum.espocrm.com/forum/developer-help/71419-routes-post-parsebody#post71488](https://forum.espocrm.com/forum/developer-help/71419-routes-post-parsebody#post71488)
+3.  Adding SMS provider to EspoCRM (for 2FA Factor Authentication) - https://forum.espocrm.com/forum/general/75053-how-to-add-sms-providers-for-two-factor-authenication#post75084
 
 **3.9 Require Coding - Button**
 
