@@ -295,7 +295,8 @@ This section require you to do coding and file editing, can't be done using the 
 49.  HowTo Download Big File - [https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312](https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312)
 50.  How to increase Barcode QRcode image size - [https://forum.espocrm.com/forum/general/74401-want-to-increase-barcode-qr-code-specifically-quality-and-size#post74406](https://forum.espocrm.com/forum/general/74401-want-to-increase-barcode-qr-code-specifically-quality-and-size#post74406)
 51.  Restrict selection (account) based on attribute (field); for example only allow Customer to be selected in Customer relationship - [https://forum.espocrm.com/forum/developer-help/74624-restriction-of-account-selection-based-on-attribute#post74666](https://forum.espocrm.com/forum/developer-help/74624-restriction-of-account-selection-based-on-attribute#post74666)
-52.  (Paid Extension Report) - Subtract, Add, Plus, Minus between two report - https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract
+52.  (Paid Extension Report) - Subtract, Add, Plus, Minus between two report - [https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract](https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract)
+53.  Create a Dashlet/iframe HTML viewer - https://forum.espocrm.com/forum/general/75256-iframe-is-always-stripped-out#post75435
 
 **3.2 Require Coding - Related to PDF**
 
