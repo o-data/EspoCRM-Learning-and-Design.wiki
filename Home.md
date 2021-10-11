@@ -102,12 +102,13 @@ Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): 
 3.  Table, Column and Row - [https://forum.espocrm.com/forum/developer-help/66483-pdf-template-tables-doesn-t-print-cells-all-data-on-top-of-each-other](https://forum.espocrm.com/forum/developer-help/66483-pdf-template-tables-doesn-t-print-cells-all-data-on-top-of-each-other)
 4.  Handlebar reference, for use of non-EspoCRM field (for example: dateformat)- https://docs.celigo.com/hc/en-us/articles/360039326071-Handlebars-helper-reference
 
-### **2.7 FAQ\_ Questions and Answer**
+### **2.7 FAQ\_ Questions and Answer & General Inquiry**
 
 1.  Exporting Accent Unicode and Multiple Accounts - [https://forum.espocrm.com/forum/bug-...ount#post61862](https://forum.espocrm.com/forum/bug-reports/61859-problem-by-exporting-%C3%BC-%C3%B6-%C3%A4-and-multiple-account#post61862)
 2.  Updating Update Upgrade through no-GUI\_ using Command Line CLI\_ SSH\_ Shell PuTTY - [https://forum.espocrm.com/forum/inst...8510#post58510](https://forum.espocrm.com/forum/installation-and-upgrade-help/58440-upgrade-not-working?p=58510#post58510) [https://forum.espocrm.com/forum/anno...8424#post58424](https://forum.espocrm.com/forum/announcements/58363-espocrm-5-9-0-released?p=58424#post58424)
 3.  Updating EspoCRM and CLI\_ (SSH\_/Webserver) Version: [https://forum.espocrm.com/forum/inst...2905#post62905](https://forum.espocrm.com/forum/inst...2905#post62905)
-4.  Assigning a contact in Portal Users does seem to work - https://forum.espocrm.com/forum/developer-help/73441-assigning-a-contact-in-portal-users-does-seem-to-work#post73441
+4.  Assigning a contact in Portal Users does seem to work - [https://forum.espocrm.com/forum/developer-help/73441-assigning-a-contact-in-portal-users-does-seem-to-work#post73441](https://forum.espocrm.com/forum/developer-help/73441-assigning-a-contact-in-portal-users-does-seem-to-work#post73441)
+5.  Maximum numbers of field, speed and restriction - https://forum.espocrm.com/forum/general/75405-is-there-a-maximum-number-of-fields-in-a-form#post75405
 
 **2.8 Workflow**
 
