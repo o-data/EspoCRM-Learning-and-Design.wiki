@@ -69,7 +69,7 @@ Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): 
 6.  Websocket, PHP 7, ZMQ and Windows (php\_zmq dll rebuild for PHP8) - [https://forum.espocrm.com/forum/installation-and-upgrade-help/67816-websocket-zmq-and-php-7-4#post68501](https://forum.espocrm.com/forum/installation-and-upgrade-help/67816-websocket-zmq-and-php-7-4#post68501)
 7.  Import and Export brief guide - [https://forum.espocrm.com/forum/installation-and-upgrade-help/57881-trouble-importing-data?p=58119#post58119](https://forum.espocrm.com/forum/installation-and-upgrade-help/57881-trouble-importing-data?p=58119#post58119)
 8.  Create new User Admin through CLI and MySQL (Error 404) - [https://forum.espocrm.com/forum/general/74713-please-help-espo-error-404#post74713](https://forum.espocrm.com/forum/general/74713-please-help-espo-error-404#post74713)
-9.  Installing old database into newly install major version - https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database#post75486
+9.  Installing old database into newly install major version - [https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database#post75486](https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database#post75486) | [https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database](https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database)
 
 ### **2.6 Formula**
 
