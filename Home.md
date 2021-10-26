@@ -95,7 +95,8 @@ Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): 
 20.  (German) Add Title (Doctor) Sehr geehrter - [https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails](https://forum.espocrm.com/forum/international-support/deutschsprachiger-support/46426-geschlechterspezifische-anrede-in-emails)
 21.  Incorrect timezone? Date? Make sure to have timezone in Formula - [https://forum.espocrm.com/forum/general/71680-problem-with-the-function-string-concatenate-string_1-string_2](https://forum.espocrm.com/forum/general/71680-problem-with-the-function-string-concatenate-string_1-string_2)
 22.  Array push Multi-enum field (adding) without removing previous data (Require workflow?) - [https://forum.espocrm.com/forum/general/73158-include-don-t-replace-options-in-a-multi-enum-field#post73158](https://forum.espocrm.com/forum/general/73158-include-don-t-replace-options-in-a-multi-enum-field#post73158)
-23.  QRcode to scan a single contact person - https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=74484#post74484
+23.  QRcode to scan a single contact person - [https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=74484#post74484](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=74484#post74484)
+24.  Find and get related Record (relatedOne) information (including Note/Stream) - https://forum.espocrm.com/forum/general/76126-function-findrelatedmany-to-find-contact-histories#post76126
 
 ### **2.6a Template PDF (Print-to-PDF\_) & Email Template**
 
