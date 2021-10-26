@@ -9,9 +9,9 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 **Video Tutorial** by [**emillod**](https://forum.espocrm.com/member/1675-emillod): https://forum.espocrm.com/forum/developer-help/72684-video-tutorials-let-me-know-what-do-you-think-#post72712
 
 ---
-:toc:
+
 ---
-:toc:
+
 
 ### ? Installation
 
@@ -148,11 +148,13 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 15.  Hide "None" (non-input, blank, missing value) by using Label Manager trick - [https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718](https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718)
 16.  Change the default icon pack - https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134
 
+---
 ### **2.10a(?) Official EspoCRM Extensions**
 
 1.  Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
 2.  Compatibility older AdvancePack with EspoCRM 6.x - https://forum.espocrm.com/forum/extensions/64076-compatibility-older-advancepack-with-espocrm-6-x
 
+---
 **2.10b(?) AdvancedPack**
 
 1.  Sending Telegram message with attribute (field template) -https://forum.espocrm.com/forum/general/64665-attribute-to-telegram
