@@ -235,9 +235,9 @@ Official Links:
 
 ---
 
-**3.1 Require Coding**
+### **3.0 Require Coding**
 
-**3.0 Coding Introduction**
+**3.1 Coding Introduction**
 
 1.  Creating Extensions (Official Template) - need find link
 2.  Comments about Module vs Custom namespace - [https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188](https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188)
