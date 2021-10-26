@@ -1,12 +1,12 @@
 EspoCRM Learning, Development and Design Thread
 
-Welcome to the EspoCRM-Learning-and-Design "wiki"! Created by an user for the community.
+Welcome to the EspoCRM-Learning-and-Design "wiki"! Created by an user for the community. Below you will find a collection of various useful, helpful or FAQs thread separately (poorly) into different category. Please contribute if you want to help!
 
-Discussion thread: https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design
+**Discussion thread:** https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design
 
 Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](https://docs.espocrm.com/)
 
-Video Tutorial by [**emillod**](https://forum.espocrm.com/member/1675-emillod): https://forum.espocrm.com/forum/developer-help/72684-video-tutorials-let-me-know-what-do-you-think-#post72712
+**Video Tutorial** by [**emillod**](https://forum.espocrm.com/member/1675-emillod): https://forum.espocrm.com/forum/developer-help/72684-video-tutorials-let-me-know-what-do-you-think-#post72712
 
 ---
 
