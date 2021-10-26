@@ -11,7 +11,7 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 ---
 
 ---
-<script src="path/to/table-of-contents.js"></script>
+<script src="https://github.com/o-data/EspoCRM-Learning-and-Design/blob/main/table-of-contents.js"></script>
 \<script src="path/to/table-of-contents.js">\</script>
 
 ### ? Installation
