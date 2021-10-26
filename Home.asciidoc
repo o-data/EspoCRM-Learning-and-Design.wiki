@@ -9,9 +9,9 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 **Video Tutorial** by [**emillod**](https://forum.espocrm.com/member/1675-emillod): https://forum.espocrm.com/forum/developer-help/72684-video-tutorials-let-me-know-what-do-you-think-#post72712
 
 ---
-
+:toc:
 ---
-
+:toc:
 
 ### ? Installation
 
