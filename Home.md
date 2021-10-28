@@ -146,7 +146,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 14.  Portal/User Knowledgebase Article permission and hiding (hide) and showing category - [https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745](https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745)
 15.  Hide "None" (non-input, blank, missing value) by using Label Manager trick - [https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718](https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718)
 16.  Change the default icon pack - [https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134](https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134)
-17.  Change List View to Pagination (Page 1 2
+17.  Change List View to Pagination (Page 1 2 3 instead of Show More) - https://forum.espocrm.com/forum/feature-requests/8146-pagination-instead-of-show-more#post76220
 
 ---
 
