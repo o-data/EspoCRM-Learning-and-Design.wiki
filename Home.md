@@ -12,7 +12,6 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 
 ---
 
-
 ### ? Installation
 
 1.  Installation Guide (basic guides) - https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980
@@ -146,15 +145,18 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 13.  Customize layout for Portal user using Layout set - [https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users](https://forum.espocrm.com/forum/general/68373-report-panels-how-to-hide-from-portal-users)
 14.  Portal/User Knowledgebase Article permission and hiding (hide) and showing category - [https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745](https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745)
 15.  Hide "None" (non-input, blank, missing value) by using Label Manager trick - [https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718](https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718)
-16.  Change the default icon pack - https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134
+16.  Change the default icon pack - [https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134](https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134)
+17.  Change List View to Pagination (Page 1 2
 
 ---
+
 ### **2.10a(?) Official EspoCRM Extensions**
 
 1.  Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
 2.  Compatibility older AdvancePack with EspoCRM 6.x - https://forum.espocrm.com/forum/extensions/64076-compatibility-older-advancepack-with-espocrm-6-x
 
 ---
+
 **2.10b(?) AdvancedPack**
 
 1.  Sending Telegram message with attribute (field template) -https://forum.espocrm.com/forum/general/64665-attribute-to-telegram
