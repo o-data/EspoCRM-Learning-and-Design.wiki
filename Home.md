@@ -232,7 +232,8 @@ Official Links:
 **2.13e Paid Extensions**
 
 1.  Eblasoft's Map Extensions (discussion thread) - [https://forum.espocrm.com/forum/extensions/64063-map-extension](https://forum.espocrm.com/forum/extensions/64063-map-extension)
-2.  Activity Logs, Chat System and Internal Message extension - https://forum.espocrm.com/forum/extensions/73105-new-commercial-extension-chat-boards-for-espocrm#post73105
+2.  Activity Logs, Chat System and Internal Message extension - [https://forum.espocrm.com/forum/extensions/73105-new-commercial-extension-chat-boards-for-espocrm#post73105](https://forum.espocrm.com/forum/extensions/73105-new-commercial-extension-chat-boards-for-espocrm#post73105)
+3.  List Edit View (spreadsheet similar) - https://forum.espocrm.com/forum/extensions/76283-list-plus-extension-tabular-list-inline-editing-and-column-resizing-without-coding
 
 **2.13d Extensions Resource, Guide and Information**
 
