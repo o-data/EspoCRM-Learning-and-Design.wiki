@@ -343,7 +343,8 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 12.  Create View condition for any field (Entity Definition Making Field Visible.) - [https://forum.espocrm.com/forum/feature-requests/68408-entity-definition-making-field-visible#post68902](https://forum.espocrm.com/forum/feature-requests/68408-entity-definition-making-field-visible#post68902)
 13.  Adding Task side panels to Product (or any entity) - [https://forum.espocrm.com/forum/general/69611-add-tasks-to-product-entity#post69611](https://forum.espocrm.com/forum/general/69611-add-tasks-to-product-entity#post69611)
 14.  ContactRole AccountRole Middletable - Adding relationship field title or text - [https://forum.espocrm.com/forum/developer-help/32482-adding-a-field-to-many-to-many-middle-table](https://forum.espocrm.com/forum/developer-help/32482-adding-a-field-to-many-to-many-middle-table) - Thread (2): [https://forum.espocrm.com/forum/general/71853-how-to-add-a-contact-role#post71875](https://forum.espocrm.com/forum/general/71853-how-to-add-a-contact-role#post71875) - Thread (3) [https://forum.espocrm.com/forum/general/72944-how-is-this-field-made?p=72962#post72962](https://forum.espocrm.com/forum/general/72944-how-is-this-field-made?p=72962#post72962)
-15.  Multiple phone numbers with Foreign Field (data from another entity) - https://forum.espocrm.com/forum/general/73789-entity-sharing?p=73882#post73882
+15.  Multiple phone numbers with Foreign Field (data from another entity) - [https://forum.espocrm.com/forum/general/73789-entity-sharing?p=73882#post73882](https://forum.espocrm.com/forum/general/73789-entity-sharing?p=73882#post73882)
+16.  Enable Audited (stream log) for Text/Description field - https://forum.espocrm.com/forum/general/76408-text-field-how-config-audit#post76408
 
 **3.6 Require Coding - Related to Administration Panel**
 
