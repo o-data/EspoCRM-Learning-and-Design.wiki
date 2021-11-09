@@ -129,7 +129,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 2.  DevCRM's Dubas Dark Theme - [https://forum.espocrm.com/forum/exte...d-by-devcrm-it](https://forum.espocrm.com/forum/exte...d-by-devcrm-it)
 3.  novastream's Espocrm-light-theme  - https://forum.espocrm.com/forum/extensions/70913-espocrm-free-light-theme-base#post70913
 
-### **2.10 Design & Layout & GUI\_**
+### **2.10 Design & Layout & \_GUI\_ & Visual**
 
 1.  Interface Mortification GUI\_ File Location - [https://forum.espocrm.com/forum/deve...ange-something](https://forum.espocrm.com/forum/developer-help/61108-reference-espo-gui-script-map-guide-where-can-i-change-something)
 2.  Percentage fill field float - [https://forum.espocrm.com/forum/gene...ing-percentage](https://forum.espocrm.com/forum/general/62262-filling-percentage)
@@ -147,7 +147,8 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 14.  Portal/User Knowledgebase Article permission and hiding (hide) and showing category - [https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745](https://forum.espocrm.com/forum/general/70568-show-knowledgebase-articles-conditional?p=70745#post70745)
 15.  Hide "None" (non-input, blank, missing value) by using Label Manager trick - [https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718](https://forum.espocrm.com/forum/general/71718-remove-placeholder-empty-in-a-empty-field#post71718)
 16.  Change the default icon pack - [https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134](https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134)
-17.  Change List View to Pagination (Page 1 2 3 instead of Show More) - https://forum.espocrm.com/forum/feature-requests/8146-pagination-instead-of-show-more#post76220
+17.  Change List View to Pagination (Page 1 2 3 instead of Show More) - [https://forum.espocrm.com/forum/feature-requests/8146-pagination-instead-of-show-more#post76220](https://forum.espocrm.com/forum/feature-requests/8146-pagination-instead-of-show-more#post76220)
+18.  Full Width record view through CSS edit - https://forum.espocrm.com/forum/developer-help/76474-full-width-for-records#post76474
 
 ---
 
