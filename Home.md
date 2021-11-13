@@ -365,7 +365,8 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 **3.9 Require Coding - Button**
 
 1.  Create Button to Re-calculate/run Formula - [https://forum.espocrm.com/forum/general/64206-possibility-to-recalculate-the-formulas-by-formula](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
-2.  Button appear by Status change & Rental Application - https://forum.espocrm.com/forum/developer-help/64074-custom-buttons?p=64475#post64475
+2.  Button appear by Status change & Rental Application - [https://forum.espocrm.com/forum/developer-help/64074-custom-buttons?p=64475#post64475](https://forum.espocrm.com/forum/developer-help/64074-custom-buttons?p=64475#post64475)
+3.  Remove/Disable "Close" button in Case entity - https://forum.espocrm.com/forum/developer-help/76513-case-close#post76550
 
 **3.10 Require Coding - Script**
 
