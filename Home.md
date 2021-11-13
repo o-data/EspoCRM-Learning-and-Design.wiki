@@ -97,7 +97,8 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 22.  Array push Multi-enum field (adding) without removing previous data (Require workflow?) - [https://forum.espocrm.com/forum/general/73158-include-don-t-replace-options-in-a-multi-enum-field#post73158](https://forum.espocrm.com/forum/general/73158-include-don-t-replace-options-in-a-multi-enum-field#post73158)
 23.  QRcode to scan a single contact person - [https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=74484#post74484](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=74484#post74484)
 24.  Find and get related Record (relatedOne) information (including Note/Stream) - [https://forum.espocrm.com/forum/general/76126-function-findrelatedmany-to-find-contact-histories#post76126](https://forum.espocrm.com/forum/general/76126-function-findrelatedmany-to-find-contact-histories#post76126)
-25.  Check if record Exist before Create (record\\findOne) - https://forum.espocrm.com/forum/general/76264-can-record-exists-formula-value-be-from-another-entity#post76264
+25.  Check if record Exist before Create (record\\findOne) - [https://forum.espocrm.com/forum/general/76264-can-record-exists-formula-value-be-from-another-entity#post76264](https://forum.espocrm.com/forum/general/76264-can-record-exists-formula-value-be-from-another-entity#post76264)
+26.  Create/Add multiple email by Formula - https://forum.espocrm.com/forum/general/76398-formula-to-create-multiple-contact-phone-numbers#post76516
 
 ### **2.6a Template PDF (Print-to-PDF\_) & Email Template**
 
