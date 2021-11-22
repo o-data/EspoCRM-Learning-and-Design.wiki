@@ -240,7 +240,8 @@ Official Links:
 **2.13d Extensions Resource, Guide and Information**
 
 1.  Admin GUI Area notifications about new release - [https://forum.espocrm.com/forum/feature-requests/65605-download-url-s-in-adminarea-notifications-about-new-release](https://forum.espocrm.com/forum/feature-requests/65605-download-url-s-in-adminarea-notifications-about-new-release)
-2.  Integration Intregration external (Javascript) library libraries - https://forum.espocrm.com/forum/general/72614-how-to-integrate-external-libraries?p=72714#post72714
+2.  Integration Intregration external (Javascript) library libraries - [https://forum.espocrm.com/forum/general/72614-how-to-integrate-external-libraries?p=72714#post72714](https://forum.espocrm.com/forum/general/72614-how-to-integrate-external-libraries?p=72714#post72714)
+3.  Creating custom Entity to become an Install-able Extension (discussion and theory) - https://forum.espocrm.com/forum/general/71445-pack-an-entity-to-make-it-installable#post76727
 
 ---
 
