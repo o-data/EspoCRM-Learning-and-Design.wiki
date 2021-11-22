@@ -14,7 +14,8 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 
 ### ? Installation
 
-1.  Installation Guide (basic guides) - https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980
+1.  Installation Guide (basic guides) - [https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980](https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980)
+2.  Migration, Backup and Transfer step by Vadym - https://forum.espocrm.com/forum/general/76650-advanced-pack-for-new-instance?p=76704#post76704
 
 ### **2.1 General**
 
