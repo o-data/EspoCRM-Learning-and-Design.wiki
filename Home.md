@@ -37,7 +37,8 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 11.  Backup with Proxmox - [https://forum.espocrm.com/forum/general/68972-proxmox-and-espocrm#post68972](https://forum.espocrm.com/forum/general/68972-proxmox-and-espocrm#post68972)
 12.  Manual update/build update package for Beta testing commit (Github) using Grunt - [https://forum.espocrm.com/forum/installation-and-upgrade-help/73886-try-alpha?p=73904#post73904](https://forum.espocrm.com/forum/installation-and-upgrade-help/73886-try-alpha?p=73904#post73904)
 13.  SECURITY: All Required Network Ports Used by Typical EspoCRM Deployment - [https://forum.espocrm.com/forum/general/74162-security-all-required-network-ports-used-by-typical-espocrm-deployment#post74162](https://forum.espocrm.com/forum/general/74162-security-all-required-network-ports-used-by-typical-espocrm-deployment#post74162)
-14.  Custom Code refactoring from v6 to v7. Problem & Solutions - https://forum.espocrm.com/forum/installation-and-upgrade-help/75424-solutions-to-adapting-previous-custom-code-to-work-with-espo-7-x#post75424
+14.  Custom Code refactoring from v6 to v7. Problem & Solutions - [https://forum.espocrm.com/forum/installation-and-upgrade-help/75424-solutions-to-adapting-previous-custom-code-to-work-with-espo-7-x#post75424](https://forum.espocrm.com/forum/installation-and-upgrade-help/75424-solutions-to-adapting-previous-custom-code-to-work-with-espo-7-x#post75424)
+15.  Create Custom-Config Parameter for Admin Panel - https://forum.espocrm.com/forum/developer-help/77104-custom-config-parameters-on-admin-panel#post77104
 
 ### **2.3 API & Integration**
 
