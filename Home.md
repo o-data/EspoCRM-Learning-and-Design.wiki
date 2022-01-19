@@ -45,14 +45,15 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 1.  API Example - [https://forum.espocrm.com/forum/deve...bhooks-and-api](https://forum.espocrm.com/forum/developer-help/60948-webhooks-and-api) | [https://forum.espocrm.com/forum/deve...46-api-example](https://forum.espocrm.com/forum/developer-help/57446-api-example)
 2.  Wordpress integration, forms, Website Form to EspoCRM: [https://forum.espocrm.com/forum/feat...egration/page2](https://forum.espocrm.com/forum/feat...egration/page2)
 3.  Wordpress Contact Form 7 (CF7 to EspoCRM) plugins - https://github.com/Dafnie/CF7-to-EspoCRM
-4.  Web-to-Lead integration for Phone Number (Home) (Mobile) - https://forum.espocrm.com/forum/general/68357-web-to-lead-capturing-home-and-mobile-number-store-data-to-field-with-list-optins
-5.  Tutorial - Calling External API To Populate Entities - [https://forum.espocrm.com/forum/deve...ulate-entities](https://forum.espocrm.com/forum/developer-help/62743-tutorial-calling-external-api-to-populate-entities)
-6.  (Code) Update Currency exchange rate through API - https://forum.espocrm.com/forum/developer-help/63731-updating-the-currency-rate-by-api
-7.  API HTTP Response - https://forum.espocrm.com/forum/developer-help/64691-external-api-response-after-http-request
-8.  POST Request with C# Application - [https://forum.espocrm.com/forum/developer-help/65012-bad-request-on-post-to-account](https://forum.espocrm.com/forum/developer-help/65012-bad-request-on-post-to-account)
-9.  Send API request as HTTP instead of JSON through URL encoding - [https://forum.espocrm.com/forum/developer-help/72873-help-i-need-to-send-http-request-to-api-for-sending-sms#post73227](https://forum.espocrm.com/forum/developer-help/72873-help-i-need-to-send-http-request-to-api-for-sending-sms#post73227)
-10.  Adding (Multiple) Image (photo) to Record using API - [https://forum.espocrm.com/forum/developer-help/74499-adding-multiple-jpg-files-via-api](https://forum.espocrm.com/forum/developer-help/74499-adding-multiple-jpg-files-via-api)
-11.  Parsing JSON file (from PDFtoText) to API Post - https://forum.espocrm.com/forum/developer-help/75657-insert-or-update-espocrm-account-from-external-application#post75696
+4.  Web-to-Lead integration for Phone Number (Home) (Mobile) - [https://forum.espocrm.com/forum/general/68357-web-to-lead-capturing-home-and-mobile-number-store-data-to-field-with-list-optins](https://forum.espocrm.com/forum/general/68357-web-to-lead-capturing-home-and-mobile-number-store-data-to-field-with-list-optins)
+5.  ModX (web-to-lead) API Contact Form - https://forum.espocrm.com/forum/developer-help/68312-web-to-lead-for-modx-cms#post78317
+6.  Tutorial - Calling External API To Populate Entities - [https://forum.espocrm.com/forum/deve...ulate-entities](https://forum.espocrm.com/forum/developer-help/62743-tutorial-calling-external-api-to-populate-entities)
+7.  (Code) Update Currency exchange rate through API - https://forum.espocrm.com/forum/developer-help/63731-updating-the-currency-rate-by-api
+8.  API HTTP Response - https://forum.espocrm.com/forum/developer-help/64691-external-api-response-after-http-request
+9.  POST Request with C# Application - [https://forum.espocrm.com/forum/developer-help/65012-bad-request-on-post-to-account](https://forum.espocrm.com/forum/developer-help/65012-bad-request-on-post-to-account)
+10.  Send API request as HTTP instead of JSON through URL encoding - [https://forum.espocrm.com/forum/developer-help/72873-help-i-need-to-send-http-request-to-api-for-sending-sms#post73227](https://forum.espocrm.com/forum/developer-help/72873-help-i-need-to-send-http-request-to-api-for-sending-sms#post73227)
+11.  Adding (Multiple) Image (photo) to Record using API - [https://forum.espocrm.com/forum/developer-help/74499-adding-multiple-jpg-files-via-api](https://forum.espocrm.com/forum/developer-help/74499-adding-multiple-jpg-files-via-api)
+12.  Parsing JSON file (from PDFtoText) to API Post - https://forum.espocrm.com/forum/developer-help/75657-insert-or-update-espocrm-account-from-external-application#post75696
 
 ### **2.4 Webhook**
 
