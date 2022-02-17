@@ -398,6 +398,7 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 3.  Coding Tutorial: How to add custom menu (navigation) by telecastg - [https://forum.espocrm.com/forum/developer-help/67695-coding-tutorial-how-to-create-a-custom-navbar-menu-item](https://forum.espocrm.com/forum/developer-help/67695-coding-tutorial-how-to-create-a-custom-navbar-menu-item)
 4.  Coding Tutorial: How to create custom field by telecastg - [https://forum.espocrm.com/forum/developer-help/67976-coding-tutorial-how-to-create-a-custom-field](https://forum.espocrm.com/forum/developer-help/67976-coding-tutorial-how-to-create-a-custom-field)
 5.  Coding Tutorial: How to create an install-able extension from custom code by telecastg - [https://forum.espocrm.com/forum/developer-help/67952-coding-tutorial-how-to-package-a-custom-implementation-as-an-installable-extension](https://forum.espocrm.com/forum/developer-help/67952-coding-tutorial-how-to-package-a-custom-implementation-as-an-installable-extension)
+6. Create/Enable PWA (Progressive Web App) Installation for Mobile - https://forum.espocrm.com/forum/general/78782-mobile-desktop-pwa-app-for-your-espo-crm#post78782
 
 **3.14 Require CLI/Terminal/SQL to use**
 
