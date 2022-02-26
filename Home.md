@@ -134,6 +134,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 1.  DevCRM's Dubas Light Theme - https://forum.espocrm.com/forum/extensions/62330-free-espocrm-theme-adjusted-by-devcrm-it
 2.  DevCRM's Dubas Dark Theme - https://forum.espocrm.com/forum/extensions/63347-free-dark-theme-for-espocrm-adjusted-by-devcrm-it
 3.  novastream's Espocrm-light-theme  - https://forum.espocrm.com/forum/extensions/70913-espocrm-free-light-theme-base#post70913
+1. novastream's Hub Inspired Theme - https://forum.espocrm.com/forum/extensions/78850-hub-inspired-theme
 
 ### **2.10 Design & Layout & \_GUI\_ & Visual**
 
