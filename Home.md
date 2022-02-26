@@ -110,6 +110,7 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 2.  Listing all Contact in a meeting and/or All Meeting of a Contact (Should work for other entity too, e.g. Account) - [https://forum.espocrm.com/forum/general/66141-template-show-list-of-attended-meetings-of-a-contact](https://forum.espocrm.com/forum/general/66141-template-show-list-of-attended-meetings-of-a-contact)
 3.  Table, Column and Row - [https://forum.espocrm.com/forum/developer-help/66483-pdf-template-tables-doesn-t-print-cells-all-data-on-top-of-each-other](https://forum.espocrm.com/forum/developer-help/66483-pdf-template-tables-doesn-t-print-cells-all-data-on-top-of-each-other)
 4.  Handlebar reference, for use of non-EspoCRM field (for example: dateformat)- https://docs.celigo.com/hc/en-us/articles/360039326071-Handlebars-helper-reference
+5.  Print to PDF Filter & Tips - https://forum.espocrm.com/forum/developer-help/78879-tips-print-to-pdf
 
 ### **2.7 FAQ\_ Questions and Answer & General Inquiry**
 
