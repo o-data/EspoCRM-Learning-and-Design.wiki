@@ -104,6 +104,7 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 25.  Check if record Exist before Create (record\\findOne) - [https://forum.espocrm.com/forum/general/76264-can-record-exists-formula-value-be-from-another-entity#post76264](https://forum.espocrm.com/forum/general/76264-can-record-exists-formula-value-be-from-another-entity#post76264)
 26.  Create/Add multiple email by Formula - [https://forum.espocrm.com/forum/general/76398-formula-to-create-multiple-contact-phone-numbers#post76516](https://forum.espocrm.com/forum/general/76398-formula-to-create-multiple-contact-phone-numbers#post76516)
 27.  Add Increment NumbersID for an entity (Invoice in this example) - https://forum.espocrm.com/forum/general/76677-increment-id-in-invoice-contract?p=76688#post76688
+28. Rename (uploaded) attachment filenames - https://forum.espocrm.com/forum/developer-help/82160-rename-uploaded-files-attachments
 
 ### **2.6a Template PDF (Print-to-PDF\_) & Email Template**
 
