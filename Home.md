@@ -75,7 +75,7 @@ Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](htt
 9.  Installing old database into newly install major version - [https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database#post75486](https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database#post75486) | [https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database](https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database)
 
 ### **2.6 Formula**
-
+1. Formula Sandbox (v7+) - https://forum.espocrm.com/forum/general/82348-formula-sandbox-help?p=82358#post82358
 1.  Adding custom formula function (PHP) "Proper Case" ucwords() - https://forum.espocrm.com/forum/general/66341-formula-proper-for-string
 2.  Date change by event in Opportunities - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/61606-date-change-by-event-in-opportunities)
 3.  Get only Year from DateField - https://forum.espocrm.com/forum/general/64094-get-only-year-from-datefield
