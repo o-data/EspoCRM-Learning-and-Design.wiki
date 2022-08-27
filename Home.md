@@ -233,6 +233,7 @@ Official Links:
 
 **2.13d Free Extensions:**
 
+1. Email - Preview - https://github.com/mozkomor05/espocrm-email-preview-extension
 1.  Document Management ([murugappan](https://forum.espocrm.com/member/2219-murugappan)) - [https://forum.espocrm.com/forum/deve...2140#post62140](https://forum.espocrm.com/forum/developer-help/60982-creating-a-pop-up-message-notification-instead-of-a-push-notification?p=62140#post62140)
 2.  [telecastg](https://forum.espocrm.com/member/3287-telecastg) Collection of Extensions - many different extensions) - [https://github.com/telecastg/](https://github.com/telecastg/)
 3.  Eblasoft's Espo Plus (it free, use coupon in description) - https://www.eblasoft.com.tr/product-page/espo-plus
