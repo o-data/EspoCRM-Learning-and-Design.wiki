@@ -389,6 +389,7 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 2.  Button appear by Status change & Rental Application - [https://forum.espocrm.com/forum/developer-help/64074-custom-buttons?p=64475#post64475](https://forum.espocrm.com/forum/developer-help/64074-custom-buttons?p=64475#post64475)
 3.  Remove/Disable "Close" button in Case entity - https://forum.espocrm.com/forum/developer-help/76513-case-close#post76550
 4. Creating Button that can copy Attachment over to another entity - https://forum.espocrm.com/forum/general/78869-beginners-question?p=78956#post78956
+5. Adding "Call" phone number button (Need VOIP Extension) - https://forum.espocrm.com/forum/extensions/83642-voip-extension-add-make-a-call-button-to-the-small-form-of-the-call-entity
 
 **3.10 Require Coding - Script**
 
