@@ -162,6 +162,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 17.  Change the default icon pack - [https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134](https://forum.espocrm.com/forum/feature-requests/73134-new-icon-pack#post73134)
 18.  Change List View to Pagination (Page 1 2 3 instead of Show More) - [https://forum.espocrm.com/forum/feature-requests/8146-pagination-instead-of-show-more#post76220](https://forum.espocrm.com/forum/feature-requests/8146-pagination-instead-of-show-more#post76220)
 19.  Full Width record view through CSS edit - https://forum.espocrm.com/forum/developer-help/76474-full-width-for-records#post76474
+20. Add tab to Bottom Panels - https://forum.espocrm.com/forum/announcements/82755-espocrm-v7-2-0-released?p=83699#post83699
 
 ---
 
