@@ -330,6 +330,7 @@ This section require you to do coding and file editing, can't be done using the 
 54.  Restrict selection (account) based on attribute (field); for example only allow Customer to be selected in Customer relationship - [https://forum.espocrm.com/forum/developer-help/74624-restriction-of-account-selection-based-on-attribute#post74666](https://forum.espocrm.com/forum/developer-help/74624-restriction-of-account-selection-based-on-attribute#post74666)
 55.  (Paid Extension Report) - Subtract, Add, Plus, Minus between two report - [https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract](https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract)
 56.  Create a Dashlet/iframe HTML viewer - https://forum.espocrm.com/forum/general/75256-iframe-is-always-stripped-out#post75435
+57. Dynamic Enum Multi Field (Get it from a list) - https://forum.espocrm.com/forum/developer-help/84099-dynamic-field-values-enum-multi-enum-etc?p=84110#post84110
 
 **3.2 Require Coding - Related to PDF**
 
