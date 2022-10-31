@@ -107,6 +107,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 27.  Add Increment NumbersID for an entity (Invoice in this example) - https://forum.espocrm.com/forum/general/76677-increment-id-in-invoice-contract?p=76688#post76688
 28. Rename (uploaded) attachment filenames - https://forum.espocrm.com/forum/developer-help/82160-rename-uploaded-files-attachments
 29. Assign "Create from Email" status to new Case using formula & workflow - https://forum.espocrm.com/forum/general/82051-assign-another-status-on-cases-created-based-on-inbound-email
+30. Auto send 'Welcome Email' using template on creation - https://forum.espocrm.com/forum/general/82589-account-creation-with-emails-urgent
 
 ### **2.6a Template PDF (Print-to-PDF\_) & Email Template**
 
