@@ -136,6 +136,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 3.  Set/Create User Password Expiration time - https://forum.espocrm.com/forum/general/60632-how-to-set-user-password-expiration
 4.  Send Message to MS Teams Channel with AdvancedPack - [https://forum.espocrm.com/forum/developer-help/65194-send-message-to-ms-teams-channel-with-advancedpack](https://forum.espocrm.com/forum/developer-help/65194-send-message-to-ms-teams-channel-with-advancedpack)
 5.  Auto-assign or Create User login account for a Contact - https://forum.espocrm.com/forum/general/77024-how-can-i-automatically-assign-a-user-to-a-contact#post77063
+6. Send Tracking URL to Email - https://forum.espocrm.com/forum/general/85368-simple-url-tracking-issue
 
 ### **2.9 Theme**
 
