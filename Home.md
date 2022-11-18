@@ -383,6 +383,7 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 2.  Limit appending of new record with custom conditions (+AJAX) - [https://forum.espocrm.com/forum/developer-help/63499-limit-appending-new-records-with-custom-conditions-using-dynamic-handler-and-ajax](https://forum.espocrm.com/forum/developer-help/63499-limit-appending-new-records-with-custom-conditions-using-dynamic-handler-and-ajax)
 3.  Disable Delete button based on value - https://forum.espocrm.com/forum/developer-help/66606-disallow-deletion-of-record-based-on-value
 4. Template for email and meetings - https://forum.espocrm.com/forum/developer-help/85173-templates-for-call-meeting-activities#post85274
+5. Showing and Hiding field when viewing or editing - https://forum.espocrm.com/forum/developer-help/85386-hiding-showing-field-depending-on-whether-editing-or-viewing
 
 **3.8 Require Coding - SMS/Phone/Call/VOIP**
 
