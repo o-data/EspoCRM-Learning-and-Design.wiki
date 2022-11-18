@@ -6,5 +6,5 @@ The unofficial roadmap & wishlist.
 *   [x] [Group Navigation Bar (Menu)](https://forum.espocrm.com/forum/developer-help/33178-submenus-for-grouping-related-entities?p=64804#post64804)
 *   [ ] Improve PDF Engine [\[1](https://forum.espocrm.com/forum/feature-requests/64836-pdf-template-generation)\]
 *   [ ] Email remind attachment before send
-*   [ ] Double-Entry Accounting Finance
+*   [ ] [Double-Entry Accounting Finance](https://forum.espocrm.com/forum/general/65498-extension-ideas?p=65544#post65544)
 *   [ ] Payment Disbursement [Link 1](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=82101#post82101) [Link 2](https://forum.espocrm.com/forum/extensions/55422-sale-pack-question-of-capability-invoice-expense-disbursement-statement)
