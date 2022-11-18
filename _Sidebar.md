@@ -7,4 +7,4 @@ The unofficial roadmap & wishlist.
 *   [ ] Improve PDF Engine [\[1](https://forum.espocrm.com/forum/feature-requests/64836-pdf-template-generation)\]
 *   [ ] Email remind attachment before send
 *   [ ] Double-Entry Accounting Finance
-*   [ ] Payment Disbursement [1](https://forum.espocrm.com/forum/extensions/55422-sale-pack-question-of-capability-invoice-expense-disbursement-statement) [2]
+*   [ ] Payment Disbursement [Link 1](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=82101#post82101) [Link 2](https://forum.espocrm.com/forum/extensions/55422-sale-pack-question-of-capability-invoice-expense-disbursement-statement)
