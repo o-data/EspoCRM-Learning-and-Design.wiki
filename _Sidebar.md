@@ -8,3 +8,4 @@ The unofficial roadmap & wishlist.
 *   [ ] Email remind attachment before send
 *   [ ] [Double-Entry Accounting Finance](https://forum.espocrm.com/forum/general/65498-extension-ideas?p=65544#post65544)
 *   [ ] Payment Disbursement [Link 1](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=82101#post82101) [Link 2](https://forum.espocrm.com/forum/extensions/55422-sale-pack-question-of-capability-invoice-expense-disbursement-statement)
+*   [ ] [Support CalDAV/CardDAV/WebDAV](https://en.wikipedia.org/wiki/CardDAV)
