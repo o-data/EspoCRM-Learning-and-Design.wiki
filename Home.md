@@ -137,6 +137,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 4.  Send Message to MS Teams Channel with AdvancedPack - [https://forum.espocrm.com/forum/developer-help/65194-send-message-to-ms-teams-channel-with-advancedpack](https://forum.espocrm.com/forum/developer-help/65194-send-message-to-ms-teams-channel-with-advancedpack)
 5.  Auto-assign or Create User login account for a Contact - https://forum.espocrm.com/forum/general/77024-how-can-i-automatically-assign-a-user-to-a-contact#post77063
 6. Send Tracking URL to Email - https://forum.espocrm.com/forum/general/85368-simple-url-tracking-issue
+7. Get and store JSON into a field - https://forum.espocrm.com/forum/general/85495-reading-an-http-response-body
 
 ### **2.9 Theme**
 
