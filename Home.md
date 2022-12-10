@@ -138,6 +138,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 5.  Auto-assign or Create User login account for a Contact - https://forum.espocrm.com/forum/general/77024-how-can-i-automatically-assign-a-user-to-a-contact#post77063
 6. Send Tracking URL to Email - https://forum.espocrm.com/forum/general/85368-simple-url-tracking-issue
 7. Get and store JSON into a field - https://forum.espocrm.com/forum/general/85495-reading-an-http-response-body
+8. Check for Contact Duplicate with Phone Numbers using Workflow - https://forum.espocrm.com/forum/general/86144-contacts-with-same-phone-number
 
 ### **2.9 Theme**
 
