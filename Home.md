@@ -17,9 +17,9 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 
 [2.6a - Template PDF & Print to PDF](#26a-template-pdf-print-to-pdf_--email-template)
 
-[2.10a Official EspoCRM Extensions](2.10a Official EspoCRM Extensions)
+[2.10a Official EspoCRM Extensions](#2.10a Official EspoCRM Extensions)
 
-[2.13 EXTERNAL PARTY] #213-external-party
+[2.13 EXTERNAL PARTY](#213-external-party)
 
 [2.13d Free Extensions](#213d-free-extensions)
 
@@ -192,7 +192,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 
 ---
 
-### **2.10a(?) Official EspoCRM Extensions**
+### **2.10a Official EspoCRM Extensions**
 
 1.  Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
 2.  Compatibility older AdvancePack with EspoCRM 6.x - https://forum.espocrm.com/forum/extensions/64076-compatibility-older-advancepack-with-espocrm-6-x
