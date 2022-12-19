@@ -274,6 +274,7 @@ Official Links:
 **3.1 Coding Introduction**
 
 1.  Creating Extensions (Official Template) - need find link
+2. Starter Information (Guide) to coding with EspoCRM - https://forum.espocrm.com/forum/general/86427-getting-started-as-a-developer-in-espocrm?p=86437#post86437
 2.  Comments about Module vs Custom namespace - [https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188](https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188)
 3.  GUI file and code, stylesheet, theme, detail views - [https://forum.espocrm.com/forum/developer-help/67253-reference-for-coders-gui-which-scripts-control-an-entity-s-detail-view](https://forum.espocrm.com/forum/developer-help/67253-reference-for-coders-gui-which-scripts-control-an-entity-s-detail-view)
 4.  Neat trick for Hook and Front End Button to bypass custom view - [https://forum.espocrm.com/forum/general/73099-action-on-loading-entity-page?p=73136#post73136](https://forum.espocrm.com/forum/general/73099-action-on-loading-entity-page?p=73136#post73136)
