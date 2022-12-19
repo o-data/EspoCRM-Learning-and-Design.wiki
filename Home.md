@@ -10,9 +10,14 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 **Video Tutorial** by [**emillod**](https://forum.espocrm.com/member/1675-emillod): https://forum.espocrm.com/forum/developer-help/72684-video-tutorials-let-me-know-what-do-you-think-#post72712
 
 ---
-##### Table of Contents  
+##### 
+# **Table of Contents**
+[2.6 - Formula](#26-formula)
+
+[2.6a - Template PDF & Print to PDF](#26a-template-pdf-print-to-pdf_--email-template)
+
 [3.0 - Require Coding](#30-require-coding)  
-to be updated  
+
 <a name="headers"/>
 ## Headers
 ---
