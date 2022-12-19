@@ -17,7 +17,14 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 
 [2.6a - Template PDF & Print to PDF](#26a-template-pdf-print-to-pdf_--email-template)
 
+[2.10a Official EspoCRM Extensions](2.10a Official EspoCRM Extensions)
+
+[2.13 EXTERNAL PARTY] #213-external-party
+
+[2.13d Free Extensions](#213d-free-extensions)
+
 [3.0 - Require Coding](#30-require-coding)  
+
 
 
 ## Headers
@@ -252,7 +259,7 @@ Official Links:
 2.  Dubas Dev CRM - [https://devcrm.it/ --](https://devcrm.it/) (Forum member [emillod](https://forum.espocrm.com/member/1675-emillod)) - https://forum.espocrm.com/forum/job-offers-requests/find-customer/54178-dubas-poland
 3.  Kunst Service - [www.kunstservice.net](www.kunstservice.net) -- (Forum member [shalmaxb)](https://forum.espocrm.com/member/413-shalmaxb) _"Comprehensive catalog raisonné for artists and collectors to support the entire administrative and organizational process in managing, documenting and placing artistic work on the market. The application is available free of charge in German for the German market. Individual adjustments are possible."_
 
-**2.13d Free Extensions:**
+### **2.13d Free Extensions:**
 
 1. (Admin) Login as User (other account) - https://github.com/mozkomor05/espocrm-login-as-user-extension
 1. Email - Preview - https://github.com/mozkomor05/espocrm-email-preview-extension
