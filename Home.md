@@ -11,7 +11,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 
 ---
 ##### Table of Contents  
-[Require Coding](#30-require-coding)  
+[3.0 - Require Coding](#30-require-coding)  
 to be updated  
 <a name="headers"/>
 ## Headers
