@@ -5,6 +5,7 @@ Welcome to the EspoCRM-Learning-and-Design "wiki"! Created by an user for the co
 **Discussion thread:** https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design
 
 Official Documentation by the EspoCRM Developer: [https://docs.espocrm.com/](https://docs.espocrm.com/)
+
 Official Glossary of "Words" and Definition (Good for New User): https://www.espocrm.com/crm-glossary/
 
 **Video Tutorial** by [**emillod**](https://forum.espocrm.com/member/1675-emillod): https://forum.espocrm.com/forum/developer-help/72684-video-tutorials-let-me-know-what-do-you-think-#post72712
