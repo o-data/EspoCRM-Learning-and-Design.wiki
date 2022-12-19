@@ -18,9 +18,12 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 
 [3.0 - Require Coding](#30-require-coding)  
 
-<a name="headers"/>
+
 ## Headers
 ---
+
+***
+
 
 ### ? Installation
 
