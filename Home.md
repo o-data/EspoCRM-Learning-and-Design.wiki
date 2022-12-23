@@ -361,6 +361,7 @@ This section require you to do coding and file editing, can't be done using the 
 56.  Create a Dashlet/iframe HTML viewer - https://forum.espocrm.com/forum/general/75256-iframe-is-always-stripped-out#post75435
 57. Dynamic Enum Multi Field (Get it from a list) - https://forum.espocrm.com/forum/developer-help/84099-dynamic-field-values-enum-multi-enum-etc?p=84110#post84110
 58. Metadata Fields in EspoCRM (skipOrmDefs) - https://forum.espocrm.com/forum/developer-help/84500-metadata-fields-in-espocrm
+59. Add symbol to user defined currency - https://forum.espocrm.com/forum/general/86520-add-symbol-to-user-defined-currency
 
 **3.2 Require Coding - Related to PDF**
 
