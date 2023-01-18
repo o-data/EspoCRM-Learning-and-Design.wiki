@@ -13,6 +13,8 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 ---
 ##### 
 # **Table of Contents**
+Table contents >>> see on the right side of Github. Click on the "Page"
+
 [2.6 - Formula](#26-formula)
 
 [2.6a - Template PDF & Print to PDF](#26a-template-pdf-print-to-pdf_--email-template)
