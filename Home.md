@@ -28,8 +28,6 @@ Table contents >>> see on the right side of Github. Click on the "Page"
 [3.0 - Require Coding](#30-require-coding)  
 
 
-
-## Headers
 ---
 
 ***
