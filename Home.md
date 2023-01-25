@@ -60,6 +60,7 @@ Table contents >>> see on the right side of Github. Click on the "Page"
 13.  SECURITY: All Required Network Ports Used by Typical EspoCRM Deployment - [https://forum.espocrm.com/forum/general/74162-security-all-required-network-ports-used-by-typical-espocrm-deployment#post74162](https://forum.espocrm.com/forum/general/74162-security-all-required-network-ports-used-by-typical-espocrm-deployment#post74162)
 14.  Custom Code refactoring from v6 to v7. Problem & Solutions - [https://forum.espocrm.com/forum/installation-and-upgrade-help/75424-solutions-to-adapting-previous-custom-code-to-work-with-espo-7-x#post75424](https://forum.espocrm.com/forum/installation-and-upgrade-help/75424-solutions-to-adapting-previous-custom-code-to-work-with-espo-7-x#post75424)
 15.  Create Custom-Config Parameter for Admin Panel - https://forum.espocrm.com/forum/developer-help/77104-custom-config-parameters-on-admin-panel#post77104
+16. Reduce Database Filesize, Large Schedule Jobs - https://forum.espocrm.com/forum/general/87384-trimming-database-filesize#post87384
 
 ---
 ### **2.3 API & Integration**
