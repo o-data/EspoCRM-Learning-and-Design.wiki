@@ -287,6 +287,7 @@ Official Links:
 8.  Short URL & Alias, Redirection - [https://docs.dubas.pro/extensions/short-url/](https://docs.dubas.pro/extensions/short-url/)
 9.  Tabbed Record Relationship in Details view - https://forum.espocrm.com/forum/extensions/77784-tabbed-record-view-extension
 10. Dubas' Product Category (Required Sale Packs) - Retrieve or get Product ID Category, etc for PDF Invoice - https://forum.espocrm.com/forum/extensions/85375-free-addon-to-sales-pack-which-populates-product-category-from-product
+11. Dynamic Checklist (by Kharg forked from telecastg) - https://forum.espocrm.com/forum/extensions/87589-dynamic-checklist-for-espocrm-7-3-0
 
 ---
 **2.13e Paid Extensions**
