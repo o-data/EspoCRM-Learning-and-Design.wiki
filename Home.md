@@ -85,6 +85,7 @@ Table contents >>> see on the right side of Github. Click on the "Page"
 2.  Limit date selection to be in the current month only - [https://forum.espocrm.com/forum/gene...date-selection](https://forum.espocrm.com/forum/general/60639-limiting-the-date-selection)
 3.  One-to-One Relationship Auto populate field - [https://forum.espocrm.com/forum/deve...to-tech-entity](https://forum.espocrm.com/forum/developer-help/61117-one-to-one-auto-populate-name-field-from-users-to-tech-entity)
 4.  (Code) Workflow access by User Role - [https://forum.espocrm.com/forum/gene...ghts#post63504](https://forum.espocrm.com/forum/general/63504-access-to-workflow-features-via-roles-access-rights#post63504)
+5. Webhook to split Street Address to other arrangement or field - https://forum.espocrm.com/forum/general/87881-import-us-format-address-to-espo-format-address
 
 ---
 
@@ -134,6 +135,7 @@ Table contents >>> see on the right side of Github. Click on the "Page"
 28. Rename (uploaded) attachment filenames - https://forum.espocrm.com/forum/developer-help/82160-rename-uploaded-files-attachments
 29. Assign "Create from Email" status to new Case using formula & workflow - https://forum.espocrm.com/forum/general/82051-assign-another-status-on-cases-created-based-on-inbound-email
 30. Auto send 'Welcome Email' using template on creation - https://forum.espocrm.com/forum/general/82589-account-creation-with-emails-urgent
+31. Formula to split Street Address to other arrangement or field - https://forum.espocrm.com/forum/general/87881-import-us-format-address-to-espo-format-address
 
 ---
 ### **2.6a Template PDF (Print-to-PDF\_) & Email Template**
