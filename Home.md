@@ -383,6 +383,7 @@ This section require you to do coding and file editing, can't be done using the 
 57. Dynamic Enum Multi Field (Get it from a list) - https://forum.espocrm.com/forum/developer-help/84099-dynamic-field-values-enum-multi-enum-etc?p=84110#post84110
 58. Metadata Fields in EspoCRM (skipOrmDefs) - https://forum.espocrm.com/forum/developer-help/84500-metadata-fields-in-espocrm
 59. Add symbol to user defined currency - https://forum.espocrm.com/forum/general/86520-add-symbol-to-user-defined-currency
+60. Send Email from the Call entity (custom view) - https://forum.espocrm.com/forum/developer-help/88253-problem-with-custom-views#post88275
 
 **3.2 Require Coding - Related to PDF**
 
