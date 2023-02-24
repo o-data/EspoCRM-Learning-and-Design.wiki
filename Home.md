@@ -300,6 +300,7 @@ Official Links:
 2.  Activity Logs, Chat System and Internal Message extension - [https://forum.espocrm.com/forum/extensions/73105-new-commercial-extension-chat-boards-for-espocrm#post73105](https://forum.espocrm.com/forum/extensions/73105-new-commercial-extension-chat-boards-for-espocrm#post73105)
 3.  List Edit View (spreadsheet similar) - https://forum.espocrm.com/forum/extensions/76283-list-plus-extension-tabular-list-inline-editing-and-column-resizing-without-coding
 4. Group Records/Data - https://forum.espocrm.com/forum/extensions/80971-grouped-records-for-espocrm-commercial-extension | https://payhip.com/b/n86ud
+5. Collection of Extension by Russian developer - https://bpm2b.com/bpm2b-extensions
 
 ---
 **2.13d Extensions Resource, Guide and Information**
