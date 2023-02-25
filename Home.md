@@ -292,7 +292,8 @@ Official Links:
 9.  Tabbed Record Relationship in Details view - https://forum.espocrm.com/forum/extensions/77784-tabbed-record-view-extension
 10. Dubas' Product Category (Required Sale Packs) - Retrieve or get Product ID Category, etc for PDF Invoice - https://forum.espocrm.com/forum/extensions/85375-free-addon-to-sales-pack-which-populates-product-category-from-product
 11. Dynamic Checklist (by Kharg forked from telecastg) - https://forum.espocrm.com/forum/extensions/87589-dynamic-checklist-for-espocrm-7-3-0
-
+12. Stream Pro (full date time in stream and stream updates expanded) - https://forum.espocrm.com/forum/extensions/82650-stream-pro-full-datetime-in-stream
+13. Collection of free and paid Extensions by [Osom CRM](https://osomcrm.com/shop/)
 ---
 **2.13e Paid Extensions**
 
