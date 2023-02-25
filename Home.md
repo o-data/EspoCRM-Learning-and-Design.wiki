@@ -25,6 +25,8 @@ Table contents >>> see on the right side of Github. Click on the "Page"
 
 [2.13d Free Extensions](#213d-free-extensions)
 
+[2.9 Themes](#29-themes)
+
 [3.0 - Require Coding](#30-require-coding)  
 
 
@@ -172,7 +174,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 9. Convert POST/API Request Response of XML to JSON - https://forum.espocrm.com/forum/general/87585-xml-to-json
 
 ---
-### **2.9 Theme**
+### **2.9 Themes**
 
 1.  DevCRM's Dubas Light Theme - https://forum.espocrm.com/forum/extensions/62330-free-espocrm-theme-adjusted-by-devcrm-it
 2.  DevCRM's Dubas Dark Theme - https://forum.espocrm.com/forum/extensions/63347-free-dark-theme-for-espocrm-adjusted-by-devcrm-it
