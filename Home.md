@@ -19,7 +19,7 @@ Table contents >>> see on the right side of Github. Click on the "Page"
 
 [2.6a - Template PDF & Print to PDF](#26a-template-pdf-print-to-pdf_--email-template)
 
-[2.10a Official EspoCRM Extensions](#2.10a Official EspoCRM Extensions)
+[2.10a Official EspoCRM Extensions](#210a-official-espocrm-extensions)
 
 [2.13 EXTERNAL PARTY](#213-external-party)
 
