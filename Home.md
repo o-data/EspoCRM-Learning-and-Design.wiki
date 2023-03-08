@@ -172,6 +172,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 7. Get and store JSON into a field - https://forum.espocrm.com/forum/general/85495-reading-an-http-response-body
 8. Check for Contact Duplicate with Phone Numbers using Workflow - https://forum.espocrm.com/forum/general/86144-contacts-with-same-phone-number
 9. Convert POST/API Request Response of XML to JSON - https://forum.espocrm.com/forum/general/87585-xml-to-json
+10. Get information from Email and Map/Create Records for it: https://forum.espocrm.com/forum/general/88932-get-and-map-values-from-email
 
 ---
 ### **2.9 Themes**
