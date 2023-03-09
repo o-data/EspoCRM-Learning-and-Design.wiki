@@ -26,7 +26,7 @@ The one below is more "Popular" section so it being kept.
 ***
 
 
-### ? Installation
+### **2.0 Installation**
 
 1.  Installation Guide (basic guides) - [https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980](https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980)
 2.  Migration, Backup and Transfer step by Vadym - https://forum.espocrm.com/forum/general/76650-advanced-pack-for-new-instance?p=76704#post76704
