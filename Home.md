@@ -277,7 +277,10 @@ Official Links:
 4. Osom CRM - https://forum.espocrm.com/forum/job-offers-requests/find-customer/87980-osom-crm-lithuania
 
 ---
-### **6.0 Free Extensions:**
+### 6.0 Extension and Addons
+Free extensions, paid extension or even dead and no longer compatible with the current EspoCRM version. 
+ 
+#### **6.1 Free Extensions:**
 
 1. (Admin) Login as User (other account) - https://github.com/mozkomor05/espocrm-login-as-user-extension
 1. Email - Preview - https://github.com/mozkomor05/espocrm-email-preview-extension
@@ -295,7 +298,7 @@ Official Links:
 12. Stream Pro (full date time in stream and stream updates expanded) - https://forum.espocrm.com/forum/extensions/82650-stream-pro-full-datetime-in-stream
 13. Collection of free and paid Extensions by [Osom CRM](https://osomcrm.com/shop/)
 ---
-### **6.1 Paid Extensions:**
+#### **6.2 Paid Extensions:**
 
 1.  Eblasoft's Map Extensions (discussion thread) - [https://forum.espocrm.com/forum/extensions/64063-map-extension](https://forum.espocrm.com/forum/extensions/64063-map-extension)
 2.  Activity Logs, Chat System and Internal Message extension - [https://forum.espocrm.com/forum/extensions/73105-new-commercial-extension-chat-boards-for-espocrm#post73105](https://forum.espocrm.com/forum/extensions/73105-new-commercial-extension-chat-boards-for-espocrm#post73105)
@@ -304,7 +307,7 @@ Official Links:
 5. Collection of Extension by Russian developer - https://bpm2b.com/bpm2b-extensions
 
 ---
-### **6.2 Extensions Resource, Guide and Information**
+### **6.3 Extensions Resource, Guide and Information**
 
 1.  Admin GUI Area notifications about new release - [https://forum.espocrm.com/forum/feature-requests/65605-download-url-s-in-adminarea-notifications-about-new-release](https://forum.espocrm.com/forum/feature-requests/65605-download-url-s-in-adminarea-notifications-about-new-release)
 2.  Integration Intregration external (Javascript) library libraries - [https://forum.espocrm.com/forum/general/72614-how-to-integrate-external-libraries?p=72714#post72714](https://forum.espocrm.com/forum/general/72614-how-to-integrate-external-libraries?p=72714#post72714)
@@ -315,8 +318,9 @@ Official Links:
 ### **7.0 Require Coding/Programming/Skill/Coder**
 
 #### **7.1 Coding Introduction**
+General coding and 'starter' information.
 
-1.  Creating Extensions (Official Template) - need find link
+1. Creating Extensions (Official Template) - need find link
 2. Starter Information (Guide) to coding with EspoCRM - https://forum.espocrm.com/forum/general/86427-getting-started-as-a-developer-in-espocrm?p=86437#post86437
 2.  Comments about Module vs Custom namespace - [https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188](https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188)
 3.  GUI file and code, stylesheet, theme, detail views - [https://forum.espocrm.com/forum/developer-help/67253-reference-for-coders-gui-which-scripts-control-an-entity-s-detail-view](https://forum.espocrm.com/forum/developer-help/67253-reference-for-coders-gui-which-scripts-control-an-entity-s-detail-view)
@@ -381,8 +385,8 @@ This section require you to do coding and file editing, can't be done using the 
 52.  HowTo Download Big File - [https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312](https://forum.espocrm.com/forum/developer-help/74312-howto-download-big-file#post74312)
 53.  How to increase Barcode QRcode image size - [https://forum.espocrm.com/forum/general/74401-want-to-increase-barcode-qr-code-specifically-quality-and-size#post74406](https://forum.espocrm.com/forum/general/74401-want-to-increase-barcode-qr-code-specifically-quality-and-size#post74406)
 54.  Restrict selection (account) based on attribute (field); for example only allow Customer to be selected in Customer relationship - [https://forum.espocrm.com/forum/developer-help/74624-restriction-of-account-selection-based-on-attribute#post74666](https://forum.espocrm.com/forum/developer-help/74624-restriction-of-account-selection-based-on-attribute#post74666)
-55.  (Paid Extension Report) - Subtract, Add, Plus, Minus between two report - [https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract](https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract)
-56.  Create a Dashlet/iframe HTML viewer - https://forum.espocrm.com/forum/general/75256-iframe-is-always-stripped-out#post75435
+55. (Paid Extension Report) - Subtract, Add, Plus, Minus between two report - [https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract](https://forum.espocrm.com/forum/general/74917-two-records-via-the-report-subtract)
+56. Create a Dashlet/iframe HTML viewer - https://forum.espocrm.com/forum/general/75256-iframe-is-always-stripped-out#post75435
 57. Dynamic Enum Multi Field (Get it from a list) - https://forum.espocrm.com/forum/developer-help/84099-dynamic-field-values-enum-multi-enum-etc?p=84110#post84110
 58. Metadata Fields in EspoCRM (skipOrmDefs) - https://forum.espocrm.com/forum/developer-help/84500-metadata-fields-in-espocrm
 59. Add symbol to user defined currency - https://forum.espocrm.com/forum/general/86520-add-symbol-to-user-defined-currency
