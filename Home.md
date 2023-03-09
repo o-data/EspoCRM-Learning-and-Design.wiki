@@ -17,7 +17,6 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 
 ***
 ---
----
 ### **2.0 EspoCRM Installation & Starter**
 Some administration/Server IT Guy work and installation to get start with EspoCRM as "bare bone", then you would need to slowly fix up and make edit to make it relevant to your usage.
 ---
