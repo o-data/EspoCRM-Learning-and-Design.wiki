@@ -18,17 +18,20 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 ***
 
 
-### **1.0 Installation**
+### **2.0 EspoCRM Installation & Starter**
+Some administration/Server IT Guy work and installation to get start with EspoCRM as "bare bone", then you would need to slowly fix up and make edit to make it relevant to your usage.
+
+#### **2.1 Installation**
 
 1.  Installation Guide (basic guides) - [https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980](https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980)
 2.  Migration, Backup and Transfer step by Vadym - https://forum.espocrm.com/forum/general/76650-advanced-pack-for-new-instance?p=76704#post76704
 
-### **2.1 General**
+#### **2.2 General**
 
 1.  Three way relationship and foreign link - [https://forum.espocrm.com/forum/gene...reign-entities](https://forum.espocrm.com/forum/general/61754-problem-with-relationship-between-three-foreign-entities)
 2.  Make Public (Portal) Knowledge Base without login - https://forum.espocrm.com/forum/general/47866-public-knowledge-base
 
-### **2.2 Server EspoCRM\_ Installation, Maintenance, Update and Administration**
+#### **2.3 Server EspoCRM\_ Installation, Maintenance, Update and Administration**
 
 1.  Cleanup Jobs (Job\_) CRON Schedule - [https://forum.espocrm.com/forum/feat...hedule-job-log](https://forum.espocrm.com/forum/feat...hedule-job-log)
 2.  CRON Adding/activate in PLESK - https://forum.espocrm.com/forum/installation-and-upgrade-help/66679-unable-to-setup-cron-using-plesk
@@ -48,7 +51,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 16. Reduce Database Filesize, Large Schedule Jobs - https://forum.espocrm.com/forum/general/87384-trimming-database-filesize#post87384
 
 ---
-### **2.3 API & Integration**
+#### **2.4 API & Integration**
 
 1.  API Example - [https://forum.espocrm.com/forum/deve...bhooks-and-api](https://forum.espocrm.com/forum/developer-help/60948-webhooks-and-api) | [https://forum.espocrm.com/forum/deve...46-api-example](https://forum.espocrm.com/forum/developer-help/57446-api-example)
 2.  Wordpress integration, forms, Website Form to EspoCRM: [https://forum.espocrm.com/forum/feat...egration/page2](https://forum.espocrm.com/forum/feat...egration/page2)
@@ -64,7 +67,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 12.  Parsing JSON file (from PDFtoText) to API Post - https://forum.espocrm.com/forum/developer-help/75657-insert-or-update-espocrm-account-from-external-application#post75696
 
 ---
-### **2.4 Webhook**
+#### **2.5 Webhook**
 
 1.  Save or log all webhooks to a file - https://forum.espocrm.com/forum/developer-help/73424-request-example-webhooks?p=73483#post73483
 2.  Limit date selection to be in the current month only - [https://forum.espocrm.com/forum/gene...date-selection](https://forum.espocrm.com/forum/general/60639-limiting-the-date-selection)
@@ -74,7 +77,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 
 ---
 
-### **2.5 Troubleshoot & Maintenance**
+#### **2.6 Troubleshoot & Maintenance**
 
 1.  Debugging PHP Code - Error Logs and Console - [https://forum.espocrm.com/forum/deve...gging-php-code](https://forum.espocrm.com/forum/developer-help/55036-debugging-php-code)
 2.  Reset and Restore server - Nuclear option by telecastg - [https://forum.espocrm.com/forum/inst...1187#post61187](https://forum.espocrm.com/forum/installation-and-upgrade-help/59330-upgrade-destroyed-something?p=61187#post61187)
