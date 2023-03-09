@@ -87,7 +87,10 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 9.  Installing old database into newly install major version - [https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database#post75486](https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database#post75486) | [https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database](https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database)
 
 ---
-### **3.0 Formula**
+### **3.0 EspoCRM Customization in GUI**
+This section can be edit using EspoCRM build-in only. 
+
+#### **3.1 Formula**
 1. Formula Sandbox (v7+) - https://forum.espocrm.com/forum/general/82348-formula-sandbox-help?p=82358#post82358
 1.  Adding custom formula function (PHP) "Proper Case" ucwords() - https://forum.espocrm.com/forum/general/66341-formula-proper-for-string
 2.  Date change by event in Opportunities - [https://forum.espocrm.com/forum/gene...-opportunities](https://forum.espocrm.com/forum/general/61606-date-change-by-event-in-opportunities)
@@ -123,7 +126,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 31. Formula to split Street Address to other arrangement or field - https://forum.espocrm.com/forum/general/87881-import-us-format-address-to-espo-format-address
 
 ---
-### **3.1 Template PDF (Print-to-PDF\_) & Email Template**
+#### **3.2 Template PDF (Print-to-PDF\_) & Email Template**
 
 1. Inline CSS / HTML Email Look Beautiful Pretty - You need to use inline CSS (some example) - https://dashboard.unlayer.com/create/blank | https://templates.mailchimp.com/resources/inline-css/ | https://uicookies.com/free-responsive-email-templates/
 1.  Email Printing Attachment's image to PDF - [https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66160#post66160](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66160#post66160)
@@ -133,7 +136,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 5.  Print to PDF Filter & Tips - https://forum.espocrm.com/forum/developer-help/78879-tips-print-to-pdf
 6. Print Grandchildren & Grandparents information - https://forum.espocrm.com/forum/developer-help/84741-pdf-template-get-relation-field-of-relation#post84904
 
-### **3.2 FAQ\_ Questions and Answer & General Inquiry**
+#### **3.3 FAQ\_ Questions and Answer & General Inquiry**
 
 1.  Exporting Accent Unicode and Multiple Accounts - [https://forum.espocrm.com/forum/bug-...ount#post61862](https://forum.espocrm.com/forum/bug-reports/61859-problem-by-exporting-%C3%BC-%C3%B6-%C3%A4-and-multiple-account#post61862)
 2.  Updating Update Upgrade through no-GUI\_ using Command Line CLI\_ SSH\_ Shell PuTTY - [https://forum.espocrm.com/forum/inst...8510#post58510](https://forum.espocrm.com/forum/installation-and-upgrade-help/58440-upgrade-not-working?p=58510#post58510) [https://forum.espocrm.com/forum/anno...8424#post58424](https://forum.espocrm.com/forum/announcements/58363-espocrm-5-9-0-released?p=58424#post58424)
@@ -142,7 +145,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 5.  Maximum numbers of field, speed and restriction - https://forum.espocrm.com/forum/general/75405-is-there-a-maximum-number-of-fields-in-a-form#post75405
 
 ---
-### **3.3 Workflow**
+#### **3.4 Workflow**
 
 Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advanced-pack/) to use.
 
@@ -205,7 +208,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 1.  Sending Telegram message with attribute (field template) -https://forum.espocrm.com/forum/general/64665-attribute-to-telegram
 
 ---
-### **5.2 Administration Details / Server Developer**
+#### **5.2 Administration Details / Server Developer**
 
 The section below is information that may be helpful if you want to code/develop.
 
