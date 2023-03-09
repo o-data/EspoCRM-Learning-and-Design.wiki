@@ -162,6 +162,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 8. Check for Contact Duplicate with Phone Numbers using Workflow - https://forum.espocrm.com/forum/general/86144-contacts-with-same-phone-number
 9. Convert POST/API Request Response of XML to JSON - https://forum.espocrm.com/forum/general/87585-xml-to-json
 10. Get information from Email and Map/Create Records for it: https://forum.espocrm.com/forum/general/88932-get-and-map-values-from-email
+11. Sending Telegram message with attribute (field template) -https://forum.espocrm.com/forum/general/64665-attribute-to-telegram
 
 ---
 ---
@@ -202,18 +203,14 @@ Visual, GUI, customization, Interface, etc - All editing to make your EspoCRM st
 20. Add tab to Bottom Panels - https://forum.espocrm.com/forum/announcements/82755-espocrm-v7-2-0-released?p=83699#post83699
 
 ---
-
+---
 ### **5.0 Official EspoCRM Related**
+Anything related to the official EspoCRM team and coder, moderator, etc.
 
+---
 #### **5.1 Official EspoCRM Extensions**
 1.  Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
 2.  Compatibility older AdvancePack with EspoCRM 6.x - https://forum.espocrm.com/forum/extensions/64076-compatibility-older-advancepack-with-espocrm-6-x
-
----
-
-**2.10b(?) AdvancedPack**
-
-1.  Sending Telegram message with attribute (field template) -https://forum.espocrm.com/forum/general/64665-attribute-to-telegram
 
 ---
 #### **5.2 Administration Details / Server Developer**
@@ -277,9 +274,10 @@ Third Party App, Software or Integration
 4. Osom CRM - https://forum.espocrm.com/forum/job-offers-requests/find-customer/87980-osom-crm-lithuania
 
 ---
+---
 ### 6.0 Extension and Addons
 Free extensions, paid extension or even dead and no longer compatible with the current EspoCRM version. 
- 
+---
 #### **6.1 Free Extensions:**
 
 1. (Admin) Login as User (other account) - https://github.com/mozkomor05/espocrm-login-as-user-extension
@@ -314,9 +312,10 @@ Free extensions, paid extension or even dead and no longer compatible with the c
 3.  Creating custom Entity to become an Install-able Extension (discussion and theory) - https://forum.espocrm.com/forum/general/71445-pack-an-entity-to-make-it-installable#post76727
 
 ---
-
+---
 ### **7.0 Require Coding/Programming/Skill/Coder**
-
+This section require you to be able to code or follow the code somehow, it also mean you have access to the server files where EspoCRM is installed. If you using EspoCRM cloud version then you can't do anything of this. Host it yourself or with a server provider. And if you can't code at all, then there is limited thing you can do (maybe).
+---
 #### **7.1 Coding Introduction**
 General coding and 'starter' information.
 
@@ -391,7 +390,7 @@ This section require you to do coding and file editing, can't be done using the 
 58. Metadata Fields in EspoCRM (skipOrmDefs) - https://forum.espocrm.com/forum/developer-help/84500-metadata-fields-in-espocrm
 59. Add symbol to user defined currency - https://forum.espocrm.com/forum/general/86520-add-symbol-to-user-defined-currency
 60. Send Email from the Call entity (custom view) - https://forum.espocrm.com/forum/developer-help/88253-problem-with-custom-views#post88275
-
+---
 #### **7.3 Require Coding - Related to PDF**
 
 1.  Custom Template PDF File Names (and PDF Library discussion) - [https://forum.espocrm.com/forum/developer-help/54904-custom-template-pdf-file-names](https://forum.espocrm.com/forum/developer-help/54904-custom-template-pdf-file-names)
@@ -432,11 +431,11 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 15.  Multiple phone numbers with Foreign Field (data from another entity) - [https://forum.espocrm.com/forum/general/73789-entity-sharing?p=73882#post73882](https://forum.espocrm.com/forum/general/73789-entity-sharing?p=73882#post73882)
 16.  Enable Audited (stream log) for Text/Description field - https://forum.espocrm.com/forum/general/76408-text-field-how-config-audit#post76408
 17.  Custom primary filter for multi-enum - https://forum.espocrm.com/forum/developer-help/79609-custom-primary-filter-for-multi-enum?p=79656#post79656
-
+---
 #### **7.7 Require Coding - Related to Administration Panel**
 
 1.  Remove EspoCRM marketing extension iFrame in Admin side panel - [https://forum.espocrm.com/forum/gene...ews-from-admin](https://forum.espocrm.com/forum/gene...ews-from-admin)
-
+---
 #### **7.8 Require Coding - Dynamic Handler**
 
 1.  Custom Javascript JS Validation of a Field (e.g. Case Status Close Validation) - [https://forum.espocrm.com/forum/developer-help/63141-custom-js-validation](https://forum.espocrm.com/forum/developer-help/63141-custom-js-validation)
@@ -444,13 +443,13 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 3.  Disable Delete button based on value - https://forum.espocrm.com/forum/developer-help/66606-disallow-deletion-of-record-based-on-value
 4. Template for email and meetings - https://forum.espocrm.com/forum/developer-help/85173-templates-for-call-meeting-activities#post85274
 5. Showing and Hiding field when viewing or editing - https://forum.espocrm.com/forum/developer-help/85386-hiding-showing-field-depending-on-whether-editing-or-viewing
-
+---
 #### **7.9 Require Coding - SMS/Phone/Call/VOIP**
 
 1.  Array and API (SMS Module Mobile) - [https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
 2.  Routes Post ParseBody (retrieve SMS message report from API) - [https://forum.espocrm.com/forum/developer-help/71419-routes-post-parsebody#post71488](https://forum.espocrm.com/forum/developer-help/71419-routes-post-parsebody#post71488)
 3.  Adding SMS provider to EspoCRM (for 2FA Factor Authentication) - https://forum.espocrm.com/forum/general/75053-how-to-add-sms-providers-for-two-factor-authenication#post75084
-
+---
 #### **7.10 Require Coding - Button**
 
 1.  Create Button to Re-calculate/run Formula - [https://forum.espocrm.com/forum/general/64206-possibility-to-recalculate-the-formulas-by-formula](https://forum.espocrm.com/forum/developer-help/55734-how-to-pass-an-array-via-rest-as-a-parameter)
@@ -459,20 +458,20 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 4. Creating Button that can copy Attachment over to another entity - https://forum.espocrm.com/forum/general/78869-beginners-question?p=78956#post78956
 5. Adding "Call" phone number button (Need VOIP Extension) - https://forum.espocrm.com/forum/extensions/83642-voip-extension-add-make-a-call-button-to-the-small-form-of-the-call-entity
 6. Update list and detail views after mass actions and button clicks - https://forum.espocrm.com/forum/developer-help/87525-update-list-and-detail-views-after-mass-actions-and-button-clicks?p=87577#post87577
-
+---
 #### **7.11 Require Coding - Script**
 
-1.  DHL Shipping CSV Import and Export - https://forum.espocrm.com/forum/extensions/53544-script-to-generate-csv-for-dhl-online-frankierung-csv-import
+1.  DHL Shipping Tracking CSV Import and Export - https://forum.espocrm.com/forum/extensions/53544-script-to-generate-csv-for-dhl-online-frankierung-csv-import
 2. Automatic Copy or Fill Field information to another entity - https://forum.espocrm.com/forum/general/85017-how-to-fill-a-enum-box-with-attributes-from-an-other-entity
-
+---
 #### **7.12 Require Coding - Stream**
 
 1.  Hide (Disable) attachment in feature Stream - https://forum.espocrm.com/forum/general/64710-disable-attachment-in-stream
-
+---
 #### **7.13 Require Coding - Security of EspoCRM**
 
 1.  Encrypting (Encryption) of Data - https://forum.espocrm.com/forum/developer-help/53433-how-to-encrypt-data
-
+---
 #### **7.14 Require Coding - Tutorials and Guide**
 
 1.  Custom Code in v6 (refactoring) by telecastg - [https://forum.espocrm.com/forum/developer-help/65066-tips-for-adapting-previous-custom-code-to-work-with-espo-6-0](https://forum.espocrm.com/forum/developer-help/65066-tips-for-adapting-previous-custom-code-to-work-with-espo-6-0)
@@ -482,13 +481,13 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 5.  Coding Tutorial: How to create an install-able extension from custom code by telecastg - [https://forum.espocrm.com/forum/developer-help/67952-coding-tutorial-how-to-package-a-custom-implementation-as-an-installable-extension](https://forum.espocrm.com/forum/developer-help/67952-coding-tutorial-how-to-package-a-custom-implementation-as-an-installable-extension)
 6. Create/Enable PWA (Progressive Web App) Installation for Mobile - https://forum.espocrm.com/forum/general/78782-mobile-desktop-pwa-app-for-your-espo-crm#post78782
 7.  Tutorial - Define a custom navigation menu option to display custom PHP content by telecastg - https://forum.espocrm.com/forum/developer-help/86705-tutorial-define-a-custom-navigation-menu-option-to-display-custom-php-content
-
+---
 #### **7.15 Require CLI/Terminal/SQL to use**
 
 1.  Getting related Account entity's phone number - [https://forum.espocrm.com/forum/developer-help/71314-fetching-a-module-s-related-account-field-s-phone-number-as-the-value-for-a-field#post71314](https://forum.espocrm.com/forum/developer-help/71314-fetching-a-module-s-related-account-field-s-phone-number-as-the-value-for-a-field#post71314)
 2.  Using ORM to build queries - [https://forum.espocrm.com/forum/feature-requests/71797-deprecate-getpdo](https://forum.espocrm.com/forum/feature-requests/71797-deprecate-getpdo)
 3.  Creating Custom CLI Console Command - https://forum.espocrm.com/forum/developer-help/76455-coding-tutorial-v7-custom-console-command#post76455
-
+---
 ***
 ### **10.0 Others Tools, 3rd Party, External Software and Code**
 
