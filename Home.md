@@ -88,7 +88,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 
 ---
 ### **3.0 EspoCRM Customization in GUI**
-This section can be edit using EspoCRM build-in only. 
+This section can be edit by just using EspoCRM build-in GUI (Graphic User Interface) only without needing to code or getting access to server/file. You may need Administration privilege though.
 
 #### **3.1 Formula**
 1. Formula Sandbox (v7+) - https://forum.espocrm.com/forum/general/82348-formula-sandbox-help?p=82358#post82358
