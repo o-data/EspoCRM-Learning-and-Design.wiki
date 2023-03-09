@@ -280,7 +280,8 @@ Third Party App, Software or Integration
 ---
 ### 6.0 Extension and Addons
 ---
-Free extensions, paid extension or even dead and no longer compatible with the current EspoCRM version. 
+Free extensions, paid extension or even dead and no longer compatible with the current EspoCRM version.
+
 ---
 #### **6.1 Free Extensions:**
 
@@ -320,6 +321,7 @@ Free extensions, paid extension or even dead and no longer compatible with the c
 ### **7.0 Require Coding/Programming/Skill/Coder**
 ---
 This section require you to be able to code or follow the code somehow, it also mean you have access to the server files where EspoCRM is installed. If you using EspoCRM cloud version then you can't do anything of this. Host it yourself or with a server provider. And if you can't code at all, then there is limited thing you can do (maybe).
+
 ---
 #### **7.1 Coding Introduction**
 General coding and 'starter' information.
@@ -496,5 +498,6 @@ Creating new extensions? **Use the Template:** [https://github.com/espocrm/ext-t
 ---
 ### **10.0 Others Tools, 3rd Party, External Software and Code**
 Other tools not truly link in anyway to EspoCRM but you can use it to help make change to EspoCRM.
+
 ---
 1.  Generator fake sample example data - https://github.com/fzaninotto/Faker
