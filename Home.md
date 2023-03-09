@@ -180,7 +180,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 5. novastream's Modern Theme (Hub Theme for EspoCRM 7.x) - https://github.com/novastream/Modern-Theme
 
 ---
-### **4.1 Design & Layout & \_GUI\_ & Visual**
+#### **4.1 Design & Layout & \_GUI\_ & Visual**
 
 1.  Interface Mortification GUI\_ File Location - [https://forum.espocrm.com/forum/deve...ange-something](https://forum.espocrm.com/forum/developer-help/61108-reference-espo-gui-script-map-guide-where-can-i-change-something)
 2.  Percentage fill field float - [https://forum.espocrm.com/forum/gene...ing-percentage](https://forum.espocrm.com/forum/general/62262-filling-percentage)
@@ -205,8 +205,9 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 
 ---
 
-### **5.0 Official EspoCRM Extensions**
+### **5.0 Official EspoCRM Related**
 
+#### **5.1 Official EspoCRM Extensions**
 1.  Report accumulated result month over month - https://forum.espocrm.com/forum/general/63937-report-accumulated-result-month-over-month
 2.  Compatibility older AdvancePack with EspoCRM 6.x - https://forum.espocrm.com/forum/extensions/64076-compatibility-older-advancepack-with-espocrm-6-x
 
@@ -225,7 +226,7 @@ The section below is information that may be helpful if you want to code/develop
 
 
 ---
-### **5.3 EspoCRM PARTY**
+#### **5.3 EspoCRM PARTY**
 
 1.  [yurikuzn](https://forum.espocrm.com/member/4-yurikuzn) **\-** Developer
 2.  [AlexAv](https://forum.espocrm.com/member/13-alexav) - EspoCRM Team
@@ -244,9 +245,10 @@ Official Links:
 4.  Documents (official) - https://docs.espocrm.com/
 
 ---
-### **5.4 EXTERNAL PARTY**
+#### **5.4 EXTERNAL PARTY**
+Third Party App, Software or Integration
 
-**2.13a Tools**  
+##### **5.5 3rd Tools & App Software**
 **Mobile Phone App**  
 **iOS/iPhone/Apple**
 
@@ -265,11 +267,11 @@ Official Links:
 1.  Download multiple attachment (or documents?) quickly with addon - [https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66440#post66440](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66440#post66440) DownThemAll
 
 ---
-### **5.5 Sync / Integration / API Call, Read, Post, Get**
+#### **5.6 Sync / Integration / API Call, Read, Post, Get**
 
 1.  integromat - [https://www.integromat.com/en/integrations/espo-crm](https://www.integromat.com/en/integrations/espo-crm)
 
-**2.13c Developer & EspoCRM's 3rd Party Service Provider**
+#### **5.7 Developer & EspoCRM's 3rd Party Service Provider**
 
 1.  Ebla Soft - [https://www.eblasoft.com.tr --](https://www.eblasoft.com.tr) (Forum member [eymen-elkum](https://forum.espocrm.com/member/215-eymen-elkum)) - https://forum.espocrm.com/forum/job-offers-requests/find-customer/43527-ebla-soft-turkey
 2.  Dubas Dev CRM - [https://devcrm.it/ --](https://devcrm.it/) (Forum member [emillod](https://forum.espocrm.com/member/1675-emillod)) - https://forum.espocrm.com/forum/job-offers-requests/find-customer/54178-dubas-poland
@@ -307,7 +309,7 @@ Free extensions, paid extension or even dead and no longer compatible with the c
 5. Collection of Extension by Russian developer - https://bpm2b.com/bpm2b-extensions
 
 ---
-### **6.3 Extensions Resource, Guide and Information**
+#### **6.3 Extensions Resource, Guide and Information**
 
 1.  Admin GUI Area notifications about new release - [https://forum.espocrm.com/forum/feature-requests/65605-download-url-s-in-adminarea-notifications-about-new-release](https://forum.espocrm.com/forum/feature-requests/65605-download-url-s-in-adminarea-notifications-about-new-release)
 2.  Integration Intregration external (Javascript) library libraries - [https://forum.espocrm.com/forum/general/72614-how-to-integrate-external-libraries?p=72714#post72714](https://forum.espocrm.com/forum/general/72614-how-to-integrate-external-libraries?p=72714#post72714)
