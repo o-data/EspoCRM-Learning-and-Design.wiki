@@ -16,21 +16,21 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 **Table contents >>> see on the right side of Github. Click on the "Page"**
 
 ***
-
-
+---
+---
 ### **2.0 EspoCRM Installation & Starter**
 Some administration/Server IT Guy work and installation to get start with EspoCRM as "bare bone", then you would need to slowly fix up and make edit to make it relevant to your usage.
-
+---
 #### **2.1 Installation**
 
 1.  Installation Guide (basic guides) - [https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980](https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980)
 2.  Migration, Backup and Transfer step by Vadym - https://forum.espocrm.com/forum/general/76650-advanced-pack-for-new-instance?p=76704#post76704
-
+---
 #### **2.2 General**
 
 1.  Three way relationship and foreign link - [https://forum.espocrm.com/forum/gene...reign-entities](https://forum.espocrm.com/forum/general/61754-problem-with-relationship-between-three-foreign-entities)
 2.  Make Public (Portal) Knowledge Base without login - https://forum.espocrm.com/forum/general/47866-public-knowledge-base
-
+---
 #### **2.3 Server EspoCRM\_ Installation, Maintenance, Update and Administration**
 
 1.  Cleanup Jobs (Job\_) CRON Schedule - [https://forum.espocrm.com/forum/feat...hedule-job-log](https://forum.espocrm.com/forum/feat...hedule-job-log)
@@ -76,7 +76,6 @@ Some administration/Server IT Guy work and installation to get start with EspoCR
 5. Webhook to split Street Address to other arrangement or field - https://forum.espocrm.com/forum/general/87881-import-us-format-address-to-espo-format-address
 
 ---
-
 #### **2.6 Troubleshoot & Maintenance**
 
 1.  Debugging PHP Code - Error Logs and Console - [https://forum.espocrm.com/forum/deve...gging-php-code](https://forum.espocrm.com/forum/developer-help/55036-debugging-php-code)
@@ -90,9 +89,10 @@ Some administration/Server IT Guy work and installation to get start with EspoCR
 9.  Installing old database into newly install major version - [https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database#post75486](https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database#post75486) | [https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database](https://forum.espocrm.com/forum/installation-and-upgrade-help/75466-can-i-do-new-install-with-current-database)
 
 ---
+---
 ### **3.0 EspoCRM Customization in GUI**
 This section can be edit by just using EspoCRM build-in GUI (Graphic User Interface) only without needing to code or getting access to server/file. You may need Administration privilege though.
-
+---
 #### **3.1 Formula**
 1. Formula Sandbox (v7+) - https://forum.espocrm.com/forum/general/82348-formula-sandbox-help?p=82358#post82358
 1.  Adding custom formula function (PHP) "Proper Case" ucwords() - https://forum.espocrm.com/forum/general/66341-formula-proper-for-string
