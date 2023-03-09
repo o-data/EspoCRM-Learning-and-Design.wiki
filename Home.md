@@ -164,7 +164,10 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 10. Get information from Email and Map/Create Records for it: https://forum.espocrm.com/forum/general/88932-get-and-map-values-from-email
 
 ---
-### **4.0 Themes**
+### **4.0 Customization - Themes, GUI, Visual**
+
+#### **4.1 Themes**
+Visual, GUI, customization, Interface, etc - All editing to make your EspoCRM stand out, easier to use and read or suit your requirement. Some are easy to use (theme) where you can just install, other you need to dig through menu and edit one by one or require you to do coding.
 
 1.  DevCRM's Dubas Light Theme - https://forum.espocrm.com/forum/extensions/62330-free-espocrm-theme-adjusted-by-devcrm-it
 2.  DevCRM's Dubas Dark Theme - https://forum.espocrm.com/forum/extensions/63347-free-dark-theme-for-espocrm-adjusted-by-devcrm-it
@@ -173,7 +176,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 5. novastream's Modern Theme (Hub Theme for EspoCRM 7.x) - https://github.com/novastream/Modern-Theme
 
 ---
-#### **4.1 Design & Layout & \_GUI\_ & Visual**
+#### **4.2 General Design & Layout**
 
 1.  Interface Mortification GUI\_ File Location - [https://forum.espocrm.com/forum/deve...ange-something](https://forum.espocrm.com/forum/developer-help/61108-reference-espo-gui-script-map-guide-where-can-i-change-something)
 2.  Percentage fill field float - [https://forum.espocrm.com/forum/gene...ing-percentage](https://forum.espocrm.com/forum/general/62262-filling-percentage)
