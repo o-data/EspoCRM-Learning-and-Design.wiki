@@ -13,24 +13,15 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 ---
 ##### 
 # **Table of Contents**
-Table contents >>> see on the right side of Github. Click on the "Page"
+**Table contents >>> see on the right side of Github. Click on the "Page"**
+The one below is more "Popular" section so it being kept.
 
 [2.6 - Formula](#26-formula)
-
 [2.6a - Template PDF & Print to PDF](#26a-template-pdf-print-to-pdf_--email-template)
-
 [2.10a Official EspoCRM Extensions](#210a-official-espocrm-extensions)
-
-[2.13 EXTERNAL PARTY](#213-external-party)
-
 [2.13d Free Extensions](#213d-free-extensions)
-
 [2.9 Themes](#29-themes)
-
 [3.0 - Require Coding](#30-require-coding)  
-
-
----
 
 ***
 
