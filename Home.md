@@ -19,6 +19,7 @@ Official Glossary of "Words" and Definition (Good for New User): https://www.esp
 ---
 ### **2.0 EspoCRM Installation & Starter**
 Some administration/Server IT Guy work and installation to get start with EspoCRM as "bare bone", then you would need to slowly fix up and make edit to make it relevant to your usage.
+
 ---
 #### **2.1 Installation**
 
@@ -90,7 +91,9 @@ Some administration/Server IT Guy work and installation to get start with EspoCR
 ---
 ---
 ### **3.0 EspoCRM Customization in GUI**
+
 This section can be edit by just using EspoCRM build-in GUI (Graphic User Interface) only without needing to code or getting access to server/file. You may need Administration privilege though.
+
 ---
 #### **3.1 Formula**
 1. Formula Sandbox (v7+) - https://forum.espocrm.com/forum/general/82348-formula-sandbox-help?p=82358#post82358
