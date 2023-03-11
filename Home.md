@@ -172,6 +172,7 @@ Require extension [**Advanced Pack**](https://www.espocrm.com/extentions/advance
 ### **4.0 Customization - Themes, GUI, Visual**
 ---
 Visual, GUI, customization, Interface, etc - All editing to make your EspoCRM stand out, easier to use and read or suit your requirement. Some are easy to use (theme) where you can just install, other you need to dig through menu and edit one by one or require you to do coding.
+
 ---
 #### **4.1 Themes**
 
