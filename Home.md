@@ -25,6 +25,7 @@ Some administration/Server IT Guy work and installation to get start with EspoCR
 
 1.  Installation Guide (basic guides) - https://forum.espocrm.com/forum/developer-help/63980-new-user#post63980
 2.  Migration, Backup and Transfer step by Vadym - https://forum.espocrm.com/forum/general/76650-advanced-pack-for-new-instance?p=76704#post76704
+3. Deployment on Amazon Cloud Services (AWS) - https://github.com/ruzzzz6312/cf-espo-amazon
 ---
 #### **2.2 General**
 
