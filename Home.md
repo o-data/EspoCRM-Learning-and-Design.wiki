@@ -491,6 +491,7 @@ Creating new extensions? **Use the Template:** https://github.com/espocrm/ext-te
 5.  Coding Tutorial: How to create an install-able extension from custom code by telecastg - https://forum.espocrm.com/forum/developer-help/67952-coding-tutorial-how-to-package-a-custom-implementation-as-an-installable-extension
 6. Create/Enable PWA (Progressive Web App) Installation for Mobile - https://forum.espocrm.com/forum/general/78782-mobile-desktop-pwa-app-for-your-espo-crm#post78782
 7.  Tutorial - Define a custom navigation menu option to display custom PHP content by telecastg - https://forum.espocrm.com/forum/developer-help/86705-tutorial-define-a-custom-navigation-menu-option-to-display-custom-php-content
+8. Implement field autocomplete from remote source, filtered by value of another field https://forum.espocrm.com/forum/developer-help/developer-tutorials/89607-implement-field-autocomplete-from-remote-source-filtered-by-value-of-another-field#post89607
 ---
 #### **7.15 Require CLI/Terminal/SQL to use**
 
