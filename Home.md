@@ -290,6 +290,7 @@ Free extensions, paid extension or even dead and no longer compatible with the c
 
 1. (Admin) Login as User (other account) - https://github.com/mozkomor05/espocrm-login-as-user-extension
 1. Email - Preview - https://github.com/mozkomor05/espocrm-email-preview-extension
+1. EspCRM - Modifcation & "Extension" (Not really Extension, it require manual work) - https://github.com/o-data/EspoCRM_Modification
 1.  Document Management ([murugappan](https://forum.espocrm.com/member/2219-murugappan)) - https://forum.espocrm.com/forum/developer-help/60982-creating-a-pop-up-message-notification-instead-of-a-push-notification?p=62140#post62140
 2.  [telecastg](https://forum.espocrm.com/member/3287-telecastg) Collection of Extensions - many different extensions) - [https://github.com/telecastg/](https://github.com/telecastg/)
 3.  Eblasoft's Espo Plus (it free, use coupon in description) - https://www.eblasoft.com.tr/product-page/espo-plus
