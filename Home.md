@@ -343,7 +343,7 @@ This section require you to do coding and file editing, can't be done using the 
 1.  Custom Portal Setup (multiple-portal) - https://forum.espocrm.com/forum/general/68254-custom-portal-setup-help-apache
 2.  Adding 2FA (2 Factor Authentication) to Portal user - https://forum.espocrm.com/forum/feature-requests/58228-enable-2fa-for-portal-user#post72895
 3.  Set which field get duplicate when using "Duplicate" - https://forum.espocrm.com/forum/developer-help/50802-set-values-on-duplicating-record
-4.  Add Duplicate Check to RealEstateProperty extension - https://forum.espocrm.com/forum/general/62928-duplicate-checking#post68196
+4.  Add Duplicate Check to RealEstateProperty extension (OBSOLETE CODE)- https://forum.espocrm.com/forum/general/62928-duplicate-checking#post68196 - Newer reference post: https://forum.espocrm.com/forum/developer-help/89716-duplicate-check-don%60t-get-it-to-work?p=89746#post89746
 5.  Remove User ability make Preference modification (hide URL/link in navigation bar - https://forum.espocrm.com/forum/general/60493-user-settings-still-availlable-for-users
 6.  Filter/Hide inactive contacts - https://forum.espocrm.com/forum/developer-help/60301-help-filter-hide-inactive-contacts-in-side-panel
 7.  Custom Filter (in list) - https://devcrm.it/custom-filters
