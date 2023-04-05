@@ -441,7 +441,7 @@ Creating new extensions? **Use the Template:** https://github.com/espocrm/ext-te
 14.  ContactRole AccountRole Middletable - Adding relationship field title or text - https://forum.espocrm.com/forum/developer-help/32482-adding-a-field-to-many-to-many-middle-table - Thread (2): https://forum.espocrm.com/forum/general/71853-how-to-add-a-contact-role#post71875 - Thread (3) https://forum.espocrm.com/forum/general/72944-how-is-this-field-made?p=72962#post72962
 15.  Multiple phone numbers with Foreign Field (data from another entity) - https://forum.espocrm.com/forum/general/73789-entity-sharing?p=73882#post73882
 16.  Enable Audited (stream log) for Text/Description field - https://forum.espocrm.com/forum/general/76408-text-field-how-config-audit#post76408
-17.  Custom primary filter for multi-enum - https://forum.espocrm.com/forum/developer-help/79609-custom-primary-filter-for-multi-enum?p=79656#post79656
+17.  Custom primary filter for multi-enum - https://forum.espocrm.com/forum/developer-help/79609-custom-primary-filter-for-multi-enum?p=79656#post79656 | https://forum.espocrm.com/forum/developer-help/developer-tutorials/90179-how-to-apply-a-default-filter-to-the-list-of-records-shown-when-editing-a-link-field
 ---
 #### **7.7 Require Coding - Related to Administration Panel**
 
