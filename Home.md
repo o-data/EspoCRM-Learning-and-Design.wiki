@@ -475,6 +475,7 @@ Creating new extensions? **Use the Template:** https://github.com/espocrm/ext-te
 
 1.  DHL Shipping Tracking CSV Import and Export - https://forum.espocrm.com/forum/extensions/53544-script-to-generate-csv-for-dhl-online-frankierung-csv-import
 2. Automatic Copy or Fill Field information to another entity - https://forum.espocrm.com/forum/general/85017-how-to-fill-a-enum-box-with-attributes-from-an-other-entity
+3. Copy field address when creating new Properties from Contact (RealEstate Extension) - https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=83754#post83754
 ---
 #### **7.12 Require Coding - Stream**
 
