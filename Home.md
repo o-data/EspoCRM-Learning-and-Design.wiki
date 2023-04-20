@@ -130,6 +130,7 @@ This section can be edit by just using EspoCRM build-in GUI (Graphic User Interf
 29. Assign "Create from Email" status to new Case using formula & workflow - https://forum.espocrm.com/forum/general/82051-assign-another-status-on-cases-created-based-on-inbound-email
 30. Auto send 'Welcome Email' using template on creation - https://forum.espocrm.com/forum/general/82589-account-creation-with-emails-urgent
 31. Formula to split Street Address to other arrangement or field - https://forum.espocrm.com/forum/general/87881-import-us-format-address-to-espo-format-address
+32. Create Variable and using formula edit later - https://forum.espocrm.com/forum/general/90971-related?p=91192#post91192
 
 ---
 #### **3.2 Template PDF (Print-to-PDF\_) & Email Template**
