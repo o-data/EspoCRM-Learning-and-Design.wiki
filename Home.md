@@ -456,6 +456,7 @@ Creating new extensions? **Use the Template:** https://github.com/espocrm/ext-te
 3.  Disable Delete button based on value - https://forum.espocrm.com/forum/developer-help/66606-disallow-deletion-of-record-based-on-value
 4. Template for email and meetings - https://forum.espocrm.com/forum/developer-help/85173-templates-for-call-meeting-activities#post85274
 5. Showing and Hiding field when viewing or editing - https://forum.espocrm.com/forum/developer-help/85386-hiding-showing-field-depending-on-whether-editing-or-viewing
+6. Show Live Foreign Field Information upon selecting relationship without need to Save Records - https://forum.espocrm.com/forum/developer-help/90139-how-to-display-foreign-field-values-while-changing-the-related-field-link?p=91429#post91429
 ---
 #### **7.9 Require Coding - SMS/Phone/Call/VOIP**
 
