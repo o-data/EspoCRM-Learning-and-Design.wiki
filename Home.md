@@ -287,6 +287,8 @@ Third Party App, Software or Integration
 ---
 Free extensions, paid extension or even dead and no longer compatible with the current EspoCRM version.
 
+1. Kharg - https://github.com/Kharg/rss-dashlet/releases/latest
+
 ---
 #### **6.1 Free Extensions:**
 
