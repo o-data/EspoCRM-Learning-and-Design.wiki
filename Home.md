@@ -135,7 +135,7 @@ This section can be edit by just using EspoCRM build-in GUI (Graphic User Interf
 
 ---
 #### **3.2 Template PDF (Print-to-PDF\_) & Email Template**
-
+1. Handlebar Javascript Example - https://www.cloudhadoop.com/handlebarjs-if-helper/
 1. Inline CSS / HTML Email Look Beautiful Pretty - You need to use inline CSS (some example) - https://dashboard.unlayer.com/create/blank | https://templates.mailchimp.com/resources/inline-css/ | https://uicookies.com/free-responsive-email-templates/
 1.  Email Printing Attachment's image to PDF - https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66160#post66160
 2.  Listing all Contact in a meeting and/or All Meeting of a Contact (Should work for other entity too, e.g. Account) - [https://forum.espocrm.com/forum/general/66141-template-show-list-of-attended-meetings-of-a-contact](https://forum.espocrm.com/forum/general/66141-template-show-list-of-attended-meetings-of-a-contact)
