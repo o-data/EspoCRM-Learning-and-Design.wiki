@@ -66,6 +66,7 @@ Some administration/Server IT Guy work and installation to get start with EspoCR
 10.  Send API request as HTTP instead of JSON through URL encoding - https://forum.espocrm.com/forum/developer-help/72873-help-i-need-to-send-http-request-to-api-for-sending-sms#post73227
 11.  Adding (Multiple) Image (photo) to Record using API - https://forum.espocrm.com/forum/developer-help/74499-adding-multiple-jpg-files-via-api
 12.  Parsing JSON file (from PDFtoText) to API Post - https://forum.espocrm.com/forum/developer-help/75657-insert-or-update-espocrm-account-from-external-application#post75696
+13.  REST API - Set Multiple phone numbers / email adresses via POST / PUT - https://forum.espocrm.com/forum/developer-help/91843-rest-api-set-multiple-phone-numbers-email-adresses-via-post-put
 
 ---
 #### **2.5 Webhook**
