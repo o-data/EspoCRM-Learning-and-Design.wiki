@@ -283,6 +283,7 @@ Third Party App, Software or Integration
 2.  Dubas Dev CRM - [https://devcrm.it/ --](https://devcrm.it/) (Forum member [emillod](https://forum.espocrm.com/member/1675-emillod)) - https://forum.espocrm.com/forum/job-offers-requests/find-customer/54178-dubas-poland
 3.  Kunst Service - [www.kunstservice.net](www.kunstservice.net) -- (Forum member [shalmaxb)](https://forum.espocrm.com/member/413-shalmaxb) _"Comprehensive catalog raisonné for artists and collectors to support the entire administrative and organizational process in managing, documenting and placing artistic work on the market. The application is available free of charge in German for the German market. Individual adjustments are possible."_
 4. Osom CRM - https://forum.espocrm.com/forum/job-offers-requests/find-customer/87980-osom-crm-lithuania
+5. BPM4b ([@dimmy](https://forum.espocrm.com/member/3264-dimyy)) - https://bpm4b.com/extensions/
 
 ---
 ---
