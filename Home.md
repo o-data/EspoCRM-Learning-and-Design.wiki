@@ -311,6 +311,7 @@ Free extensions, paid extension or even dead and no longer compatible with the c
 11. Dynamic Checklist (by Kharg forked from telecastg) - https://forum.espocrm.com/forum/extensions/87589-dynamic-checklist-for-espocrm-7-3-0
 12. Stream Pro (full date time in stream and stream updates expanded) - https://forum.espocrm.com/forum/extensions/82650-stream-pro-full-datetime-in-stream
 13. Collection of free and paid Extensions by [Osom CRM](https://osomcrm.com/shop/)
+14. Translation Manager (Label) - https://forum.espocrm.com/forum/extensions/92613-translation-manager
 ---
 #### **6.2 Paid Extensions:**
 
