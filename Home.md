@@ -134,6 +134,7 @@ This section can be edit by just using EspoCRM build-in GUI (Graphic User Interf
 31. Formula to split Street Address to other arrangement or field - https://forum.espocrm.com/forum/general/87881-import-us-format-address-to-espo-format-address
 32. Create Variable and using formula edit later - https://forum.espocrm.com/forum/general/90971-related?p=91192#post91192
 33. Noting/Note if the new (current) record was duplicated from an old record - https://forum.espocrm.com/forum/extensions/90529-how-to-get-original-record-id-of-cloned-object#post90529
+34. Auto show current Steam Notes in a field using formula - https://forum.espocrm.com/forum/general/92537-help-me-stream-post#post92538
 
 ---
 #### **3.2 Template PDF (Print-to-PDF\_) & Email Template**
