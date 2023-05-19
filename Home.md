@@ -254,7 +254,7 @@ Official Links:
 #### **5.4 EXTERNAL PARTY**
 Third Party App, Software or Integration
 
-##### **5.5 3rd Tools & App Software**
+##### **5.5 3rd Party Tools & App Software**
 **Mobile Phone App**  
 **iOS/iPhone/Apple**
 
@@ -271,6 +271,9 @@ Third Party App, Software or Integration
 **Web-browser** (Firefox, Chrome, Internet Explorer)
 
 1.  Download multiple attachment (or documents?) quickly with addon - [https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66440#post66440](https://forum.espocrm.com/forum/general/54706-learning-espocrm-and-design?p=66440#post66440) DownThemAll
+
+**Script, Software**
+1. Mass upload to documents attachment from your PC/Computer - https://forum.espocrm.com/forum/general/92421-request-for-mass-import-of-200-documents-into-documents-entity?p=92636#post92636
 
 ---
 #### **5.6 Sync / Integration / API Call, Read, Post, Get**
@@ -313,6 +316,7 @@ Free extensions, paid extension or even dead and no longer compatible with the c
 12. Stream Pro (full date time in stream and stream updates expanded) - https://forum.espocrm.com/forum/extensions/82650-stream-pro-full-datetime-in-stream
 13. Collection of free and paid Extensions by [Osom CRM](https://osomcrm.com/shop/)
 14. Translation Manager (Label) - https://forum.espocrm.com/forum/extensions/92613-translation-manager
+
 ---
 #### **6.2 Paid Extensions:**
 
