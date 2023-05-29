@@ -344,6 +344,7 @@ This section require you to be able to code or follow the code somehow, it also 
 General coding and 'starter' information.
 
 1. Creating Extensions (Official Template) - need find link
+1. JSON Schema for metadata, routes, layouts - https://forum.espocrm.com/forum/developer-help/92953-json-schema-for-metadata-routes-layouts
 2. Starter Information (Guide) to coding with EspoCRM - https://forum.espocrm.com/forum/general/86427-getting-started-as-a-developer-in-espocrm?p=86437#post86437
 2.  Comments about Module vs Custom namespace - https://forum.espocrm.com/forum/developer-help/67104-custom-js-in-module-or-in-custom#post67188
 3.  GUI file and code, stylesheet, theme, detail views - https://forum.espocrm.com/forum/developer-help/67253-reference-for-coders-gui-which-scripts-control-an-entity-s-detail-view
