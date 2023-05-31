@@ -515,6 +515,7 @@ Creating new extensions? **Use the Template:** https://github.com/espocrm/ext-te
 1.  Getting related Account entity's phone number - https://forum.espocrm.com/forum/developer-help/71314-fetching-a-module-s-related-account-field-s-phone-number-as-the-value-for-a-field#post71314
 2.  Using ORM to build queries - https://forum.espocrm.com/forum/feature-requests/71797-deprecate-getpdo
 3.  Creating Custom CLI Console Command - https://forum.espocrm.com/forum/developer-help/76455-coding-tutorial-v7-custom-console-command#post76455
+4. Auto-number old record field - https://github.com/espocrm/espocrm/issues/232
 ---
 ---
 ### **10.0 Others Tools, 3rd Party, External Software and Code**
