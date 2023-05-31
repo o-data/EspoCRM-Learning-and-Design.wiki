@@ -53,7 +53,7 @@ Some administration/Server IT Guy work and installation to get start with EspoCR
 16. Reduce Database Filesize, Large Schedule Jobs - https://forum.espocrm.com/forum/general/87384-trimming-database-filesize#post87384
 
 ---
-#### **2.4 API & Integration**
+#### **2.4 API_ & Integration**
 
 1.  API Example - https://forum.espocrm.com/forum/developer-help/57446-api-example
 2.  Wordpress integration, forms, Website Form to EspoCRM: https://forum.espocrm.com/forum/feature-requests/28578-wordpress-form-integration/page2
@@ -68,6 +68,7 @@ Some administration/Server IT Guy work and installation to get start with EspoCR
 11.  Adding (Multiple) Image (photo) to Record using API - https://forum.espocrm.com/forum/developer-help/74499-adding-multiple-jpg-files-via-api
 12.  Parsing JSON file (from PDFtoText) to API Post - https://forum.espocrm.com/forum/developer-help/75657-insert-or-update-espocrm-account-from-external-application#post75696
 13.  REST API - Set Multiple phone numbers / email adresses via POST / PUT - https://forum.espocrm.com/forum/developer-help/91843-rest-api-set-multiple-phone-numbers-email-adresses-via-post-put
+14. Add Email SMTP & IMAP/POP using API - https://forum.espocrm.com/forum/developer-help/92772-imap-and-smtp-configuration-by-api#post93048
 
 ---
 #### **2.5 Webhook**
@@ -276,7 +277,7 @@ Third Party App, Software or Integration
 1. Mass upload to documents attachment from your PC/Computer - https://forum.espocrm.com/forum/general/92421-request-for-mass-import-of-200-documents-into-documents-entity?p=92636#post92636
 
 ---
-#### **5.6 Sync / Integration / API Call, Read, Post, Get**
+#### **5.6 Sync / Integration / API_ Call, Read, Post, Get**
 
 1.  integromat - [https://www.integromat.com/en/integrations/espo-crm](https://www.integromat.com/en/integrations/espo-crm)
 
