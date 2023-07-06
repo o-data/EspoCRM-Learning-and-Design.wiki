@@ -417,6 +417,7 @@ This section require you to do coding and file editing, can't be done using the 
 58. Metadata Fields in EspoCRM (skipOrmDefs) - https://forum.espocrm.com/forum/developer-help/84500-metadata-fields-in-espocrm
 59. Add symbol to user defined currency - https://forum.espocrm.com/forum/general/86520-add-symbol-to-user-defined-currency
 60. Send Email from the Call entity (custom view) - https://forum.espocrm.com/forum/developer-help/88253-problem-with-custom-views#post88275
+61. Disable User from turning off Notification - https://forum.espocrm.com/forum/developer-help/95010-is-there-anyway-to-not-allow-a-user-from-changing-their-preferences#post95047
 ---
 #### **7.3 Require Coding - Related to PDF**
 
