@@ -512,6 +512,7 @@ Creating new extensions? **Use the Template:** https://github.com/espocrm/ext-te
 6. Create/Enable PWA (Progressive Web App) Installation for Mobile - https://forum.espocrm.com/forum/general/78782-mobile-desktop-pwa-app-for-your-espo-crm#post78782
 7.  Tutorial - Define a custom navigation menu option to display custom PHP content by telecastg - https://forum.espocrm.com/forum/developer-help/86705-tutorial-define-a-custom-navigation-menu-option-to-display-custom-php-content
 8. Implement field autocomplete from remote source, filtered by value of another field https://forum.espocrm.com/forum/developer-help/developer-tutorials/89607-implement-field-autocomplete-from-remote-source-filtered-by-value-of-another-field#post89607
+9. ES6 ECMAScript6 (EspoCRM v8+) - https://forum.espocrm.com/forum/developer-help/developer-tutorials/95324-migrating-front-end-amd-require-js-modules-to-ecmascript6-es6-classes#post95324
 ---
 #### **7.15 Require CLI/Terminal/SQL to use**
 
