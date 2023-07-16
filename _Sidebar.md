@@ -14,3 +14,5 @@
 *   [x] [Support CalDAV/CardDAV/WebDAV](https://en.wikipedia.org/wiki/CardDAV)
 *   [ ] Sharing Calendar/Contact (1 Direction)
 *   [ ] Subscribe Calendar (in EspoCRM from outside)
+*   [ ] Contact Photo & Date of Birth field
+*   [ ] Password-less Calendar Sharing
