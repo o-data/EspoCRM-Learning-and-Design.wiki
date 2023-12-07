@@ -460,6 +460,7 @@ Creating new extensions? **Use the Template:** https://github.com/espocrm/ext-te
 15.  Multiple phone numbers with Foreign Field (data from another entity) - https://forum.espocrm.com/forum/general/73789-entity-sharing?p=73882#post73882
 16.  Enable Audited (stream log) for Text/Description field - https://forum.espocrm.com/forum/general/76408-text-field-how-config-audit#post76408
 17.  Custom primary filter for multi-enum - https://forum.espocrm.com/forum/developer-help/79609-custom-primary-filter-for-multi-enum?p=79656#post79656 | https://forum.espocrm.com/forum/developer-help/developer-tutorials/90179-how-to-apply-a-default-filter-to-the-list-of-records-shown-when-editing-a-link-field
+18. Add Phone and Email field to Basic-Type entity - https://forum.espocrm.com/forum/general/100258-no-fields-emailaddress-and-phonenumber-in-basis-type-entity#post100279
 ---
 #### **7.7 Require Coding - Related to Administration Panel**
 
