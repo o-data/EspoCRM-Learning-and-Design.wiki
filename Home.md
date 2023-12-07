@@ -137,6 +137,7 @@ This section can be edit by just using EspoCRM build-in GUI (Graphic User Interf
 33. Noting/Note if the new (current) record was duplicated from an old record - https://forum.espocrm.com/forum/extensions/90529-how-to-get-original-record-id-of-cloned-object#post90529
 34. Auto show current Steam Notes in a field using formula - https://forum.espocrm.com/forum/general/92537-help-me-stream-post#post92538
 35. Random generate number (RNG GOD) (4-6) digits - https://forum.espocrm.com/forum/general/93621-generating-random-6-digit-and-4-digit-numbers-in-crm#post93621
+36. How to use Loop formula - https://forum.espocrm.com/forum/general/100286-create-multiple-related-records-from-one-relationship-field?p=100426#post100426
 
 ---
 #### **3.2 Template PDF (Print-to-PDF\_) & Email Template**
