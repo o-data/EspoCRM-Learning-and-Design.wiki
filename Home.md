@@ -523,6 +523,8 @@ Creating new extensions? **Use the Template:** https://github.com/espocrm/ext-te
 3.  Creating Custom CLI Console Command - https://forum.espocrm.com/forum/developer-help/76455-coding-tutorial-v7-custom-console-command#post76455
 4. Auto-number old record field - https://github.com/espocrm/espocrm/issues/232
 ---
+#### **7.16 Database and SQL and Query - Export, Import, Search and Filter
+1. Export Multiple (All) Phone Numbers in Accounts - https://forum.espocrm.com/forum/general/105419-how-do-i-get-the-phone-numbers-in-accounts-fromn-the-database
 ---
 ### **10.0 Others Tools, 3rd Party, External Software and Code**
 Other tools not truly link in anyway to EspoCRM but you can use it to help make change to EspoCRM.
