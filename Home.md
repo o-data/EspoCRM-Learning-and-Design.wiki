@@ -438,6 +438,7 @@ Creating new extensions? **Use the Template:** https://github.com/espocrm/ext-te
 1.  Creating portal user via WebHook - https://forum.espocrm.com/forum/developer-help/51714-php-code-to-create-a-user
 2.  Encrypting data before saving it to the database (security) - https://forum.espocrm.com/forum/developer-help/53433-how-to-encrypt-data
 3.  Summing all related Opportunities - https://forum.espocrm.com/forum/general/74605-calculate-the-total-amount-in-the-field#post74648
+4. Create a "Portal" only filter list - https://forum.espocrm.com/forum/developer-help/105744-how-can-i-disable-custom-filters#post107396
 
 ---
 
