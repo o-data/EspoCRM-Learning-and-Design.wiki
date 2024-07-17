@@ -319,6 +319,7 @@ Free extensions, paid extension or even dead and no longer compatible with the c
 12. Stream Pro (full date time in stream and stream updates expanded) - https://forum.espocrm.com/forum/extensions/82650-stream-pro-full-datetime-in-stream
 13. Collection of free and paid Extensions by [Osom CRM](https://osomcrm.com/shop/)
 14. Translation Manager (Label) - https://forum.espocrm.com/forum/extensions/92613-translation-manager
+15. e-Signature Signing Canvas - https://forum.espocrm.com/forum/extensions/108512-esignature-electronic-signature-extension-for-espocrm
 
 ---
 #### **6.2 Paid Extensions:**
