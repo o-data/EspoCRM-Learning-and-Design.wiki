@@ -320,7 +320,7 @@ Free extensions, paid extension or even dead and no longer compatible with the c
 13. Collection of free and paid Extensions by [Osom CRM](https://osomcrm.com/shop/)
 14. Translation Manager (Label) - https://forum.espocrm.com/forum/extensions/92613-translation-manager
 15. e-Signature Signing Canvas - https://forum.espocrm.com/forum/extensions/108512-esignature-electronic-signature-extension-for-espocrm
-16. 2028-08 - Mass convert Leads to Contacts - https://github.com/hidden-hint/ext-mass-convert
+16. 2024-08 - Mass convert Leads to Contacts - https://github.com/hidden-hint/ext-mass-convert
 
 ---
 #### **6.2 Paid Extensions:**
